@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:12:54.751Z",
+ "updated": "2026-12-19T17:16:51.577Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -206,45 +206,45 @@
    "en": "Share your screen and control your computer over the internet, from another computer.",
    "lt": "Matyk ir valdyk savo kompiuterį per internetą iš kito kompiuterio.",
    "screenshot": "../assets/bridge-home.png",
-   "version": "1.2.3",
+   "version": "1.2.4",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/bridge/releases/tag/v1.2.3",
+   "release": "https://github.com/Vakajank-cy/bridge/releases/tag/v1.2.4",
    "source": "https://github.com/Vakajank-cy/bridge",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Bridge-Setup-1.2.3.exe",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-Setup-1.2.3.exe",
-     "size": 129470607
+     "name": "Bridge-Setup-1.2.4.exe",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-Setup-1.2.4.exe",
+     "size": 129470754
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Bridge-1.2.3-portable.exe",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-1.2.3-portable.exe",
-     "size": 77708916
+     "name": "Bridge-1.2.4-portable.exe",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-1.2.4-portable.exe",
+     "size": 77708608
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Bridge-1.2.3-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-1.2.3-mac-arm64.dmg",
-     "size": 103998055
+     "name": "Bridge-1.2.4-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-1.2.4-mac-arm64.dmg",
+     "size": 104023758
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Bridge-1.2.3-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-1.2.3-mac-x64.dmg",
-     "size": 108603164
+     "name": "Bridge-1.2.4-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-1.2.4-mac-x64.dmg",
+     "size": 108604745
     },
     {
      "os": "mac",
      "label": "Older Intel Mac",
-     "name": "Bridge-1.2.3-mac-legacy-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-1.2.3-mac-legacy-x64.dmg",
-     "size": 98720621
+     "name": "Bridge-1.2.4-mac-legacy-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-1.2.4-mac-legacy-x64.dmg",
+     "size": 98720907
     }
    ],
    "count": 5
@@ -525,65 +525,65 @@
    "name": "404 kambarys",
    "category": "life",
    "accent": "#ff453a",
-   "en": "Read the anime-style light novel \"Room 404\": academy action and horror, in English and Lithuanian.",
-   "lt": "Skaityk anime stiliaus knygą „404 kambarys“: akademijos veiksmas ir siaubas, lietuviškai ir angliškai.",
+   "en": "Read the anime-style light novel \"Room 404\": academy action and horror, in English, Lithuanian and Russian.",
+   "lt": "Skaityk anime stiliaus knygą „404 kambarys“: akademijos veiksmas ir siaubas, lietuviškai, angliškai ir rusiškai.",
    "screenshot": "../assets/room-404.jpg",
-   "version": "1.0.2",
-   "date": "2026-12-14",
-   "release": "https://github.com/Vakajank-cy/room-404/releases/tag/v1.0.2",
+   "version": "1.0.3",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/room-404/releases/tag/v1.0.3",
    "source": "https://github.com/Vakajank-cy/room-404",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "404-kambarys-Setup-1.0.2.exe",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-Setup-1.0.2.exe",
-     "size": 124115007
+     "name": "404-kambarys-Setup-1.0.3.exe",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-Setup-1.0.3.exe",
+     "size": 123584045
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "404-kambarys-1.0.2-portable.exe",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-1.0.2-portable.exe",
-     "size": 74462128
+     "name": "404-kambarys-1.0.3-portable.exe",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-1.0.3-portable.exe",
+     "size": 74564647
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "404-kambarys-1.0.2-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-1.0.2-mac-arm64.dmg",
-     "size": 98605109
+     "name": "404-kambarys-1.0.3-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-1.0.3-mac-arm64.dmg",
+     "size": 98723918
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "404-kambarys-1.0.2-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-1.0.2-mac-x64.dmg",
-     "size": 103205776
+     "name": "404-kambarys-1.0.3-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-1.0.3-mac-x64.dmg",
+     "size": 103325034
     },
     {
      "os": "android",
      "label": "APK",
      "name": "404-kambarys-app.apk",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-app.apk",
-     "size": 4752501
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.apk",
+     "size": 4951514
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "404-kambarys-app.ipa",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-app.ipa",
-     "size": 910346
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.ipa",
+     "size": 1050921
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "404-kambarys.html",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys.html",
-     "size": 680530
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys.html",
+     "size": 1205976
     }
    ],
-   "count": 10
+   "count": 0
   },
   {
    "id": "europos-keliai",
