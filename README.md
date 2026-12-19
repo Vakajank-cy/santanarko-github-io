@@ -29,7 +29,7 @@ The list is built from the newest GitHub release of every app by the [Update App
 | For Windows and my home PC | [Amber](https://github.com/Vakajank-cy/amber) (Mac-style shell), [Keeper](https://github.com/Vakajank-cy/keeper) (backups), [Nova Setup](https://github.com/Vakajank-cy/nova-setup) (installer), [Control Center](https://github.com/Vakajank-cy/control-center) (home PC dashboard), [Veil](https://github.com/Vakajank-cy/veil) (VPN with ad blocker) |
 | Everyday apps | [Pigiau](https://github.com/Vakajank-cy/pigiau) (grocery prices), [Recall](https://github.com/Vakajank-cy/recall) (study flashcards), [LithuaniaTV](https://github.com/Vakajank-cy/LithuaniaTV) (TV and radio), [Wave](https://github.com/Vakajank-cy/Wave) (music player) |
 | Games | [Europos Keliai](https://github.com/Vakajank-cy/europos-keliai) (transport simulator), [Drąsiai](https://github.com/Vakajank-cy/drasiai) (Truth or Dare) |
-| Radio and stories | [10 FM](https://github.com/Vakajank-cy/10fm) (my radio station), [Room 404](https://github.com/Vakajank-cy/room-404) (light novel), [Depeche Mode Radio](https://github.com/Vakajank-cy/Depechemoderadio), Intelligent Stories (YouTube) |
+| Radio and stories | [10 FM](https://github.com/Vakajank-cy/10fm) (my radio station), [10](https://github.com/Vakajank-cy/10-app) (phone app for 10 FM, 10 TV and Control Center), [Room 404](https://github.com/Vakajank-cy/room-404) (light novel), [Depeche Mode Radio](https://github.com/Vakajank-cy/Depechemoderadio), Intelligent Stories (YouTube) |
 
 ## How it is built
 
