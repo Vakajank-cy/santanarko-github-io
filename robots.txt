@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vakajank-cy.github.io/vakajank-cy-github-io/sitemap.xml

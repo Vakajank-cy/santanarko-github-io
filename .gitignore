@@ -1,3 +1,4 @@
+.dart_tool/
+__pycache__/
 build/
 node_modules/
-.dart_tool/

@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>App Store · Vakaris Jankauskas</title>
 <meta name="description" content="Download all apps by Vakaris Jonas Jankauskas: Nova Studio, Cadenza, Prism, Frameline, Bridge, Veil, Islet, Europos Keliai and more. Free and open source.">
+<link rel="canonical" href="https://vakajank-cy.github.io/vakajank-cy-github-io/store/">
+<meta name="author" content="Vakaris Jonas Jankauskas">
 <meta property="og:title" content="Vakaris' App Store">
 <meta property="og:description" content="All my apps in one place. Free and open source, for Windows, Mac, Linux and the web.">
 <meta property="og:image" content="https://vakajank-cy.github.io/vakajank-cy-github-io/assets/nova-studio.jpg">
@@ -107,7 +109,7 @@ footer{padding:40px 0 60px;color:var(--sub);font-size:13px;text-align:center}
   <a class="brand" href="../"><img src="icons/nova-studio.png" alt=""><span data-t="brand">Vakaris' App Store</span></a>
   <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 0 1 5.6 11.2l4.6 4.6-1.4 1.4-4.6-4.6A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg>
     <input id="q" type="search" autocomplete="off" aria-label="Search apps"></label>
-  <button class="lang" id="lang" aria-label="Language">LT</button>
+  <span id="langs" role="group" aria-label="Language"><button class="lang" data-lang="en">EN</button><button class="lang" data-lang="lt">LT</button><button class="lang" data-lang="ru">RU</button></span>
 </div></div>
 
 <main class="wrap">
@@ -140,8 +142,16 @@ const T = {
     on: 'Tavo sistema', smart: 'Windows gali parašyti „Windows protected your PC“: spausk More info → Run anyway. Programos dar nepasirašytos.', listUpdated: 'Atnaujinta', apps: 'programų',
     cats: { create: 'Kūryba', dev: 'Programuotojams', tools: 'Įrankiai', desktop: 'Darbalaukis', games: 'Žaidimai', media: 'Radijas, TV ir muzika', life: 'Kasdienai' },
     os: { windows: 'Windows', mac: 'Mac', linux: 'Linux', android: 'Android', ios: 'iPhone', web: 'Naršyklė' } },
+  ru: { brand: 'App Store Вакариса', title: 'Все мои приложения', lead: 'Бесплатные и с открытым кодом. Скачай нужное — обновляется само.', portfolio: 'Портфолио',
+    search: 'Поиск приложений', get: 'СКАЧАТЬ', open: 'ОТКРЫТЬ', view: 'СМОТРЕТЬ', all: 'Все', featured: 'Рекомендуем', version: 'Версия', size: 'Размер', category: 'Категория', system: 'Работает на', updated: 'Обновлено',
+    downloads: 'Загрузки', source: 'Код на GitHub', releases: 'Все версии', nothing: 'Ничего не найдено.', soon: 'Скоро можно будет скачать', yours: 'для твоего компьютера',
+    on: 'Твоя система', smart: 'Windows может написать «Windows protected your PC»: нажми More info → Run anyway. Приложения пока не подписаны.', listUpdated: 'Обновлено', apps: 'прилож.',
+    cats: { create: 'Творчество', dev: 'Для разработчиков', tools: 'Инструменты', desktop: 'Рабочий стол', games: 'Игры', media: 'Радио, ТВ и музыка', life: 'На каждый день' },
+    os: { windows: 'Windows', mac: 'Mac', linux: 'Linux', android: 'Android', ios: 'iPhone', web: 'Браузер' } },
 };
-let lang = (() => { try { return localStorage.getItem('store-lang') } catch { return null } })() || (/^lt/i.test(navigator.language) ? 'lt' : 'en');
+let lang = (() => { try { return localStorage.getItem('store-lang') } catch { return null } })() || (/^lt/i.test(navigator.language) ? 'lt' : /^(ru|uk|be|kk)/i.test(navigator.language) ? 'ru' : 'en');
+if (!T[lang]) lang = 'en';
+const LOC = { en: 'en-GB', lt: 'lt-LT', ru: 'ru-RU' };
 const t = (k) => T[lang][k] ?? T.en[k];
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -155,7 +165,7 @@ const OS = /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod/i.test(ua) || (/M
 let DATA = { apps: [] }, cat = 'all', query = '';
 
 const size = (b) => !b ? '' : b > 1e9 ? (b / 1073741824).toFixed(1) + ' GB' : b > 1e6 ? Math.round(b / 1048576) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
-const desc = (a) => (lang === 'lt' ? a.lt : a.en) || a.en;
+const desc = (a) => a[lang] || a.en;
 const systems = (a) => [...new Set(a.downloads.map((d) => d.os))];
 /** the best file for this visitor, or a browser version, or nothing */
 // (on iPhone the browser version comes first: an .ipa file needs sideloading)
@@ -180,13 +190,13 @@ function render() {
   document.documentElement.lang = lang;
   document.querySelectorAll('[data-t]').forEach((el) => (el.textContent = t(el.dataset.t)));
   $('#q').placeholder = t('search');
-  $('#lang').textContent = lang === 'lt' ? 'EN' : 'LT';
+  document.querySelectorAll('[data-lang]').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.lang === lang); b.style.color = b.dataset.lang === lang ? 'var(--text, #1d1d1f)' : ''; });
   $('#osnote').textContent = `${t('on')}: ${t('os')[OS]}`;
   const cats = ['all', ...ORDER.filter((c) => DATA.apps.some((a) => a.category === c))];
   $('#chips').innerHTML = cats.map((c) => `<button class="chip" data-cat="${c}" aria-pressed="${c === cat}">${esc(c === 'all' ? t('all') : t('cats')[c])}</button>`).join('');
 
   const q = query.trim().toLowerCase();
-  const match = (a) => (cat === 'all' || a.category === cat) && (!q || [a.name, a.en, a.lt, a.id].join(' ').toLowerCase().includes(q));
+  const match = (a) => (cat === 'all' || a.category === cat) && (!q || [a.name, a.en, a.lt, a.ru, a.id].join(' ').toLowerCase().includes(q));
   const shown = DATA.apps.filter(match);
 
   const feat = cat === 'all' && !q ? DATA.apps.filter((a) => a.featured && a.screenshot) : [];
@@ -198,7 +208,7 @@ function render() {
   const groups = cat === 'all' && !q ? ORDER.map((c) => [c, shown.filter((a) => a.category === c)]).filter(([, l]) => l.length) : [[cat === 'all' ? null : cat, shown]];
   $('#list').innerHTML = shown.length ? groups.map(([c, l]) => `<section>${c ? `<h2>${esc(t('cats')[c])}<small>${l.length}</small></h2>` : '<h2></h2>'}<div class="grid">${l.map(row).join('')}</div></section>`).join('')
     : `<p class="empty">${t('nothing')}</p>`;
-  if (DATA.updated) $('#upd').textContent = `${t('listUpdated')} ${new Date(DATA.updated).toLocaleDateString(lang === 'lt' ? 'lt-LT' : 'en-GB')} · ${DATA.apps.length} ${t('apps')}`;
+  if (DATA.updated) $('#upd').textContent = `${t('listUpdated')} ${new Date(DATA.updated).toLocaleDateString(LOC[lang])} · ${DATA.apps.length} ${t('apps')}`;
 }
 
 function openApp(id) {
@@ -214,7 +224,7 @@ function openApp(id) {
       <div><h3 id="dname">${esc(a.name)}</h3><p>${esc(t('cats')[a.category])}</p>${getButton(a, true)}</div></div>
     <div class="facts">
       <div><small>${t('version')}</small><b>${esc(a.version || '–')}</b></div>
-      <div><small>${t('updated')}</small><b>${a.date ? esc(new Date(a.date).toLocaleDateString(lang === 'lt' ? 'lt-LT' : 'en-GB', { day: 'numeric', month: 'short' })) : '–'}</b></div>
+      <div><small>${t('updated')}</small><b>${a.date ? esc(new Date(a.date).toLocaleDateString(LOC[lang], { day: 'numeric', month: 'short' })) : '–'}</b></div>
       ${total ? `<div><small>${t('size')}</small><b>${total}</b></div>` : ''}
       <div><small>${t('system')}</small><b>${systems(a).length || '–'}</b></div>
     </div>
@@ -244,7 +254,7 @@ document.addEventListener('keydown', (e) => { const r = e.target.closest?.('.row
 $('#sheet').addEventListener('close', () => history.replaceState(null, '', location.pathname));
 $('#sheet').addEventListener('click', (e) => { if (e.target.id === 'sheet') e.target.close(); });
 $('#q').addEventListener('input', (e) => { query = e.target.value; render(); });
-$('#lang').onclick = () => { lang = lang === 'lt' ? 'en' : 'lt'; try { localStorage.setItem('store-lang', lang) } catch {} render(); if ($('#sheet').open) openApp(location.hash.slice(1)); };
+document.querySelectorAll('[data-lang]').forEach((b) => b.onclick = () => { lang = b.dataset.lang; try { localStorage.setItem('store-lang', lang) } catch {} render(); if ($('#sheet').open) openApp(location.hash.slice(1)); });
 
 fetch('apps.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => {
   DATA = d; render();

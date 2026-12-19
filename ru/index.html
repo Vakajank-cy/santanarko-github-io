@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vakaris Jonas Jankauskas — портфолио | Vakajank-cy</title>
+<meta name="description" content="Vakaris Jonas Jankauskas (Vakajank-cy) — молодой разработчик из Литвы: приложения, инструменты для программистов, игры, радиостанция и истории. Всё с открытым кодом на GitHub.">
+<meta property="og:title" content="Vakaris Jonas Jankauskas — портфолио">
+<meta property="og:description" content="Более 20 проектов с открытым кодом: музыкальная студия, среда разработки, удалённый рабочий стол, Dynamic Island для Windows и другое.">
+<meta property="og:image" content="https://vakajank-cy.github.io/vakajank-cy-github-io/assets/nova-studio.jpg">
+<!-- seo -->
+<link rel="alternate" hreflang="en" href="https://vakajank-cy.github.io/vakajank-cy-github-io/">
+<link rel="alternate" hreflang="lt" href="https://vakajank-cy.github.io/vakajank-cy-github-io/lt/">
+<link rel="alternate" hreflang="ru" href="https://vakajank-cy.github.io/vakajank-cy-github-io/ru/">
+<link rel="alternate" hreflang="x-default" href="https://vakajank-cy.github.io/vakajank-cy-github-io/">
+<meta property="og:url" content="https://vakajank-cy.github.io/vakajank-cy-github-io/ru/">
+<meta property="og:type" content="profile">
+<meta property="profile:first_name" content="Vakaris">
+<meta property="profile:last_name" content="Jankauskas">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Vakaris Jonas Jankauskas">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Vakaris Jonas Jankauskas", "alternateName": ["Vakaris Jankauskas", "Vakajank-cy"], "url": "https://vakajank-cy.github.io/vakajank-cy-github-io/", "image": "https://vakajank-cy.github.io/vakajank-cy-github-io/assets/nova-studio.jpg", "description": "Vakaris Jonas Jankauskas (Vakajank-cy) — молодой разработчик из Литвы: приложения, инструменты для программистов, игры, радиостанция и истории. Всё с открытым кодом на GitHub.", "nationality": {"@type": "Country", "name": "Lithuania"}, "homeLocation": {"@type": "Country", "name": "Lithuania"}, "knowsLanguage": ["lt", "en"], "knowsAbout": ["Software development", "JavaScript", "Go", "C++", "Python", "Electron", "Godot", "Android", "iOS"], "sameAs": ["https://github.com/Vakajank-cy"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Vakaris Jonas Jankauskas", "url": "https://vakajank-cy.github.io/vakajank-cy-github-io/", "inLanguage": ["en", "lt", "ru"]}</script>
+<!-- /seo -->
+<link rel="canonical" href="https://vakajank-cy.github.io/vakajank-cy-github-io/ru/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday personal site, calm and product-like
+   IDEA an apple.com product page: each project shown like a product tile
+   PICTURE a laptop running his own desktop (Amber + Islet + Nova Studio), then drawn tiles per project
+   COLOUR white / #f5f5f7 tiles, ink #1d1d1f, link blue #0071e3, project accents; night is black with #161617 tiles
+   TYPE Inter 700 display + Inter text
+   LAYOUT title across the top, laptop full width below; tiles in a 2-column bento, 1 column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--tile:light-dark(#f5f5f7,#161617);--ink:light-dark(#1d1d1f,#f5f5f7);--sub:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#d2d2d7,#333336);--link:light-dark(#0066cc,#2997ff);--btn:#0071e3}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--btn);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px)}
+svg{display:block;width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:52px}
+.nav b{font-weight:600;font-size:15px;margin-right:auto;white-space:nowrap}
+.nav .handle{font-weight:400;color:var(--sub);margin-left:6px}
+@media(max-width:640px){.nav .handle{display:none}}
+.nav a{color:var(--ink);font-size:14px;opacity:.85;white-space:nowrap}
+.nav a:hover{opacity:1;text-decoration:none}
+@media(max-width:480px){.nav .wrap{gap:16px}.nav .hide{display:none}}
+</style>
+<nav class="nav"><div class="wrap">
+  <b>Vakaris J. Jankauskas <span class="handle">@Vakajank-cy</span></b>
+  <a href="#work">Работы</a>
+  <a href="#more" class="hide">Все проекты</a>
+  <a href="#about" class="hide">Обо мне</a>
+  <a href="../store/"><b style="font-weight:600;margin:0">App Store</b></a>
+  <a href="https://github.com/Vakajank-cy">GitHub</a>
+  <span class="langs" style="display:inline-flex;gap:10px"><a href="../" hreflang="en" lang="en">EN</a><a href="../lt/" hreflang="lt" lang="lt">LT</a><a href="../ru/" hreflang="ru" lang="ru" aria-current="true" style="font-weight:700">RU</a></span>
+</div></nav>
+
+<style>
+.hero{text-align:center;padding:clamp(40px,7vw,88px) 0 0}
+.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:0;text-wrap:balance}
+.hero p{font-size:clamp(19px,2.4vw,24px);line-height:1.35;color:var(--sub);margin:14px auto 0;max-width:30em;text-wrap:balance}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:980px;background:var(--btn);color:#fff;font-size:16px;font-weight:500}
+.btn:hover{text-decoration:none;background:#0077ed}
+.btn.ghost{background:transparent;color:var(--link);border:1px solid var(--link)}
+.lap{max-width:980px;margin:clamp(32px,5vw,56px) auto 0}
+.islet-pill{animation:breathe 4s ease-in-out infinite;transform-origin:600px 77px}
+.dk,.win{cursor:pointer}
+.dk .ico{transform-box:fill-box;transform-origin:50% 100%;transition:transform .18s ease}
+.dk:hover .ico,.dk:focus-visible .ico{transform:scale(1.28) translateY(-3px)}
+.dk .tip{opacity:0;transition:opacity .15s;pointer-events:none}
+.dk:hover .tip,.dk:focus-visible .tip{opacity:1}
+.dk:focus{outline:none}.dk:focus-visible .ico>rect:first-child{stroke:#fff;stroke-width:3}
+.dk.jump .ico{animation:jump .45s ease-out}
+@keyframes jump{0%,100%{transform:translateY(0)}40%{transform:translateY(-22px)}70%{transform:translateY(-6px)}}
+.win{transition:opacity .2s}.win:hover{opacity:.93}
+.hint{margin:14px 0 0;color:var(--sub);font-size:14px}
+:target,.lit{animation:flash 1.6s ease-out}
+@keyframes flash{0%{box-shadow:0 0 0 4px var(--btn)}100%{box-shadow:0 0 0 4px transparent}}
+@keyframes breathe{0%,100%{transform:scaleX(1)}50%{transform:scaleX(1.06)}}
+</style>
+<header class="hero wrap">
+  <h1>Vakaris Jonas Jankauskas</h1>
+  <p>Разработчик из Литвы. Создаю приложения, инструменты для программистов, оболочки рабочего стола, игры, радиостанцию и истории. Каждый выпущенный проект — с открытым кодом на GitHub.</p>
+  <div class="cta">
+    <a class="btn" href="#work">Мои проекты</a>
+    <a class="btn ghost" href="https://github.com/Vakajank-cy">Профиль на GitHub</a>
+  </div>
+  <div class="lap" role="img" aria-label="A MacBook showing Nova Studio editing the Pigiau app, with Islet at the top of the screen and a dock of my projects">
+  <svg viewBox="0 0 1200 720">
+    <defs>
+      <linearGradient id="wBase" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1f6b"/><stop offset=".5" stop-color="#5b2a8c"/><stop offset="1" stop-color="#0d1440"/></linearGradient>
+      <linearGradient id="wA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a3d"/><stop offset=".5" stop-color="#ff4f8b"/><stop offset="1" stop-color="#9b5cff"/></linearGradient>
+      <linearGradient id="wB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a7bff"/><stop offset="1" stop-color="#7a4dff"/></linearGradient>
+      <linearGradient id="wC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ff6a6a"/></linearGradient>
+      <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f2f4"/><stop offset=".45" stop-color="#d4d6db"/><stop offset="1" stop-color="#9ea1a8"/></linearGradient>
+      <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9cbd0"/><stop offset="1" stop-color="#7d8087"/></linearGradient>
+      <linearGradient id="glassW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#f4f5f8" stop-opacity=".82"/></linearGradient>
+      <linearGradient id="dockG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity=".18"/></linearGradient>
+      <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <linearGradient id="ic1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ac8fa"/><stop offset="1" stop-color="#0a5cff"/></linearGradient>
+      <linearGradient id="ic2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb340"/><stop offset="1" stop-color="#ff7a00"/></linearGradient>
+      <linearGradient id="ic3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fe08a"/><stop offset="1" stop-color="#1f9d4d"/></linearGradient>
+      <linearGradient id="ic4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f8cff"/><stop offset="1" stop-color="#4b3fd6"/></linearGradient>
+      <linearGradient id="ic5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b8a"/><stop offset="1" stop-color="#e0115f"/></linearGradient>
+      <linearGradient id="ic6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a52"/><stop offset="1" stop-color="#16161a"/></linearGradient>
+      <linearGradient id="ic7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#e0a800"/></linearGradient>
+      <linearGradient id="ic8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ee3ff"/><stop offset="1" stop-color="#1aa0c7"/></linearGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+      <filter id="wsh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".45"/></filter>
+      <clipPath id="scr"><rect x="150" y="30" width="900" height="566" rx="10"/></clipPath>
+      <clipPath id="win"><rect x="235" y="112" width="560" height="360" rx="14"/></clipPath>
+      <g id="code"><rect x="0" y="0" width="96" height="7" rx="3.5" fill="#af52de"/><rect x="104" y="0" width="70" height="7" rx="3.5" fill="#8e8e93"/><rect x="14" y="18" width="54" height="7" rx="3.5" fill="#0a84ff"/><rect x="76" y="18" width="110" height="7" rx="3.5" fill="#8e8e93"/><rect x="14" y="36" width="140" height="7" rx="3.5" fill="#ff9500"/><rect x="28" y="54" width="80" height="7" rx="3.5" fill="#8e8e93"/><rect x="116" y="54" width="46" height="7" rx="3.5" fill="#34c759"/><rect x="0" y="72" width="24" height="7" rx="3.5" fill="#af52de"/></g>
+    </defs>
+
+    <ellipse cx="600" cy="668" rx="540" ry="16" fill="#000" opacity=".16" filter="url(#soft)"/>
+
+    <rect x="134" y="14" width="932" height="598" rx="28" fill="#0a0a0b"/>
+    <rect x="135.5" y="15.5" width="929" height="595" rx="26.5" fill="none" stroke="#45464b" stroke-width="3"/>
+
+    <g clip-path="url(#scr)">
+      <rect x="150" y="30" width="900" height="566" fill="url(#wBase)"/>
+      <g filter="url(#soft)">
+        <path d="M120 420 C300 300 460 470 640 380 S940 250 1090 330 V640 H120Z" fill="url(#wB)" opacity=".85"/>
+        <path d="M120 470 C320 380 470 560 700 470 S960 400 1090 450 V640 H120Z" fill="url(#wA)" opacity=".9"/>
+        <path d="M120 550 C330 500 520 610 760 560 S1000 520 1090 560 V640 H120Z" fill="url(#wC)" opacity=".8"/>
+        <circle cx="900" cy="150" r="120" fill="#ff7ab6" opacity=".35"/>
+      </g>
+
+      <rect x="150" y="30" width="900" height="24" fill="#000" opacity=".22"/>
+      <path d="M170 36c3.6 0 6.2 4.4 6.2 7.4 0 3-2.4 5.2-6.2 5.2s-6.2-2.2-6.2-5.2c0-3 2.6-7.4 6.2-7.4z" fill="#fff"/>
+      <g font-family="Inter,-apple-system,sans-serif" font-size="11.5" fill="#fff"><text x="188" y="46" font-weight="700">Nova Studio</text><text x="272" y="46">File</text><text x="304" y="46">Edit</text><text x="337" y="46">View</text><text x="374" y="46">Build</text><text x="414" y="46">Window</text><text x="990" y="46" font-weight="500">Mon 15:49</text></g>
+      <g fill="#fff"><rect x="912" y="38" width="20" height="10" rx="3" fill="none" stroke="#fff" stroke-width="1.4"/><rect x="914.5" y="40.5" width="13" height="5" rx="1.5"/><rect x="933.5" y="41" width="1.8" height="4" rx=".9"/><path d="M955 47a8 8 0 0 1 12 0l-1.6 1.6a5.7 5.7 0 0 0-8.8 0zM951.6 43.6a12.6 12.6 0 0 1 18.8 0l-1.6 1.6a10.3 10.3 0 0 0-15.6 0z" opacity=".95"/></g>
+
+      <path d="M540 30h120v10a12 12 0 0 1-12 12h-96a12 12 0 0 1-12-12z" fill="#0a0a0b"/>
+      <a href="#p-islet" class="win" aria-label="Islet"><title>Islet</title><g class="islet-pill">
+        <rect x="492" y="58" width="216" height="38" rx="19" fill="#000"/>
+        <rect x="501" y="64" width="26" height="26" rx="7" fill="url(#ic4)"/>
+        <g fill="#fff"><rect x="508" y="74" width="2.4" height="10" rx="1.2"/><rect x="512.5" y="70" width="2.4" height="14" rx="1.2"/><rect x="517" y="72" width="2.4" height="12" rx="1.2"/></g>
+        <text x="535" y="75" font-family="Inter,sans-serif" font-size="10.5" font-weight="600" fill="#fff">10 FM</text>
+        <text x="535" y="88" font-family="Inter,sans-serif" font-size="9.5" fill="#a1a1a6">Live radio</text>
+        <g fill="#30d158"><rect x="654" y="72" width="3" height="10" rx="1.5"/><rect x="660" y="67" width="3" height="20" rx="1.5"/><rect x="666" y="70" width="3" height="14" rx="1.5"/><rect x="672" y="65" width="3" height="24" rx="1.5"/><rect x="678" y="71" width="3" height="12" rx="1.5"/><rect x="684" y="68" width="3" height="18" rx="1.5"/></g>
+      </g></a>
+
+      <a href="#p-nova" class="win" aria-label="Nova Studio"><title>Nova Studio</title><g filter="url(#wsh)"><rect x="235" y="112" width="560" height="360" rx="14" fill="url(#glassW)"/></g>
+      <g clip-path="url(#win)">
+        <rect x="235" y="112" width="560" height="36" fill="#fff" opacity=".6"/>
+        <rect x="235" y="148" width="132" height="324" fill="#eef0f5" opacity=".85"/>
+        <g fill="#1d1d1f" opacity=".42"><rect x="251" y="168" width="70" height="7" rx="3.5"/><rect x="251" y="210" width="84" height="7" rx="3.5"/><rect x="251" y="231" width="60" height="7" rx="3.5"/><rect x="251" y="252" width="76" height="7" rx="3.5"/></g>
+        <rect x="243" y="182" width="116" height="22" rx="7" fill="#0a84ff" opacity=".16"/><rect x="251" y="189" width="64" height="7" rx="3.5" fill="#0a84ff"/>
+        <use href="#code" x="385" y="170"/><use href="#code" x="385" y="268"/><use href="#code" x="385" y="366"/>
+        <g font-family="ui-monospace,Menlo,monospace" font-size="9" fill="#aeaeb2"><text x="372" y="177" text-anchor="end">1</text><text x="372" y="195" text-anchor="end">2</text><text x="372" y="213" text-anchor="end">3</text><text x="372" y="231" text-anchor="end">4</text></g>
+        <rect x="617" y="160" width="160" height="300" rx="0" fill="#f2f2f7" opacity=".7"/>
+        <rect x="640" y="172" width="114" height="232" rx="22" fill="#1d1d1f"/>
+        <rect x="646" y="178" width="102" height="220" rx="17" fill="#fff"/>
+        <rect x="681" y="182" width="32" height="8" rx="4" fill="#1d1d1f"/>
+        <text x="656" y="210" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#1d1d1f">Pigiau</text>
+        <g font-family="Inter,sans-serif" font-size="8" fill="#1d1d1f"><text x="656" y="232">Lidl</text><text x="656" y="254">Maxima</text><text x="656" y="276">Rimi</text><text x="656" y="298">Iki</text><text x="656" y="320">Norfa</text></g>
+        <rect x="694" y="225" width="46" height="9" rx="4.5" fill="#34c759"/><rect x="694" y="247" width="40" height="9" rx="4.5" fill="#d1d1d6"/><rect x="694" y="269" width="34" height="9" rx="4.5" fill="#d1d1d6"/><rect x="694" y="291" width="42" height="9" rx="4.5" fill="#d1d1d6"/><rect x="694" y="313" width="30" height="9" rx="4.5" fill="#d1d1d6"/>
+        <rect x="656" y="352" width="82" height="26" rx="13" fill="#34c759"/><text x="697" y="369" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" font-weight="600" fill="#fff">Cheapest: Lidl</text>
+        <rect x="653" y="420" width="88" height="26" rx="13" fill="#0a84ff"/><text x="697" y="437" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="#fff">Build .ipa</text>
+      </g>
+      <circle cx="255" cy="130" r="6" fill="#ff5f57"/><circle cx="275" cy="130" r="6" fill="#febc2e"/><circle cx="295" cy="130" r="6" fill="#28c840"/>
+      <text x="515" y="134" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="600" fill="#1d1d1f">Pigiau — Nova Studio</text></a>
+
+      <a href="#p-bridge" class="win" aria-label="Bridge"><title>Bridge</title><g filter="url(#wsh)"><rect x="820" y="150" width="200" height="120" rx="14" fill="url(#glassW)"/></g>
+      <text x="838" y="176" font-family="Inter,sans-serif" font-size="10.5" font-weight="600" fill="#1d1d1f">Bridge</text>
+      <circle cx="1002" cy="172" r="4" fill="#30d158"/>
+      <text x="838" y="208" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#1d1d1f">482 915 307</text>
+      <rect x="838" y="226" width="164" height="26" rx="8" fill="#0a84ff"/><text x="920" y="243" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" font-weight="600" fill="#fff">Connect</text></a>
+
+      <rect x="327" y="516" width="546" height="66" rx="22" fill="url(#dockG)" stroke="#fff" stroke-opacity=".35"/>
+      <rect x="803" y="530" width="1" height="40" fill="#fff" opacity=".45"/>
+      <a href="#p-nova" class="dk" aria-label="Nova Studio"><title>Nova Studio</title><g class="ico"><rect x="341" y="527" width="46" height="46" rx="11" fill="url(#ic1)"/><path d="M364 538l3.4 8.6 8.6 3.4-8.6 3.4-3.4 8.6-3.4-8.6-8.6-3.4 8.6-3.4z" fill="#fff"/><rect x="341" y="527" width="46" height="46" fill="transparent"/></g><g class="tip"><rect x="317" y="482" width="95" height="24" rx="7" fill="#1d1d1f" fill-opacity=".86"/><text x="364" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="500" fill="#fff">Nova Studio</text></g></a>
+      <a href="#p-islet" class="dk" aria-label="Islet"><title>Islet</title><g class="ico"><rect x="399" y="527" width="46" height="46" rx="11" fill="url(#ic2)"/><rect x="408" y="544" width="28" height="12" rx="6" fill="#000"/><rect x="399" y="527" width="46" height="46" fill="transparent"/></g><g class="tip"><rect x="394" y="482" width="55" height="24" rx="7" fill="#1d1d1f" fill-opacity=".86"/><text x="422" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="500" fill="#fff">Islet</text></g></a>
+      <a href="#p-bridge" class="dk" aria-label="Bridge"><title>Bridge</title><g class="ico"><rect x="457" y="527" width="46" height="46" rx="11" fill="url(#ic8)"/><path d="M467 550h26M487 544l6 6-6 6M473 544l-6 6 6 6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="457" y="527" width="46" height="46" fill="transparent"/></g><g class="tip"><rect x="449" y="482" width="62" height="24" rx="7" fill="#1d1d1f" fill-opacity=".86"/><text x="480" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="500" fill="#fff">Bridge</text></g></a>
+      <a href="#p-pigiau" class="dk" aria-label="Pigiau"><title>Pigiau</title><g class="ico"><rect x="515" y="527" width="46" height="46" rx="11" fill="url(#ic3)"/><text x="538" y="557" text-anchor="middle" font-family="Inter,sans-serif" font-size="20" font-weight="700" fill="#fff">€</text><rect x="515" y="527" width="46" height="46" fill="transparent"/></g><g class="tip"><rect x="507" y="482" width="62" height="24" rx="7" fill="#1d1d1f" fill-opacity=".86"/><text x="538" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="500" fill="#fff">Pigiau</text></g></a>
+      <a href="#p-ltv" class="dk" aria-label="LithuaniaTV"><title>LithuaniaTV</title><g class="ico"><rect x="573" y="527" width="46" height="46" rx="11" fill="#fff"/><rect x="581" y="538" width="30" height="8" fill="#fdb913"/><rect x="581" y="546" width="30" height="8" fill="#006a44"/><rect x="581" y="554" width="30" height="8" fill="#c1272d"/><rect x="573" y="527" width="46" height="46" fill="transparent"/></g><g class="tip"><rect x="549" y="482" width="95" height="24" rx="7" fill="#1d1d1f" fill-opacity=".86"/><text x="596" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="500" fill="#fff">LithuaniaTV</text></g></a>
+      <a href="#p-fm" class="dk" aria-label="10 FM"><title>10 FM</title><g class="ico"><rect x="631" y="527" width="46" height="46" rx="11" fill="url(#ic4)"/><text x="654" y="556" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="800" fill="#fff">FM</text><rect x="631" y="527" width="46" height="46" fill="transparent"/></g><g class="tip"><rect x="626" y="482" width="55" height="24" rx="7" fill="#1d1d1f" fill-opacity=".86"/><text x="654" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="500" fill="#fff">10 FM</text></g></a>
+      <a href="#p-room" class="dk" aria-label="Room 404"><title>Room 404</title><g class="ico"><rect x="689" y="527" width="46" height="46" rx="11" fill="url(#ic6)"/><text x="712" y="556" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="800" fill="#bf5af2">404</text><rect x="689" y="527" width="46" height="46" fill="transparent"/></g><g class="tip"><rect x="675" y="482" width="75" height="24" rx="7" fill="#1d1d1f" fill-opacity=".86"/><text x="712" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="500" fill="#fff">Room 404</text></g></a>
+      <a href="#p-yt" class="dk" aria-label="Intelligent Stories"><title>Intelligent Stories</title><g class="ico"><rect x="747" y="527" width="46" height="46" rx="11" fill="url(#ic5)"/><path d="M764 539l15 11-15 11z" fill="#fff"/><rect x="747" y="527" width="46" height="46" fill="transparent"/></g><g class="tip"><rect x="696" y="482" width="147" height="24" rx="7" fill="#1d1d1f" fill-opacity=".86"/><text x="770" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="500" fill="#fff">Intelligent Stories</text></g></a>
+      <a href="#about" class="dk" aria-label="My story"><title>My story</title><g class="ico"><rect x="813" y="527" width="46" height="46" rx="11" fill="url(#ic7)"/><path d="M826 542h20M826 550h20M826 558h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/><rect x="813" y="527" width="46" height="46" fill="transparent"/></g><g class="tip"><rect x="799" y="482" width="75" height="24" rx="7" fill="#1d1d1f" fill-opacity=".86"/><text x="836" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="500" fill="#fff">My story</text></g></a>
+      <g fill="#fff" opacity=".85"><circle cx="364" cy="579" r="1.8"/><circle cx="422" cy="579" r="1.8"/><circle cx="480" cy="579" r="1.8"/></g>
+      <rect x="150" y="30" width="900" height="566" fill="url(#shine)" pointer-events="none"/>
+    </g>
+
+    <rect x="138" y="604" width="924" height="8" fill="#1c1c1e"/>
+    <path d="M52 612h1096c6 0 9 4 7 8l-6 10c-4 7-11 11-20 13-60 9-420 12-529 12s-469-3-529-12c-9-2-16-6-20-13l-6-10c-2-4 1-8 7-8z" fill="url(#alu)"/>
+    <path d="M60 634c120 10 400 16 540 16s420-6 540-16" stroke="url(#lip)" stroke-width="3" fill="none" opacity=".7"/>
+    <path d="M528 612h144v3c0 5-4 8-10 8H538c-6 0-10-3-10-8z" fill="#aeb1b7"/>
+    <rect x="52" y="612" width="1096" height="2" fill="#fff" opacity=".7"/>
+  </svg>
+  </div>
+  <p class="hint">Нажми на приложение в доке, чтобы перейти к нему.</p>
+</header>
+
+<style>
+.why{padding:clamp(48px,7vw,88px) 0 0}
+.why-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.why-i{border-top:2px solid var(--ink);padding-top:14px}
+.why-i h3{font-size:19px;letter-spacing:-.01em;margin:0 0 6px;line-height:1.25}
+.why-i p{margin:0;color:var(--sub);font-size:15px}
+@media(max-width:900px){.why-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.why-g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="why wrap" aria-label="Что я создаю">
+  <div class="why-g">
+    <div class="why-i"><h3>Настоящие программы для компьютера, а не только сайты</h3><p>Среда разработки, инструмент удалённого рабочего стола и дополнение для Windows, которые устанавливаются как обычные программы.</p></div>
+    <div class="why-i"><h3>Много платформ</h3><p>Windows, Mac, Linux, iPhone, Android и браузер.</p></div>
+    <div class="why-i"><h3>Код и творчество</h3><p>Приложения и инструменты, а ещё роман, радиостанция и фильмы, созданные ИИ.</p></div>
+    <div class="why-i"><h3>Открытый код и настоящие релизы</h3><p>Открытый код на GitHub и установщики, которые может скачать любой.</p></div>
+  </div>
+</section>
+
+<style>
+#work{padding:clamp(56px,8vw,110px) 0 0}
+.sec-h{font-size:clamp(32px,4.6vw,48px);line-height:1.08;letter-spacing:-.025em;font-weight:700;margin:0 0 10px;text-wrap:balance}
+.sec-p{color:var(--sub);font-size:19px;margin:0 0 32px;max-width:38em}
+.feat{background:var(--tile);border-radius:28px;padding:clamp(24px,4vw,48px);margin-bottom:20px}
+.feat-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,4vw,48px);align-items:center}
+.feat h3{font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+.feat .lead{font-size:19px;color:var(--sub);margin:0 0 16px}
+.shot{border-radius:16px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 18px 40px -18px rgba(0,0,0,.35);background:#000}
+.shot img{display:block;width:100%;height:auto}
+.shots{display:grid;gap:14px}
+.shots .pill{background:transparent;box-shadow:none;border-radius:0}
+.shots .pill img{width:auto;max-width:100%;height:44px;margin:0 auto}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.stack li{font-size:13px;font-weight:500;padding:4px 11px;border-radius:980px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:clamp(24px,3.5vw,40px);padding-top:clamp(20px,3vw,32px);border-top:1px solid var(--line)}
+.cols h4{font-size:17px;margin:0 0 6px;font-weight:600;color:var(--c)}
+.cols p{margin:0;font-size:16px;color:var(--sub)}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:980px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);margin-bottom:12px}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-size:17px}
+.links a{white-space:nowrap}.links a::after{content:" ›"}.soon{color:var(--sub);font-size:15px}.fm-play{font:inherit;font-size:15px;font-weight:600;color:#fff;background:#5e5ce6;border:0;border-radius:980px;padding:6px 14px;cursor:pointer;margin-right:4px}.fm-play.on{background:#ff3b30}
+.other-h{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.02em;margin:clamp(48px,7vw,80px) 0 6px;font-weight:700}
+.other-p{color:var(--sub);margin:0 0 20px;font-size:17px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.jump a{font-size:14px;font-weight:500;padding:6px 14px;border-radius:980px;background:var(--tile);color:var(--ink)}.jump a:hover{text-decoration:none;background:color-mix(in srgb,var(--btn) 14%,var(--tile))}
+.grp-h{font-size:21px;letter-spacing:-.01em;margin:36px 0 2px;font-weight:600}.grp-p{color:var(--sub);margin:0 0 16px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--tile);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.card h3{font-size:22px;letter-spacing:-.015em;margin:0 0 6px}
+.card p{margin:0 0 12px;color:var(--sub);font-size:15px;flex:1}
+.card .stack{margin-bottom:14px}.card .stack li{font-size:12px;padding:3px 9px}
+.card .links{font-size:15px;gap:14px}
+.card .cover{border-radius:12px;overflow:hidden;margin:-4px 0 14px}.card .cover img{display:block;width:100%;height:auto}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.feat-top{grid-template-columns:minmax(0,1fr)}.feat-top .shots{order:-1}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work" class="wrap">
+  <h2 class="sec-h">Главные проекты</h2>
+  <p class="sec-p">Более 20 выпущенных проектов. Эти четыре — самые большие: законченные, используются каждый день, с открытым кодом и загрузками на GitHub.</p>
+
+  <article class="feat" id="p-cadenza" style="--c:#8b6cff">
+    <div class="feat-top">
+      <div>
+        <span class="chip">v1.3.0 · 19 дек. 2026 · Windows, Mac, Linux</span>
+        <h3>Cadenza</h3>
+        <p class="lead">Бесплатная музыкальная студия с открытым кодом, как Logic Pro: записывай, сочиняй в пиано-ролле, своди с эффектами и экспортируй песни. Новое в 1.3: более 50 инструментов — аккорды, арпеджиатор, бой, генератор мелодий, экспорт MIDI, автосохранение и мастер-лимитер.</p>
+        <ul class="stack"><li>C++20</li><li>JUCE</li><li>Tracktion Engine</li><li>VST3 / AU</li><li>CMake</li><li>GitHub Actions</li></ul>
+        <div class="links"><a href="https://github.com/Vakajank-cy/cadenza">Открыть на GitHub</a><a href="https://github.com/Vakajank-cy/cadenza/releases/latest">Скачать</a></div>
+      </div>
+      <div class="shots"><div class="shot"><img src="../assets/cadenza.jpg" width="1480" height="920" alt="Cadenza with drum, synth and audio tracks, and the piano roll open on a drum beat" loading="lazy"></div></div>
+    </div>
+    <div class="cols">
+      <div><h4>Проблема</h4><p>Logic Pro работает только на Mac и стоит денег, а большинство бесплатных музыкальных программ выглядят устаревшими. Я хотел современную студию, которую любой может бесплатно скачать на любой компьютер.</p></div>
+      <div><h4>Как это работает</h4><p>Нативное приложение на C++ на базе Tracktion Engine — аудиодвижка, на котором работает Waveform DAW. В нём есть сэмплированные инструменты (фортепиано, струнные, гитара и другие), синтезатор с пресетами, драм-секвенсор, библиотека лупов, автоматизация, группы и посылы на реверберацию, экспорт MP3 и меню на английском и литовском.</p></div>
+      <div><h4>Самое сложное</h4><p>Убедиться, что она действительно звучит, а не просто компилируется. В Cadenza есть встроенный самотест: он пишет песню, экспортирует её и проверяет звук — при каждой сборке для Windows, Mac и Linux.</p></div>
+    </div>
+  </article>
+
+  <article class="feat" id="p-nova" style="--c:#0071e3">
+    <div class="feat-top">
+      <div>
+        <span class="chip">v1.2.6 · 19 дек. 2026 · Windows, Mac, Linux</span>
+        <h3>Nova Studio</h3>
+        <p class="lead">Среда разработки в стиле Xcode, которая собирает приложения для iPhone, Android, Windows, Mac, Linux и браузера в одном месте — даже на ПК с Windows. Новое: учитель кода с Gemini AI, который объясняет код, находит ошибки и даёт уроки с заданиями, а также разделённый экран, встроенный эмулятор Android и проекты для сборки своей Android OS.</p>
+        <ul class="stack"><li>Electron</li><li>JavaScript</li><li>Monaco Editor</li><li>Capacitor</li><li>GitHub Actions</li><li>NSIS</li><li>Android SDK</li><li>AOSP</li><li>Gemini AI</li></ul>
+        <div class="links"><a href="https://github.com/Vakajank-cy/nova-studio">Открыть на GitHub</a><a href="https://github.com/Vakajank-cy/nova-studio/releases/latest">Скачать</a></div>
+      </div>
+      <div class="shots"><div class="shot"><img src="../assets/nova-studio.jpg" width="1456" height="762" alt="Nova Studio editing the Pigiau app, with a live iPhone preview" loading="lazy"></div></div>
+    </div>
+    <div class="cols">
+      <div><h4>Проблема</h4><p>Xcode работает только на Mac, а Android Studio тяжёлая. Я хотел один простой инструмент, где любой может написать или визуально собрать приложение и получить установочный файл для любой системы.</p></div>
+      <div><h4>Как это работает</h4><p>Приложение на Electron с движком редактора VS Code (Monaco), визуальным конструктором, живым предпросмотром на телефоне и встроенным Git. Сборка — на компьютере или в облаке.</p></div>
+      <div><h4>Самое сложное</h4><p>Приложения для iPhone нельзя собрать на Windows. Nova Studio создаёт для каждого приложения репозиторий на GitHub и собирает .ipa на Mac-машинах GitHub. Для старых Mac начиная с High Sierra понадобилась отдельная сборка на старом Electron.</p></div>
+    </div>
+  </article>
+
+  <article class="feat" id="p-bridge" style="--c:#0a84ff">
+    <div class="feat-top">
+      <div>
+        <span class="chip">v1.2.5 · 19 дек. 2026 · Windows, Mac, Linux</span>
+        <h3>Bridge</h3>
+        <p class="lead">Показывай свой экран и полностью управляй другим компьютером через интернет. С обеих сторон работает одно и то же приложение.</p>
+        <ul class="stack"><li>Electron</li><li>WebRTC</li><li>PeerJS</li><li>nut.js</li><li>Python + Quartz</li><li>GitHub Actions</li></ul>
+        <div class="links"><a href="https://github.com/Vakajank-cy/bridge">Открыть на GitHub</a><a href="https://github.com/Vakajank-cy/bridge/releases/latest">Скачать</a></div>
+      </div>
+      <div class="shots"><div class="shot"><img src="../assets/bridge-home.png" width="1100" height="720" alt="Bridge home screen with this computer's ID and password, and a form to connect to another computer" loading="lazy"></div></div>
+    </div>
+    <div class="cols">
+      <div><h4>Проблема</h4><p>Я хотел пользоваться своим ПК с Windows со старого iMac откуда угодно, без платных программ удалённого доступа и аккаунтов.</p></div>
+      <div><h4>Как это работает</h4><p>Экран захватывается через desktopCapturer в Electron и передаётся напрямую между двумя компьютерами по зашифрованному WebRTC. Сигнальный сервер только помогает им найти друг друга.</p></div>
+      <div><h4>Самое сложное</h4><p>Управление мышью и клавиатурой на старых Mac (macOS 10.13–13), где обычная библиотека не работает. Я решил это маленьким скриптом на Python, который использует встроенный в Mac Quartz. Плюс безопасность: новый пароль на каждую сессию и блокировка после 5 неверных попыток.</p></div>
+    </div>
+  </article>
+
+  <article class="feat" id="p-islet" style="--c:#ff9500">
+    <div class="feat-top">
+      <div>
+        <span class="chip">v1.3.2 · 19 дек. 2026 · Windows 10 и 11</span>
+        <h3>Islet</h3>
+        <p class="lead">Dynamic Island для Windows: музыка с синхронизированным текстом песен, статус Claude Code, погода, таймеры, командная строка и многое другое — в одной «таблетке» вверху экрана.</p>
+        <ul class="stack"><li>Go</li><li>Win32 API</li><li>Медиа-управление Windows</li><li>LRCLIB</li><li>Без Electron и .NET</li></ul>
+        <div class="links"><a href="https://github.com/Vakajank-cy/Islet-WinIsland">Открыть на GitHub</a><a href="https://github.com/Vakajank-cy/Islet-WinIsland/releases/latest">Скачать</a></div>
+      </div>
+      <div class="shots">
+        <div class="shot pill"><img src="../assets/islet-lyrics.png" width="508" height="84" alt="Islet collapsed, showing the current lyric line" loading="lazy"></div>
+        <div class="shot"><img src="../assets/islet-music.png" width="892" height="552" alt="Islet Music tab with player, synced lyrics and translation" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="cols">
+      <div><h4>Проблема</h4><p>В Windows нет ничего похожего на Dynamic Island из iPhone. Я хотел, чтобы всё, что я проверяю весь день, было в одном маленьком месте, которое не мешает.</p></div>
+      <div><h4>Как это работает</h4><p>Один маленький .exe на Go, который общается с Windows напрямую. Он узнаёт, что играет, через медиа-управление Windows и берёт синхронизированный текст песен из LRCLIB.</p></div>
+      <div><h4>Самое сложное</h4><p>Сохранить скорость и чтобы текст шёл в такт песне почти без задержки. Если плеер не сообщает время, нажимаешь на строку, которую слышишь, и Islet подстраивается. Если YouTube не даёт обложку, Islet находит её в интернете.</p></div>
+    </div>
+  </article>
+
+  <h3 class="other-h" id="more">Другие выпущенные проекты</h3>
+  <p class="other-p">Готовы к скачиванию — играй, слушай или смотри.</p>
+  <nav class="jump" aria-label="Группы проектов"><a href="#g-creative">Творческие инструменты</a><a href="#g-windows">Для Windows и моего домашнего ПК</a><a href="#g-apps">Программы на каждый день</a><a href="#g-games">Игры</a><a href="#g-media">Радио и истории</a></nav>
+  <h4 class="grp-h" id="g-creative">Творческие инструменты</h4>
+  <p class="grp-p">Редактирование фото и видео — так, как мне нравится.</p>
+  <div class="grid">
+    <article class="card" id="p-prism" style="--c:#7c5cff"><span class="chip">v1.1.5 · 19 дек. 2026 · Windows, Mac, Linux, Android, iPhone, браузер</span><h3>Prism</h3><p>Мой фоторедактор в стиле Photoshop: слои, режимы наложения, кисти, ретушь, текст, фигуры, коррекции, фильтры, стили слоёв и файлы PSD.</p><ul class="stack"><li>Electron</li><li>Canvas</li><li>ag-psd</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/prism">GitHub</a><a href="https://github.com/Vakajank-cy/prism/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-frameline" style="--c:#ff6b3d"><span class="chip">v1.1.5 · 19 дек. 2026 · Windows, Mac, Linux, Android, iPhone, браузер</span><h3>Frameline</h3><p>Видеоредактор в стиле Premiere: многодорожечный таймлайн, титры, цветовые стили, эффект Кена Бёрнса, субтитры и экспорт в MP4, GIF или MP3 через FFmpeg.</p><ul class="stack"><li>Electron</li><li>FFmpeg</li><li>JavaScript</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/frameline">GitHub</a><a href="https://github.com/Vakajank-cy/frameline/releases/latest">Скачать</a></div></article>
+  </div>
+  <h4 class="grp-h" id="g-windows">Для Windows и моего домашнего ПК</h4>
+  <p class="grp-p">Маленькие быстрые инструменты, которыми я пользуюсь каждый день. Большинство — одна небольшая программа на Go.</p>
+  <div class="grid">
+    <article class="card" id="p-amber" style="--c:#e8930c"><span class="chip">v1.2.1 · 19 дек. 2026 · Windows 10 и 11</span><h3>Amber</h3><p>Оболочка в стиле Mac для Windows: строка меню с погодой, Dock, Launchpad, поиск в стиле Spotlight с переводом единиц, файлы в стиле Finder, активные углы и собственные настройки.</p><ul class="stack"><li>Go</li><li>Win32</li><li>WebView2</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/amber">GitHub</a><a href="https://github.com/Vakajank-cy/amber/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-keeper" style="--c:#1fb5a6"><span class="chip">v1.1.0 · 19 дек. 2026 · Windows, Mac, Linux</span><h3>Keeper</h3><p>Простая программа резервного копирования: проверяет мои папки, я выбираю диск, и она всё копирует. В следующий раз — только новые и изменённые файлы, старые версии сохраняются, а копировать она может сама каждый день.</p><ul class="stack"><li>Go</li><li>Win32</li><li>WebView2</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/keeper">GitHub</a><a href="https://github.com/Vakajank-cy/keeper/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-novasetup" style="--c:#ff4f8b"><span class="chip">v1.0 · 14 дек. 2026 · Windows 10 и 11</span><h3>Nova Setup</h3><p>Мой установщик для всех моих программ для Windows. Показывает каждое приложение в его цветах с кольцом прогресса и конфетти в конце, не требует прав администратора, заменяет старые версии и добавляет деинсталлятор. GitHub собирает его к каждому релизу и может подписать.</p><ul class="stack"><li>Go</li><li>WebView2</li><li>GitHub Actions</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/nova-setup">GitHub</a></div></article>
+    <article class="card" id="p-control-center" style="--c:#6c8cff"><span class="chip">v1.1.0 · 19 дек. 2026 · Windows, Mac, Linux + телефон</span><h3>Control Center</h3><p>Одна страница в телефоне для моего домашнего ПК: в эфире ли радио и что играет, процессор, память и диски, последняя резервная копия, какие программы работают и требуют обновления. Если радио остановится, она сама его перезапустит и пришлёт уведомление.</p><ul class="stack"><li>Go</li><li>Win32</li><li>PWA</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/control-center">GitHub</a><a href="https://github.com/Vakajank-cy/control-center/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-veil" style="--c:#2fe39a"><span class="chip">v1.1.6 · 19 дек. 2026 · Android, iPhone, Windows, Mac, Linux</span><h3>Veil</h3><p>Мой собственный VPN со встроенным блокировщиком рекламы. Сервер работает на моём ноутбуке дома; приложения для телефонов и компьютеров подключаются одним нажатием.</p><ul class="stack"><li>Go</li><li>WireGuard</li><li>Electron</li><li>Java · Swift</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/veil">GitHub</a><a href="https://github.com/Vakajank-cy/veil/releases/latest">Скачать</a></div></article>
+  </div>
+  <h4 class="grp-h" id="g-apps">Программы на каждый день</h4>
+  <p class="grp-p">Для покупок, учёбы, ТВ и музыки.</p>
+  <div class="grid">
+    <article class="card" id="p-pigiau" style="--c:#28a745"><div class="cover"><img src="../assets/pigiau.jpg" width="624" height="400" alt="Список товаров Pigiau с самым дешёвым магазином для каждого товара" loading="lazy"></div><span class="chip">v1.2.1 · 14 дек. 2026</span><h3>Pigiau</h3><p>Найди самый дешёвый супермаркет Литвы для своего списка покупок: Lidl, Maxima, Rimi, Iki, Norfa и другие. Цены обновляются каждый час с помощью Gemini AI и Google Поиска, а приложение сообщает, когда товар дешевеет.</p><ul class="stack"><li>HTML</li><li>JavaScript</li><li>Gemini AI</li><li>GitHub Actions</li><li>Windows · Mac · Android</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/pigiau">GitHub</a><a href="https://github.com/Vakajank-cy/pigiau/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-recall" style="--c:#7c5cff"><span class="chip">v1.0.2 · 14 дек. 2026 · Все устройства</span><h3>Recall</h3><p>Мой помощник в учёбе. Вставляю конспект или фотографирую страницу учебника, и Gemini AI делает карточки. Recall показывает каждую карточку снова прямо перед тем, как я её забуду, а ещё в нём есть тесты, планировщик контрольных и таймер концентрации.</p><ul class="stack"><li>JavaScript</li><li>Gemini AI</li><li>Интервальное повторение</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/recall">GitHub</a><a href="https://github.com/Vakajank-cy/recall/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-ltv" style="--c:#c1272d"><div class="cover"><img src="../assets/lithuaniatv.jpg" width="800" height="480" alt="Плеер LithuaniaTV со списком ТВ и радиоканалов" loading="lazy"></div><span class="chip">v1.2.0 · 19 дек. 2026 · все устройства</span><h3>LithuaniaTV</h3><p>Литовское ТВ и радио в браузере: LRT, Delfi TV, M-1, Power Hit Radio и другие. Без регистрации и рекламы.</p><ul class="stack"><li>JavaScript</li><li>HLS</li><li>hls.js</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/LithuaniaTV">GitHub</a><a href="https://github.com/Vakajank-cy/LithuaniaTV/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-wave" style="--c:#30b0c7"><div class="cover"><img src="../assets/wave.jpg" width="800" height="264" alt="Стартовый экран плеера Wave" loading="lazy"></div><span class="chip">v1.2.0 · 19 дек. 2026 · все устройства</span><h3>Wave</h3><p>Бесплатный простой музыкальный плеер в браузере. Твои песни остаются на твоём устройстве.</p><ul class="stack"><li>JavaScript</li><li>IndexedDB</li><li>Media Session API</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/Wave">GitHub</a><a href="https://github.com/Vakajank-cy/Wave/releases/latest">Скачать</a></div></article>
+  </div>
+  <h4 class="grp-h" id="g-games">Игры</h4>
+  <p class="grp-p">Играй один или с друзьями.</p>
+  <div class="grid">
+    <article class="card" id="p-ek" style="--c:#f2b134"><span class="chip">v9.2 · 19 дек. 2026 · Windows, Mac, Linux, Android, браузер</span><h3>Europos Keliai</h3><p>Транспортный симулятор в стиле ETS2 на настоящей карте Европы: грузовики, автобусы, грузовые самолёты и паромы между 81 городом и своя компания. На английском и литовском, теперь также на телефонах (с кнопками на экране) и в браузере.</p><ul class="stack"><li>Godot 4</li><li>GDScript</li><li>Shaders</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/europos-keliai">GitHub</a><a href="https://github.com/Vakajank-cy/europos-keliai/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-drasiai" style="--c:#ff4f8b"><span class="chip">v1.0.1 · 14 дек. 2026 · Браузер, Windows, Mac, Android, iPhone</span><h3>Drąsiai</h3><p>Онлайн-игра «Правда или действие» и «Бутылочка» для друзей. Один создаёт комнату, остальные заходят по коду из 4 букв, а бутылочка выбирает, кто ходит следующим. Есть карточки 14+/16+/18+ на литовском и английском, игроки могут писать свои вопросы. Сервер работает на моём компьютере.</p><ul class="stack"><li>Go</li><li>JavaScript</li><li>Server-Sent Events</li><li>Мультиплеер</li></ul><div class="links"><a href="https://desktop-vo10fn0.tailca3915.ts.net:8443/">Играть</a><a href="https://github.com/Vakajank-cy/drasiai">GitHub</a><a href="https://github.com/Vakajank-cy/drasiai/releases/latest">Скачать</a></div></article>
+  </div>
+  <h4 class="grp-h" id="g-media">Радио и истории</h4>
+  <p class="grp-p">Что послушать, почитать и посмотреть.</p>
+  <div class="grid">
+    <article class="card" id="p-fm" style="--c:#5e5ce6"><span class="chip">● Сейчас в эфире</span><h3>10 FM</h3><p>Моя интернет-радиостанция, вещающая прямо с моего ноутбука. Музыка с плавными переходами, каждый час новости LRT и 15min в пересказе ИИ-ведущих, погода по всей Литве, утреннее шоу и диджей между песнями. Слушатели могут ставить лайки песням и присылать заявки. Есть и приложения для Windows, Mac, Linux, Android и iPhone.</p><ul class="stack"><li>Electron</li><li>FFmpeg</li><li>Gemini AI</li></ul><div class="links"><button class="fm-play" type="button" aria-label="Слушай 10 FM здесь">▶ Слушать здесь</button><a href="https://desktop-vo10fn0.tailca3915.ts.net/">Открыть плеер</a><a href="https://github.com/Vakajank-cy/10fm/releases/latest">Приложение</a></div><audio id="fm-audio" preload="none"></audio></article>
+    <article class="card" id="p-ten" style="--c:#ff375f"><span class="chip">v1.1.0 · 19 дек. 2026 · Android, iPhone, Windows, Mac, Linux, браузер</span><h3>10</h3><p>Моё приложение для всего, что я транслирую: радио 10 FM, 10 TV и Control Center для ПК в одном месте. Оно экономит мобильный трафик: на мобильном интернете ТВ сначала спрашивает, останавливается при закрытии приложения и показывает, сколько трафика ушло за месяц.</p><ul class="stack"><li>Kotlin</li><li>Media3</li><li>SwiftUI</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/10-app">GitHub</a><a href="https://github.com/Vakajank-cy/10-app/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-room" style="--c:#bf5af2"><div class="cover"><img src="../assets/room-404.jpg" width="960" height="480" alt="Обложка книги «Комната 404»" loading="lazy"></div><span class="chip">v1.0.3 · 19 дек. 2026 · 4 тома</span><h3>Комната 404</h3><p>Мой лайт-новел в стиле аниме — экшен и ужасы в академии в Японии, на литовском, английском и русском, с собственным приложением для чтения.</p><ul class="stack"><li>HTML-читалка</li><li>LT / EN / RU</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/room-404">GitHub</a><a href="https://github.com/Vakajank-cy/room-404/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-dm" style="--c:#e0115f"><span class="chip">v1.2.0 · 19 дек. 2026 · Фанатский проект · все устройства</span><h3>Depeche Mode Radio</h3><p>Depeche Mode без перерыва, 24/7. Все студийные альбомы и их треки.</p><ul class="stack"><li>JavaScript</li><li>Аудиопоток</li></ul><div class="links"><a href="https://github.com/Vakajank-cy/Depechemoderadio">GitHub</a><a href="https://github.com/Vakajank-cy/Depechemoderadio/releases/latest">Скачать</a></div></article>
+    <article class="card" id="p-yt" style="--c:#ff2d55"><span class="chip">YouTube</span><h3>Intelligent Stories</h3><p>Мой YouTube-канал с короткими фильмами и историями, созданными с ИИ.</p><div class="links"><a href="https://www.youtube.com/results?search_query=Intelligent+Stories">Найти на YouTube</a></div></article>
+  </div>
+</section>
+
+<style>
+#about{padding:clamp(64px,9vw,120px) 0}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.about p{font-size:19px;margin:0 0 16px}
+.ab-h{font-size:21px;letter-spacing:-.01em;margin:26px 0 6px}
+.facts{background:var(--tile);border-radius:28px;padding:28px 32px}
+.facts dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px 24px;font-size:16px}
+.facts dt{color:var(--sub)}.facts dd{margin:0;font-weight:500}
+@media(max-width:800px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="wrap">
+  <div class="about">
+    <div>
+      <h2 class="sec-h">Моя история</h2>
+      <p>Технологиями я заинтересовался в 8 лет, а создавать что-то своё начал в 11–12. Для меня создавать интереснее, чем просто проводить время: каждый проект учит чему-то новому.</p>
+      <h3 class="ab-h">Как я работаю</h3>
+      <p>Я придумываю идею, а потом создаю и улучшаю её вместе с ИИ-инструментами, такими как Claude. Я решаю, что должно делать приложение, сам тестирую каждую версию и дорабатываю, пока её не будет можно выпустить.</p>
+      <h3 class="ab-h">Что дальше</h3>
+      <p>Я хочу изучить программирование гораздо глубже, чем знаю сейчас, а однажды — вести свой бизнес. Поэтому меня интересует учёба по направлениям <b>Информатика и бизнес</b> или <b>Бизнес-информатика</b>, где встречаются технологии и бизнес. Точного пути я пока не знаю. А пока — продолжаю создавать.</p>
+    </div>
+    <div class="facts">
+      <dl>
+        <dt>Живу в</dt><dd>Литве</dd>
+        <dt>Создаю для</dt><dd>Windows, macOS, Linux, iPhone, Android, браузера</dd>
+        <dt>Языки программирования</dt><dd>JavaScript, Go, C++, Python, GDScript, HTML и CSS</dd>
+        <dt>Инструменты</dt><dd>Electron, JUCE, Nova Studio, Git, GitHub Actions, Godot 4</dd>
+        <dt>GitHub</dt><dd>@Vakajank-cy</dd>
+        <dt>Говорю на</dt><dd>литовском, английском</dd>
+        <dt>Код</dt><dd><a href="https://github.com/Vakajank-cy">github.com/Vakajank-cy</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--tile);padding:48px 0 40px;text-align:center}
+.foot h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;margin:0 0 18px;line-height:1.1}
+.foot small{display:block;margin-top:32px;color:var(--sub);font-size:13px}
+</style>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <h2>Хочешь что-то попробовать или сообщить об ошибке?</h2>
+    <div class="cta"><a class="btn" href="https://github.com/Vakajank-cy">Открыть мой GitHub</a></div>
+    <small>© <span id="yr">2026</span> Vakaris Jonas Jankauskas. Сделано в Литве.</small>
+  </div>
+</footer>
+
+<script>{for(const a of document.querySelectorAll('.dk')){a.addEventListener('click',e=>{const h=a.getAttribute('href');const t=document.querySelector(h);if(!t)return;e.preventDefault();a.classList.remove('jump');void a.getBBox();a.classList.add('jump');const m=matchMedia('(prefers-reduced-motion:reduce)').matches;setTimeout(()=>{t.scrollIntoView({behavior:m?'auto':'smooth',block:'start'});try{history.replaceState(null,'',h)}catch(_){}t.style.animation='none';void t.offsetWidth;t.style.animation='';t.classList.add('lit');setTimeout(()=>t.classList.remove('lit'),1700)},m?0:380)})}}
+{const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();}</script>
+<script>{const b=document.querySelector('.fm-play'),a=document.getElementById('fm-audio');if(b&&a){b.addEventListener('click',()=>{if(a.paused){a.src='https://desktop-vo10fn0.tailca3915.ts.net/stream?'+Date.now();a.play().then(()=>{b.textContent='■ Стоп';b.classList.add('on')}).catch(()=>{b.textContent='Сейчас не в эфире';setTimeout(()=>{b.textContent='▶ Слушать здесь'},2500)})}else{a.pause();a.removeAttribute('src');a.load();b.textContent='▶ Слушать здесь';b.classList.remove('on')}})}}</script>
+</body>
+</html>

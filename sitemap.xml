@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://vakajank-cy.github.io/vakajank-cy-github-io/</loc><changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vakajank-cy.github.io/vakajank-cy-github-io/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://vakajank-cy.github.io/vakajank-cy-github-io/lt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vakajank-cy.github.io/vakajank-cy-github-io/ru/"/>
+  </url>
+  <url><loc>https://vakajank-cy.github.io/vakajank-cy-github-io/lt/</loc><changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vakajank-cy.github.io/vakajank-cy-github-io/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://vakajank-cy.github.io/vakajank-cy-github-io/lt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vakajank-cy.github.io/vakajank-cy-github-io/ru/"/>
+  </url>
+  <url><loc>https://vakajank-cy.github.io/vakajank-cy-github-io/ru/</loc><changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vakajank-cy.github.io/vakajank-cy-github-io/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://vakajank-cy.github.io/vakajank-cy-github-io/lt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vakajank-cy.github.io/vakajank-cy-github-io/ru/"/>
+  </url>
+  <url><loc>https://vakajank-cy.github.io/vakajank-cy-github-io/store/</loc><changefreq>weekly</changefreq>
+  </url>
+</urlset>
