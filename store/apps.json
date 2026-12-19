@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:49:12.822Z",
+ "updated": "2026-12-19T19:50:55.363Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -116,41 +116,62 @@
    "accent": "#5e5ce6",
    "en": "A photo editor with layers, brushes, selections, filters and text.",
    "lt": "Nuotraukų redaktorius su sluoksniais, teptukais, žymėjimu, filtrais ir tekstu.",
-   "version": "1.1.4",
+   "version": "1.1.5",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/prism/releases/tag/v1.1.4",
+   "release": "https://github.com/Vakajank-cy/prism/releases/tag/v1.1.5",
    "source": "https://github.com/Vakajank-cy/prism",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Prism-Setup-1.1.4-Windows.exe",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.4/Prism-Setup-1.1.4-Windows.exe",
-     "size": 123475397
+     "name": "Prism-Setup-1.1.5-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism-Setup-1.1.5-Windows.exe",
+     "size": 123477344
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Prism-1.1.4-Windows-portable.exe",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.4/Prism-1.1.4-Windows-portable.exe",
-     "size": 74581685
+     "name": "Prism-1.1.5-Windows-portable.exe",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism-1.1.5-Windows-portable.exe",
+     "size": 74583581
     },
     {
      "os": "mac",
      "label": "App",
-     "name": "Prism-1.1.4-macOS.dmg",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.4/Prism-1.1.4-macOS.dmg",
-     "size": 180018745
+     "name": "Prism-1.1.5-macOS.dmg",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism-1.1.5-macOS.dmg",
+     "size": 180047415
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Prism-1.1.4-Linux-x86_64.AppImage",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.4/Prism-1.1.4-Linux-x86_64.AppImage",
-     "size": 108298288
+     "name": "Prism-1.1.5-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism-1.1.5-Linux-x86_64.AppImage",
+     "size": 108298292
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "Prism.apk",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism.apk",
+     "size": 5416879
+    },
+    {
+     "os": "ios",
+     "label": "IPA (sideload)",
+     "name": "Prism.ipa",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism.ipa",
+     "size": 1397823
+    },
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "Prism.html",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism.html",
+     "size": 782672
     }
    ],
-   "count": 5
+   "count": 7
   },
   {
    "id": "frameline",
@@ -161,41 +182,55 @@
    "en": "A video editor: timeline, cuts, titles, music and MP4 export. No watermark.",
    "lt": "Video redaktorius: laiko juosta, karpymas, užrašai, muzika ir MP4 eksportas. Be vandenženklio.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/frameline/main/docs/screenshot.png",
-   "version": "1.1.4",
+   "version": "1.1.5",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/frameline/releases/tag/v1.1.4",
+   "release": "https://github.com/Vakajank-cy/frameline/releases/tag/v1.1.5",
    "source": "https://github.com/Vakajank-cy/frameline",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Frameline-Setup-1.1.4-Windows.exe",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.4/Frameline-Setup-1.1.4-Windows.exe",
-     "size": 153912757
+     "name": "Frameline-Setup-1.1.5-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline-Setup-1.1.5-Windows.exe",
+     "size": 153916799
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Frameline-1.1.4-Windows-portable.exe",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.4/Frameline-1.1.4-Windows-portable.exe",
-     "size": 94953854
+     "name": "Frameline-1.1.5-Windows-portable.exe",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline-1.1.5-Windows-portable.exe",
+     "size": 94950071
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Frameline-1.1.4-macOS-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.4/Frameline-1.1.4-macOS-arm64.dmg",
-     "size": 117744852
+     "name": "Frameline-1.1.5-macOS-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline-1.1.5-macOS-arm64.dmg",
+     "size": 117746202
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Frameline-1.1.4-Linux-x86_64.AppImage",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.4/Frameline-1.1.4-Linux-x86_64.AppImage",
-     "size": 137988559
+     "name": "Frameline-1.1.5-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline-1.1.5-Linux-x86_64.AppImage",
+     "size": 137992651
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "Frameline.apk",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline.apk",
+     "size": 16103714
+    },
+    {
+     "os": "ios",
+     "label": "IPA (sideload)",
+     "name": "Frameline.ipa",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline.ipa",
+     "size": 10957269
     }
    ],
-   "count": 5
+   "count": 7
   },
   {
    "id": "bridge",
@@ -206,48 +241,62 @@
    "en": "Share your screen and control your computer over the internet, from another computer.",
    "lt": "Matyk ir valdyk savo kompiuterį per internetą iš kito kompiuterio.",
    "screenshot": "../assets/bridge-home.png",
-   "version": "1.2.4",
+   "version": "1.2.5",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/bridge/releases/tag/v1.2.4",
+   "release": "https://github.com/Vakajank-cy/bridge/releases/tag/v1.2.5",
    "source": "https://github.com/Vakajank-cy/bridge",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Bridge-Setup-1.2.4.exe",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-Setup-1.2.4.exe",
-     "size": 129470754
+     "name": "Bridge-Setup-1.2.5.exe",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-Setup-1.2.5.exe",
+     "size": 129470787
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Bridge-1.2.4-portable.exe",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-1.2.4-portable.exe",
-     "size": 77708608
+     "name": "Bridge-1.2.5-portable.exe",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-portable.exe",
+     "size": 77708184
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Bridge-1.2.4-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-1.2.4-mac-arm64.dmg",
-     "size": 104023758
+     "name": "Bridge-1.2.5-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-mac-arm64.dmg",
+     "size": 103998939
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Bridge-1.2.4-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-1.2.4-mac-x64.dmg",
-     "size": 108604745
+     "name": "Bridge-1.2.5-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-mac-x64.dmg",
+     "size": 108603251
     },
     {
      "os": "mac",
      "label": "Older Intel Mac",
-     "name": "Bridge-1.2.4-mac-legacy-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.4/Bridge-1.2.4-mac-legacy-x64.dmg",
-     "size": 98720907
+     "name": "Bridge-1.2.5-mac-legacy-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-mac-legacy-x64.dmg",
+     "size": 98720553
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Bridge-1.2.5-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-linux-x64.AppImage",
+     "size": 113673015
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "Bridge-1.2.5-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-linux-amd64.deb",
+     "size": 77946026
     }
    ],
-   "count": 5
+   "count": 7
   },
   {
    "id": "veil",
@@ -258,41 +307,55 @@
    "en": "A VPN through your own server, built on WireGuard. One button to connect.",
    "lt": "VPN per tavo paties serverį, su WireGuard. Vienas mygtukas prisijungti.",
    "skip": "server",
-   "version": "1.1.5",
+   "version": "1.1.6",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/veil/releases/tag/v1.1.5",
+   "release": "https://github.com/Vakajank-cy/veil/releases/tag/v1.1.6",
    "source": "https://github.com/Vakajank-cy/veil",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Veil-Setup-1.1.5-Windows.exe",
-     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.5/Veil-Setup-1.1.5-Windows.exe",
-     "size": 126411218
+     "name": "Veil-Setup-1.1.6-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-Setup-1.1.6-Windows.exe",
+     "size": 126411219
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Veil-1.1.5-Windows-portable.exe",
-     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.5/Veil-1.1.5-Windows-portable.exe",
-     "size": 76672214
+     "name": "Veil-1.1.6-Windows-portable.exe",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.1.6-Windows-portable.exe",
+     "size": 76676226
     },
     {
      "os": "mac",
      "label": "App",
-     "name": "Veil-1.1.5-macOS.dmg",
-     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.5/Veil-1.1.5-macOS.dmg",
-     "size": 185128621
+     "name": "Veil-1.1.6-macOS.dmg",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.1.6-macOS.dmg",
+     "size": 185144816
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Veil-1.1.5-Linux-x86_64.AppImage",
-     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.5/Veil-1.1.5-Linux-x86_64.AppImage",
-     "size": 111000015
+     "name": "Veil-1.1.6-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.1.6-Linux-x86_64.AppImage",
+     "size": 110999981
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "Veil-1.1.2-Android.apk",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.1.2-Android.apk",
+     "size": 11559238
+    },
+    {
+     "os": "ios",
+     "label": "IPA (sideload)",
+     "name": "Veil-1.0.0-iOS-unsigned.ipa",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.0.0-iOS-unsigned.ipa",
+     "size": 1569434
     }
    ],
-   "count": 6
+   "count": 10
   },
   {
    "id": "islet",
@@ -349,20 +412,55 @@
    "accent": "#64d2ff",
    "en": "Back up your folders to another drive in one click, and every day by itself.",
    "lt": "Atsarginės aplankų kopijos į kitą diską vienu paspaudimu ir kasdien automatiškai.",
-   "version": "1.0.1",
+   "version": "1.1.0",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/keeper/releases/tag/v1.0.1",
+   "release": "https://github.com/Vakajank-cy/keeper/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/keeper",
    "downloads": [
     {
      "os": "windows",
      "label": "App",
      "name": "Keeper.exe",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.0.1/Keeper.exe",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper.exe",
      "size": 7594496
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Keeper-1.1.0-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-mac-arm64.zip",
+     "size": 2952730
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Keeper-1.1.0-mac-x64.zip",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-mac-x64.zip",
+     "size": 3152429
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Keeper-1.1.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-linux-x64.AppImage",
+     "size": 3660280
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "Keeper-1.1.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-linux-amd64.deb",
+     "size": 2517618
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "Keeper-1.1.0-linux-arm64.deb",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-linux-arm64.deb",
+     "size": 2262444
     }
    ],
-   "count": 1
+   "count": 6
   },
   {
    "id": "control-center",
@@ -372,20 +470,55 @@
    "accent": "#30d158",
    "en": "See and control your home PC from your phone: the radio, the computer, the apps.",
    "lt": "Matyk ir valdyk namų kompiuterį iš telefono: radiją, kompiuterį, programas.",
-   "version": "1.0.1",
+   "version": "1.1.0",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/control-center/releases/tag/v1.0.1",
+   "release": "https://github.com/Vakajank-cy/control-center/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/control-center",
    "downloads": [
     {
      "os": "windows",
      "label": "App",
      "name": "ControlCenter.exe",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.0.1/ControlCenter.exe",
-     "size": 7365120
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/ControlCenter.exe",
+     "size": 7368192
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Control-Center-1.1.0-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-mac-arm64.zip",
+     "size": 3002987
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Control-Center-1.1.0-mac-x64.zip",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-mac-x64.zip",
+     "size": 3200792
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Control-Center-1.1.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-linux-x64.AppImage",
+     "size": 3697144
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "Control-Center-1.1.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-linux-amd64.deb",
+     "size": 2553076
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "Control-Center-1.1.0-linux-arm64.deb",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-linux-arm64.deb",
+     "size": 2296210
     }
    ],
-   "count": 1
+   "count": 6
   },
   {
    "id": "pigiau",
@@ -583,7 +716,7 @@
      "size": 1205976
     }
    ],
-   "count": 8
+   "count": 10
   },
   {
    "id": "europos-keliai",
@@ -595,34 +728,48 @@
    "en": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
    "lt": "Transporto simuliatorius tikrame Europos žemėlapyje: sunkvežimiai, autobusai, lėktuvai ir keltai.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png",
-   "version": "9.1.0",
-   "date": "2026-12-12",
-   "release": "https://github.com/Vakajank-cy/europos-keliai/releases/tag/v9.1.0",
+   "version": "9.2.0",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/europos-keliai/releases/tag/v9.2.0",
    "source": "https://github.com/Vakajank-cy/europos-keliai",
    "downloads": [
     {
      "os": "windows",
      "label": "ZIP",
      "name": "EuroposKeliai-Windows.zip",
-     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.1.0/EuroposKeliai-Windows.zip",
-     "size": 34057274
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-Windows.zip",
+     "size": 34061867
     },
     {
      "os": "mac",
      "label": "App",
      "name": "EuroposKeliai-Mac.zip",
-     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.1.0/EuroposKeliai-Mac.zip",
-     "size": 58994913
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-Mac.zip",
+     "size": 58998673
     },
     {
      "os": "linux",
      "label": "Archive",
      "name": "EuroposKeliai-Linux.zip",
-     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.1.0/EuroposKeliai-Linux.zip",
-     "size": 26652515
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-Linux.zip",
+     "size": 26657037
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "EuroposKeliai-Android.apk",
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-Android.apk",
+     "size": 27775437
+    },
+    {
+     "os": "ios",
+     "label": "IPA (sideload)",
+     "name": "EuroposKeliai-iPhone.ipa",
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-iPhone.ipa",
+     "size": 24906217
     }
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "drasiai",
@@ -710,9 +857,51 @@
      "name": "10FM.exe",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.exe",
      "size": 6871040
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "10FM-1.0.1-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-mac-arm64.dmg",
+     "size": 98894903
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "10FM-1.0.1-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-mac-x64.dmg",
+     "size": 103500747
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "10FM-1.0.1-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-linux-x64.AppImage",
+     "size": 108294138
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "10FM-1.0.1-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-linux-amd64.deb",
+     "size": 75017604
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "10FM.apk",
+     "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.apk",
+     "size": 4716548
+    },
+    {
+     "os": "ios",
+     "label": "IPA (sideload)",
+     "name": "10FM.ipa",
+     "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.ipa",
+     "size": 865154
     }
    ],
-   "count": 3
+   "count": 1
   },
   {
    "id": "10-app",
@@ -723,27 +912,69 @@
    "en": "10 FM radio, 10 TV and Control Center in one phone app that saves your mobile data.",
    "lt": "10 FM radijas, 10 TV ir Control Center vienoje telefono programėlėje, kuri taupo mobilius duomenis.",
    "icon": "icons/10-app.png",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/10-app/releases/tag/v1.0.0",
+   "release": "https://github.com/Vakajank-cy/10-app/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/10-app",
    "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "10-Setup-1.1.0.exe",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-Setup-1.1.0.exe",
+     "size": 123643043
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "10-1.1.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-portable.exe",
+     "size": 74497495
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "10-1.1.0-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-mac-arm64.dmg",
+     "size": 98895455
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "10-1.1.0-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-mac-x64.dmg",
+     "size": 103501912
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "10-1.1.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-linux-x64.AppImage",
+     "size": 108421326
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "10-1.1.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-linux-amd64.deb",
+     "size": 75116960
+    },
     {
      "os": "android",
      "label": "APK",
      "name": "10.apk",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.0.0/10.apk",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10.apk",
      "size": 9885514
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "10.ipa",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.0.0/10.ipa",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10.ipa",
      "size": 527151
     }
    ],
-   "count": 0
+   "count": 9
   },
   {
    "id": "lithuaniatv",
@@ -754,20 +985,76 @@
    "en": "Lithuanian TV channels and radio in your browser. No sign-up, no ads.",
    "lt": "Lietuvos TV kanalai ir radijas naršyklėje. Be registracijos ir reklamų.",
    "screenshot": "../assets/lithuaniatv.jpg",
-   "version": "1.1.1",
-   "date": "2026-12-12",
-   "release": "https://github.com/Vakajank-cy/LithuaniaTV/releases/tag/v1.1.1",
+   "version": "1.2.0",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/LithuaniaTV/releases/tag/v1.2.0",
    "source": "https://github.com/Vakajank-cy/LithuaniaTV",
    "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "LithuaniaTV-Setup-1.2.0.exe",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-Setup-1.2.0.exe",
+     "size": 123406145
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "LithuaniaTV-1.2.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-portable.exe",
+     "size": 74460913
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "LithuaniaTV-1.2.0-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-mac-arm64.dmg",
+     "size": 98698894
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "LithuaniaTV-1.2.0-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-mac-x64.dmg",
+     "size": 103294948
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "LithuaniaTV-1.2.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-linux-x64.AppImage",
+     "size": 108216159
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "LithuaniaTV-1.2.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-linux-amd64.deb",
+     "size": 75004318
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "LithuaniaTV.apk",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV.apk",
+     "size": 4630145
+    },
+    {
+     "os": "ios",
+     "label": "IPA (sideload)",
+     "name": "LithuaniaTV.ipa",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV.ipa",
+     "size": 742606
+    },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "LithuaniaTV.html",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.1.1/LithuaniaTV.html",
-     "size": 23135
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV.html",
+     "size": 23137
     }
    ],
-   "count": 2
+   "count": 10
   },
   {
    "id": "wave",
@@ -778,20 +1065,76 @@
    "en": "A simple music player in your browser. Your songs stay on your device.",
    "lt": "Paprastas muzikos grotuvas naršyklėje. Tavo dainos lieka tavo įrenginyje.",
    "screenshot": "../assets/wave.jpg",
-   "version": "1.1.0",
-   "date": "2026-12-12",
-   "release": "https://github.com/Vakajank-cy/Wave/releases/tag/v1.1.0",
+   "version": "1.2.0",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/Wave/releases/tag/v1.2.0",
    "source": "https://github.com/Vakajank-cy/Wave",
    "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Wave-Setup-1.2.0.exe",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-Setup-1.2.0.exe",
+     "size": 123410781
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Wave-1.2.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-portable.exe",
+     "size": 74247299
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Wave-1.2.0-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-mac-arm64.dmg",
+     "size": 98716988
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Wave-1.2.0-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-mac-x64.dmg",
+     "size": 103345152
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Wave-1.2.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-linux-x64.AppImage",
+     "size": 108212076
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "Wave-1.2.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-linux-amd64.deb",
+     "size": 74948932
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "Wave.apk",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave.apk",
+     "size": 4580125
+    },
+    {
+     "os": "ios",
+     "label": "IPA (sideload)",
+     "name": "Wave.ipa",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave.ipa",
+     "size": 789974
+    },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Wave.html",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.1.0/Wave.html",
-     "size": 13642
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave.html",
+     "size": 13644
     }
    ],
-   "count": 2
+   "count": 10
   },
   {
    "id": "depeche-mode-radio",
@@ -801,20 +1144,76 @@
    "accent": "#636366",
    "en": "Non-stop Depeche Mode radio in your browser, with every studio album.",
    "lt": "Depeche Mode radijas be sustojimo naršyklėje, su visais studijiniais albumais.",
-   "version": "1.1.0",
-   "date": "2026-12-12",
-   "release": "https://github.com/Vakajank-cy/Depechemoderadio/releases/tag/v1.1.0",
+   "version": "1.2.0",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/Depechemoderadio/releases/tag/v1.2.0",
    "source": "https://github.com/Vakajank-cy/Depechemoderadio",
    "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Depeche-Mode-Radio-Setup-1.2.0.exe",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-Setup-1.2.0.exe",
+     "size": 123417510
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Depeche-Mode-Radio-1.2.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-portable.exe",
+     "size": 74389300
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Depeche-Mode-Radio-1.2.0-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-mac-arm64.dmg",
+     "size": 98680901
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Depeche-Mode-Radio-1.2.0-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-mac-x64.dmg",
+     "size": 103292765
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Depeche-Mode-Radio-1.2.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-linux-x64.AppImage",
+     "size": 108228538
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "Depeche-Mode-Radio-1.2.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-linux-amd64.deb",
+     "size": 74958890
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "Depeche-Mode-Radio.apk",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio.apk",
+     "size": 4569683
+    },
+    {
+     "os": "ios",
+     "label": "IPA (sideload)",
+     "name": "Depeche-Mode-Radio.ipa",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio.ipa",
+     "size": 784414
+    },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Depeche-Mode-Radio.html",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.1.0/Depeche-Mode-Radio.html",
-     "size": 213425
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio.html",
+     "size": 213427
     }
    ],
-   "count": 2
+   "count": 10
   }
  ]
 }
