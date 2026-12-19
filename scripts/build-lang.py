@@ -72,6 +72,8 @@ def build(lang):
     # some attributes
     html = re.sub(r'\b(alt|aria-label|title)="([^"]*)"', lambda m: f'{m.group(1)}="{d.get(m.group(2), m.group(2))}"', html)
     html = re.sub(r'\x00(\d+)\x00', lambda m: keep[int(m.group(1))], html)
+    # names inside drawings
+    html = re.sub(r'<title>([^<]+)</title>', lambda m: f'<title>{d.get(m.group(1), m.group(1))}</title>', html)
     # the radio button's words are set by a script
     if lang == 'lt':
         html = html.replace("'■ Stop'", "'■ Sustabdyti'").replace("'Offline right now'", "'Dabar neveikia'").replace("'▶ Listen here'", "'▶ Klausyti čia'")
