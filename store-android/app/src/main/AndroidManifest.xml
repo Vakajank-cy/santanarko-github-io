@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- to see which of my apps are installed (only these) -->
+    <queries>
+        <package android:name="lt.vakaris.ten" />
+        <package android:name="com.vakajank.tenfm" />
+        <package android:name="com.vakajank.lithuaniatv" />
+        <package android:name="com.vakajank.wave" />
+        <package android:name="com.vakajank.dmradio" />
+        <package android:name="com.vakajank.prism" />
+        <package android:name="com.vakajank.frameline" />
+        <package android:name="com.vakajank.veil" />
+        <package android:name="com.vakajank.europoskeliai" />
+        <package android:name="com.novastudio.app404kambarys" />
+        <package android:name="com.vakajank.drasiai" />
+        <package android:name="com.vakajank.pigiau" />
+        <package android:name="com.vakajank.recall" />
+        <package android:name="lt.vakaris.kibimas" />
+        <package android:name="lt.vakaris.mynk" />
+        <package android:name="lt.vakaris.pulsas" />
+        <package android:name="lt.vakaris.store" />
+    </queries>
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="App Store"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Store">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <provider android:name=".ApkProvider" android:authorities="lt.vakaris.store.files" android:exported="false" android:grantUriPermissions="true" />
+    </application>
+</manifest>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:58:31.849Z",
+ "updated": "2026-12-19T22:43:28.613Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -23,45 +23,45 @@
      "label": "Installer",
      "name": "Nova.Studio.Setup.1.2.6.exe",
      "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova.Studio.Setup.1.2.6.exe",
-     "size": 143041240
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Nova-Studio-1.2.6-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova-Studio-1.2.6-mac-arm64.dmg",
-     "size": 133337636
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "Nova-Studio-1.2.6-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova-Studio-1.2.6-mac-x64.dmg",
-     "size": 141385880
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Older Intel Mac",
      "name": "Nova-Studio-1.2.6-mac-legacy-x64.dmg",
      "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova-Studio-1.2.6-mac-legacy-x64.dmg",
-     "size": 130030150
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Nova-Studio-1.2.6-x86_64.AppImage",
      "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova-Studio-1.2.6-x86_64.AppImage",
-     "size": 117176824
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "nova-studio_1.2.6_amd64.deb",
      "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/nova-studio_1.2.6_amd64.deb",
-     "size": 96387628
+     "size": 0
     }
    ],
-   "count": 7
+   "count": 0
   },
   {
    "id": "cadenza",
@@ -84,31 +84,31 @@
      "label": "Installer",
      "name": "Cadenza-Setup-1.3.0-Windows.exe",
      "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.3.0/Cadenza-Setup-1.3.0-Windows.exe",
-     "size": 18819664
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Cadenza-1.3.0-Windows-portable.zip",
      "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.3.0/Cadenza-1.3.0-Windows-portable.zip",
-     "size": 14047574
+     "size": 0
     },
     {
      "os": "mac",
      "label": "App",
      "name": "Cadenza-1.3.0-macOS.dmg",
      "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.3.0/Cadenza-1.3.0-macOS.dmg",
-     "size": 32739323
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Cadenza-1.3.0-Linux-x86_64.AppImage",
      "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.3.0/Cadenza-1.3.0-Linux-x86_64.AppImage",
-     "size": 16886264
+     "size": 0
     }
    ],
-   "count": 4
+   "count": 0
   },
   {
    "id": "prism",
@@ -119,6 +119,7 @@
    "en": "A photo editor with layers, brushes, selections, filters and text.",
    "lt": "Nuotraukų redaktorius su sluoksniais, teptukais, žymėjimu, filtrais ir tekstu.",
    "ru": "Фоторедактор со слоями, кистями, выделением, фильтрами и текстом.",
+   "bundle": "com.vakajank.prism",
    "version": "1.1.5",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/prism/releases/tag/v1.1.5",
@@ -129,52 +130,52 @@
      "label": "Installer",
      "name": "Prism-Setup-1.1.5-Windows.exe",
      "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism-Setup-1.1.5-Windows.exe",
-     "size": 123477344
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Prism-1.1.5-Windows-portable.exe",
      "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism-1.1.5-Windows-portable.exe",
-     "size": 74583581
+     "size": 0
     },
     {
      "os": "mac",
      "label": "App",
      "name": "Prism-1.1.5-macOS.dmg",
      "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism-1.1.5-macOS.dmg",
-     "size": 180047415
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Prism-1.1.5-Linux-x86_64.AppImage",
      "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism-1.1.5-Linux-x86_64.AppImage",
-     "size": 108298292
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Prism.apk",
      "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism.apk",
-     "size": 5416879
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Prism.ipa",
      "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism.ipa",
-     "size": 1397823
+     "size": 0
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Prism.html",
      "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism.html",
-     "size": 782672
+     "size": 0
     }
    ],
-   "count": 7
+   "count": 0
   },
   {
    "id": "frameline",
@@ -186,6 +187,7 @@
    "lt": "Video redaktorius: laiko juosta, karpymas, užrašai, muzika ir MP4 eksportas. Be vandenženklio.",
    "ru": "Видеоредактор: таймлайн, нарезка, титры, музыка и экспорт в MP4. Без водяных знаков.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/frameline/main/docs/screenshot.png",
+   "bundle": "com.vakajank.frameline",
    "version": "1.1.5",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/frameline/releases/tag/v1.1.5",
@@ -196,45 +198,45 @@
      "label": "Installer",
      "name": "Frameline-Setup-1.1.5-Windows.exe",
      "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline-Setup-1.1.5-Windows.exe",
-     "size": 153916799
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Frameline-1.1.5-Windows-portable.exe",
      "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline-1.1.5-Windows-portable.exe",
-     "size": 94950071
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Frameline-1.1.5-macOS-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline-1.1.5-macOS-arm64.dmg",
-     "size": 117746202
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Frameline-1.1.5-Linux-x86_64.AppImage",
      "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline-1.1.5-Linux-x86_64.AppImage",
-     "size": 137992651
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Frameline.apk",
      "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline.apk",
-     "size": 16103714
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Frameline.ipa",
      "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline.ipa",
-     "size": 10957269
+     "size": 0
     }
    ],
-   "count": 7
+   "count": 0
   },
   {
    "id": "bridge",
@@ -256,52 +258,52 @@
      "label": "Installer",
      "name": "Bridge-Setup-1.2.5.exe",
      "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-Setup-1.2.5.exe",
-     "size": 129470787
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Bridge-1.2.5-portable.exe",
      "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-portable.exe",
-     "size": 77708184
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Bridge-1.2.5-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-mac-arm64.dmg",
-     "size": 103998939
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "Bridge-1.2.5-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-mac-x64.dmg",
-     "size": 108603251
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Older Intel Mac",
      "name": "Bridge-1.2.5-mac-legacy-x64.dmg",
      "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-mac-legacy-x64.dmg",
-     "size": 98720553
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Bridge-1.2.5-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-linux-x64.AppImage",
-     "size": 113673015
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "Bridge-1.2.5-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-linux-amd64.deb",
-     "size": 77946026
+     "size": 0
     }
    ],
-   "count": 7
+   "count": 0
   },
   {
    "id": "veil",
@@ -313,6 +315,7 @@
    "lt": "VPN per tavo paties serverį, su WireGuard. Vienas mygtukas prisijungti.",
    "ru": "VPN через твой собственный сервер на основе WireGuard. Подключение одной кнопкой.",
    "skip": "server",
+   "bundle": "com.vakajank.veil",
    "version": "1.1.6",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/veil/releases/tag/v1.1.6",
@@ -323,45 +326,45 @@
      "label": "Installer",
      "name": "Veil-Setup-1.1.6-Windows.exe",
      "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-Setup-1.1.6-Windows.exe",
-     "size": 126411219
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Veil-1.1.6-Windows-portable.exe",
      "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.1.6-Windows-portable.exe",
-     "size": 76676226
+     "size": 0
     },
     {
      "os": "mac",
      "label": "App",
      "name": "Veil-1.1.6-macOS.dmg",
      "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.1.6-macOS.dmg",
-     "size": 185144816
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Veil-1.1.6-Linux-x86_64.AppImage",
      "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.1.6-Linux-x86_64.AppImage",
-     "size": 110999981
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Veil-1.1.2-Android.apk",
      "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.1.2-Android.apk",
-     "size": 11559238
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Veil-1.0.0-iOS-unsigned.ipa",
      "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.0.0-iOS-unsigned.ipa",
-     "size": 1569434
+     "size": 0
     }
    ],
-   "count": 10
+   "count": 0
   },
   {
    "id": "islet",
@@ -383,10 +386,10 @@
      "label": "App",
      "name": "Islet.exe",
      "url": "https://github.com/Vakajank-cy/Islet-WinIsland/releases/download/v1.3.2/Islet.exe",
-     "size": 9940992
+     "size": 0
     }
    ],
-   "count": 1
+   "count": 0
   },
   {
    "id": "amber",
@@ -407,10 +410,10 @@
      "label": "ZIP",
      "name": "Amber-Windows.zip",
      "url": "https://github.com/Vakajank-cy/amber/releases/download/v1.2.1/Amber-Windows.zip",
-     "size": 3460806
+     "size": 0
     }
    ],
-   "count": 1
+   "count": 0
   },
   {
    "id": "keeper",
@@ -431,45 +434,45 @@
      "label": "App",
      "name": "Keeper.exe",
      "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper.exe",
-     "size": 7594496
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Keeper-1.1.0-mac-arm64.zip",
      "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-mac-arm64.zip",
-     "size": 2952730
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "Keeper-1.1.0-mac-x64.zip",
      "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-mac-x64.zip",
-     "size": 3152429
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Keeper-1.1.0-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-linux-x64.AppImage",
-     "size": 3660280
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "Keeper-1.1.0-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-linux-amd64.deb",
-     "size": 2517618
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "Keeper-1.1.0-linux-arm64.deb",
      "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-linux-arm64.deb",
-     "size": 2262444
+     "size": 0
     }
    ],
-   "count": 6
+   "count": 0
   },
   {
    "id": "control-center",
@@ -490,45 +493,45 @@
      "label": "App",
      "name": "ControlCenter.exe",
      "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/ControlCenter.exe",
-     "size": 7368192
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Control-Center-1.1.0-mac-arm64.zip",
      "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-mac-arm64.zip",
-     "size": 3002987
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "Control-Center-1.1.0-mac-x64.zip",
      "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-mac-x64.zip",
-     "size": 3200792
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Control-Center-1.1.0-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-linux-x64.AppImage",
-     "size": 3697144
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "Control-Center-1.1.0-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-linux-amd64.deb",
-     "size": 2553076
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "Control-Center-1.1.0-linux-arm64.deb",
      "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-linux-arm64.deb",
-     "size": 2296210
+     "size": 0
     }
    ],
-   "count": 6
+   "count": 0
   },
   {
    "id": "pigiau",
@@ -540,6 +543,7 @@
    "lt": "Sužinok, kurioje Lietuvos parduotuvėje tavo pirkinių krepšelis pigiausias.",
    "ru": "Узнай, в каком магазине Литвы твой список покупок обойдётся дешевле всего.",
    "screenshot": "../assets/pigiau.jpg",
+   "bundle": "com.vakajank.pigiau",
    "version": "1.2.1",
    "date": "2026-12-14",
    "release": "https://github.com/Vakajank-cy/pigiau/releases/tag/v1.2.1",
@@ -550,52 +554,52 @@
      "label": "Installer",
      "name": "Pigiau-Setup-1.2.1.exe",
      "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau-Setup-1.2.1.exe",
-     "size": 123895554
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Pigiau-1.2.1-portable.exe",
      "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau-1.2.1-portable.exe",
-     "size": 74389937
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Pigiau-1.2.1-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau-1.2.1-mac-arm64.dmg",
-     "size": 98325063
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "Pigiau-1.2.1-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau-1.2.1-mac-x64.dmg",
-     "size": 102926840
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Pigiau.apk",
      "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.apk",
-     "size": 4547331
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Pigiau.ipa",
      "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.ipa",
-     "size": 628005
+     "size": 0
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Pigiau.html",
      "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.html",
-     "size": 79868
+     "size": 0
     }
    ],
-   "count": 10
+   "count": 0
   },
   {
    "id": "recall",
@@ -607,6 +611,7 @@
    "lt": "Mokymosi pagalbininkas: iš konspekto padaro korteles ir primena, ką kartoti kasdien.",
    "ru": "Помощник в учёбе: превращает конспекты в карточки и говорит, что повторить сегодня.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/recall/main/assets/screenshot.jpg",
+   "bundle": "com.vakajank.recall",
    "version": "1.0.2",
    "date": "2026-12-14",
    "release": "https://github.com/Vakajank-cy/recall/releases/tag/v1.0.2",
@@ -617,52 +622,52 @@
      "label": "Installer",
      "name": "Recall-Setup-1.0.2.exe",
      "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall-Setup-1.0.2.exe",
-     "size": 123888621
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Recall-1.0.2-portable.exe",
      "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall-1.0.2-portable.exe",
-     "size": 74382138
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Recall-1.0.2-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall-1.0.2-mac-arm64.dmg",
-     "size": 98351619
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "Recall-1.0.2-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall-1.0.2-mac-x64.dmg",
-     "size": 102962696
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Recall.apk",
      "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.apk",
-     "size": 4397345
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Recall.ipa",
      "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.ipa",
-     "size": 602284
+     "size": 0
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Recall.html",
      "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.html",
-     "size": 69099
+     "size": 0
     }
    ],
-   "count": 11
+   "count": 0
   },
   {
    "id": "room-404",
@@ -674,6 +679,7 @@
    "lt": "Skaityk anime stiliaus knygą „404 kambarys“: akademijos veiksmas ir siaubas, lietuviškai, angliškai ir rusiškai.",
    "ru": "Читай аниме-новеллу «Комната 404»: экшен и ужасы в академии — на английском, литовском и русском.",
    "screenshot": "../assets/room-404.jpg",
+   "bundle": "com.novastudio.app404kambarys",
    "version": "1.0.3",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/room-404/releases/tag/v1.0.3",
@@ -684,52 +690,52 @@
      "label": "Installer",
      "name": "404-kambarys-Setup-1.0.3.exe",
      "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-Setup-1.0.3.exe",
-     "size": 123584045
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "404-kambarys-1.0.3-portable.exe",
      "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-1.0.3-portable.exe",
-     "size": 74564647
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "404-kambarys-1.0.3-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-1.0.3-mac-arm64.dmg",
-     "size": 98723918
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "404-kambarys-1.0.3-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-1.0.3-mac-x64.dmg",
-     "size": 103325034
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "404-kambarys-app.apk",
      "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.apk",
-     "size": 4951514
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "404-kambarys-app.ipa",
      "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.ipa",
-     "size": 1050921
+     "size": 0
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "404-kambarys.html",
      "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys.html",
-     "size": 1205976
+     "size": 0
     }
    ],
-   "count": 10
+   "count": 0
   },
   {
    "id": "europos-keliai",
@@ -742,6 +748,7 @@
    "lt": "Transporto simuliatorius tikrame Europos žemėlapyje: sunkvežimiai, autobusai, lėktuvai ir keltai.",
    "ru": "Транспортный симулятор на настоящей карте Европы: грузовики, автобусы, самолёты и паромы.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png",
+   "bundle": "com.vakajank.europoskeliai",
    "version": "9.2.0",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/europos-keliai/releases/tag/v9.2.0",
@@ -752,38 +759,38 @@
      "label": "ZIP",
      "name": "EuroposKeliai-Windows.zip",
      "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-Windows.zip",
-     "size": 34061867
+     "size": 0
     },
     {
      "os": "mac",
      "label": "App",
      "name": "EuroposKeliai-Mac.zip",
      "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-Mac.zip",
-     "size": 58998673
+     "size": 0
     },
     {
      "os": "linux",
      "label": "Archive",
      "name": "EuroposKeliai-Linux.zip",
      "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-Linux.zip",
-     "size": 26657037
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "EuroposKeliai-Android.apk",
      "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-Android.apk",
-     "size": 27775437
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "EuroposKeliai-iPhone.ipa",
      "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-iPhone.ipa",
-     "size": 24906217
+     "size": 0
     }
    ],
-   "count": 5
+   "count": 0
   },
   {
    "id": "drasiai",
@@ -795,6 +802,7 @@
    "en": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
    "lt": "Tiesa ar drąsa ir butelio sukimas internetu su draugais: prisijunk su 4 raidžių kodu.",
    "ru": "«Правда или действие» и «Бутылочка» онлайн с друзьями: вход по коду из 4 букв.",
+   "bundle": "com.vakajank.drasiai",
    "version": "1.0.1",
    "date": "2026-12-14",
    "release": "https://github.com/Vakajank-cy/drasiai/releases/tag/v1.0.1",
@@ -805,52 +813,52 @@
      "label": "Installer",
      "name": "Drasiai-Setup-1.0.1.exe",
      "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai-Setup-1.0.1.exe",
-     "size": 123912548
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Drasiai-1.0.1-portable.exe",
      "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai-1.0.1-portable.exe",
-     "size": 74283549
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Drasiai-1.0.1-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai-1.0.1-mac-arm64.dmg",
-     "size": 98398523
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "Drasiai-1.0.1-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai-1.0.1-mac-x64.dmg",
-     "size": 103004398
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Drasiai.apk",
      "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.apk",
-     "size": 4461176
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Drasiai.ipa",
      "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.ipa",
-     "size": 614554
+     "size": 0
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Drasiai.html",
      "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.html",
-     "size": 47527
+     "size": 0
     }
    ],
-   "count": 13
+   "count": 0
   },
   {
    "id": "10fm",
@@ -862,8 +870,9 @@
    "lt": "Klausyk 10 FM, internetinio radijo iš Lietuvos: muzika visą parą, žinios ir orai.",
    "ru": "Слушай 10 FM — интернет-радио из Литвы: музыка 24/7, новости и погода.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/10fm/main/screenshot.png",
+   "bundle": "com.vakajank.tenfm",
    "version": "1.0.1",
-   "date": "2026-12-13",
+   "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/10fm/releases/tag/v1.0.1",
    "source": "https://github.com/Vakajank-cy/10fm",
    "downloads": [
@@ -872,52 +881,52 @@
      "label": "App",
      "name": "10FM.exe",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.exe",
-     "size": 6871040
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "10FM-1.0.1-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-mac-arm64.dmg",
-     "size": 98894903
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "10FM-1.0.1-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-mac-x64.dmg",
-     "size": 103500747
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "10FM-1.0.1-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-linux-x64.AppImage",
-     "size": 108294138
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "10FM-1.0.1-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-linux-amd64.deb",
-     "size": 75017604
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "10FM.apk",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.apk",
-     "size": 4716548
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "10FM.ipa",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.ipa",
-     "size": 865154
+     "size": 0
     }
    ],
-   "count": 1
+   "count": 0
   },
   {
    "id": "10-app",
@@ -929,6 +938,7 @@
    "lt": "10 FM radijas, 10 TV ir Control Center vienoje telefono programėlėje, kuri taupo mobilius duomenis.",
    "ru": "Радио 10 FM, 10 TV и Control Center в одном приложении, которое экономит мобильный трафик.",
    "icon": "icons/10-app.png",
+   "bundle": "lt.vakaris.ten",
    "version": "1.1.0",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/10-app/releases/tag/v1.1.0",
@@ -939,59 +949,59 @@
      "label": "Installer",
      "name": "10-Setup-1.1.0.exe",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-Setup-1.1.0.exe",
-     "size": 123643043
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "10-1.1.0-portable.exe",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-portable.exe",
-     "size": 74497495
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "10-1.1.0-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-mac-arm64.dmg",
-     "size": 98895455
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "10-1.1.0-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-mac-x64.dmg",
-     "size": 103501912
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "10-1.1.0-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-linux-x64.AppImage",
-     "size": 108421326
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "10-1.1.0-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-linux-amd64.deb",
-     "size": 75116960
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "10.apk",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10.apk",
-     "size": 9885514
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "10.ipa",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10.ipa",
-     "size": 527151
+     "size": 0
     }
    ],
-   "count": 9
+   "count": 0
   },
   {
    "id": "lithuaniatv",
@@ -1003,6 +1013,7 @@
    "lt": "Lietuvos TV kanalai ir radijas naršyklėje. Be registracijos ir reklamų.",
    "ru": "Литовские телеканалы и радио в браузере. Без регистрации и рекламы.",
    "screenshot": "../assets/lithuaniatv.jpg",
+   "bundle": "com.vakajank.lithuaniatv",
    "version": "1.2.0",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/LithuaniaTV/releases/tag/v1.2.0",
@@ -1013,66 +1024,66 @@
      "label": "Installer",
      "name": "LithuaniaTV-Setup-1.2.0.exe",
      "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-Setup-1.2.0.exe",
-     "size": 123406145
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "LithuaniaTV-1.2.0-portable.exe",
      "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-portable.exe",
-     "size": 74460913
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "LithuaniaTV-1.2.0-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-mac-arm64.dmg",
-     "size": 98698894
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "LithuaniaTV-1.2.0-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-mac-x64.dmg",
-     "size": 103294948
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "LithuaniaTV-1.2.0-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-linux-x64.AppImage",
-     "size": 108216159
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "LithuaniaTV-1.2.0-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV-1.2.0-linux-amd64.deb",
-     "size": 75004318
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "LithuaniaTV.apk",
      "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV.apk",
-     "size": 4630145
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "LithuaniaTV.ipa",
      "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV.ipa",
-     "size": 742606
+     "size": 0
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "LithuaniaTV.html",
      "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV.html",
-     "size": 23137
+     "size": 0
     }
    ],
-   "count": 10
+   "count": 0
   },
   {
    "id": "wave",
@@ -1084,6 +1095,7 @@
    "lt": "Paprastas muzikos grotuvas naršyklėje. Tavo dainos lieka tavo įrenginyje.",
    "ru": "Простой музыкальный плеер в браузере. Твои песни остаются на твоём устройстве.",
    "screenshot": "../assets/wave.jpg",
+   "bundle": "com.vakajank.wave",
    "version": "1.2.0",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/Wave/releases/tag/v1.2.0",
@@ -1094,66 +1106,66 @@
      "label": "Installer",
      "name": "Wave-Setup-1.2.0.exe",
      "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-Setup-1.2.0.exe",
-     "size": 123410781
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Wave-1.2.0-portable.exe",
      "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-portable.exe",
-     "size": 74247299
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Wave-1.2.0-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-mac-arm64.dmg",
-     "size": 98716988
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "Wave-1.2.0-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-mac-x64.dmg",
-     "size": 103345152
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Wave-1.2.0-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-linux-x64.AppImage",
-     "size": 108212076
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "Wave-1.2.0-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave-1.2.0-linux-amd64.deb",
-     "size": 74948932
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Wave.apk",
      "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave.apk",
-     "size": 4580125
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Wave.ipa",
      "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave.ipa",
-     "size": 789974
+     "size": 0
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Wave.html",
      "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave.html",
-     "size": 13644
+     "size": 0
     }
    ],
-   "count": 10
+   "count": 0
   },
   {
    "id": "depeche-mode-radio",
@@ -1164,6 +1176,7 @@
    "en": "Non-stop Depeche Mode radio in your browser, with every studio album.",
    "lt": "Depeche Mode radijas be sustojimo naršyklėje, su visais studijiniais albumais.",
    "ru": "Радио Depeche Mode без перерыва в браузере, со всеми студийными альбомами.",
+   "bundle": "com.vakajank.dmradio",
    "version": "1.2.0",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/Depechemoderadio/releases/tag/v1.2.0",
@@ -1174,66 +1187,66 @@
      "label": "Installer",
      "name": "Depeche-Mode-Radio-Setup-1.2.0.exe",
      "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-Setup-1.2.0.exe",
-     "size": 123417510
+     "size": 0
     },
     {
      "os": "windows",
      "label": "Portable",
      "name": "Depeche-Mode-Radio-1.2.0-portable.exe",
      "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-portable.exe",
-     "size": 74389300
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Apple silicon",
      "name": "Depeche-Mode-Radio-1.2.0-mac-arm64.dmg",
      "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-mac-arm64.dmg",
-     "size": 98680901
+     "size": 0
     },
     {
      "os": "mac",
      "label": "Intel",
      "name": "Depeche-Mode-Radio-1.2.0-mac-x64.dmg",
      "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-mac-x64.dmg",
-     "size": 103292765
+     "size": 0
     },
     {
      "os": "linux",
      "label": "AppImage",
      "name": "Depeche-Mode-Radio-1.2.0-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-linux-x64.AppImage",
-     "size": 108228538
+     "size": 0
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "Depeche-Mode-Radio-1.2.0-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio-1.2.0-linux-amd64.deb",
-     "size": 74958890
+     "size": 0
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Depeche-Mode-Radio.apk",
      "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio.apk",
-     "size": 4569683
+     "size": 0
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Depeche-Mode-Radio.ipa",
      "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio.ipa",
-     "size": 784414
+     "size": 0
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Depeche-Mode-Radio.html",
      "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio.html",
-     "size": 213427
+     "size": 0
     }
    ],
-   "count": 10
+   "count": 0
   }
  ]
 }

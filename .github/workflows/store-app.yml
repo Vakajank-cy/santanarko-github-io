@@ -1,0 +1,40 @@
+name: App Store for Android
+# Builds the Android App Store app (store-android/) and puts AppStore.apk on a release of this repository.
+# Run: gh workflow run store-app.yml -f tag=store-v1.0.0
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "Release tag (e.g. store-v1.0.0)", required: true }
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    env:
+      KS: ${{ secrets.KEYSTORE_BASE64 }}
+    defaults:
+      run: { working-directory: store-android }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - name: Build
+        env:
+          APP_KS_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          APP_KS_ALIAS: ${{ secrets.KEYSTORE_ALIAS }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          V="${TAG#store-v}"; export STORE_VERSION="$V" STORE_CODE="${{ github.run_number }}"
+          rm -f local.properties
+          if [ -n "$KS" ]; then echo "$KS" | base64 -d > release.keystore; ./gradlew assembleRelease --no-daemon; cp app/build/outputs/apk/release/app-release.apk ../AppStore.apk
+          else ./gradlew assembleDebug --no-daemon; cp app/build/outputs/apk/debug/app-debug.apk ../AppStore.apk; fi
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag }}
+          name: App Store for Android ${{ inputs.tag }}
+          make_latest: true
+          files: AppStore.apk
+          body: |
+            **App Store for Android**: install and update all of Vakaris' Android apps in one place.
+            Download `AppStore.apk`, open it and allow installing from this source when Android asks.
+            iPhone: add https://vakajank-cy.github.io/vakajank-cy-github-io/store/altstore.json to AltStore or SideStore.

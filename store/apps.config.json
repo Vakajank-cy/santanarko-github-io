@@ -31,7 +31,8 @@
   "accent": "#5e5ce6",
   "en": "A photo editor with layers, brushes, selections, filters and text.",
   "lt": "Nuotraukų redaktorius su sluoksniais, teptukais, žymėjimu, filtrais ir tekstu.",
-  "ru": "Фоторедактор со слоями, кистями, выделением, фильтрами и текстом."
+  "ru": "Фоторедактор со слоями, кистями, выделением, фильтрами и текстом.",
+  "bundle": "com.vakajank.prism"
  },
  {
   "id": "frameline",
@@ -42,7 +43,8 @@
   "en": "A video editor: timeline, cuts, titles, music and MP4 export. No watermark.",
   "lt": "Video redaktorius: laiko juosta, karpymas, užrašai, muzika ir MP4 eksportas. Be vandenženklio.",
   "ru": "Видеоредактор: таймлайн, нарезка, титры, музыка и экспорт в MP4. Без водяных знаков.",
-  "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/frameline/main/docs/screenshot.png"
+  "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/frameline/main/docs/screenshot.png",
+  "bundle": "com.vakajank.frameline"
  },
  {
   "id": "bridge",
@@ -64,7 +66,8 @@
   "en": "A VPN through your own server, built on WireGuard. One button to connect.",
   "lt": "VPN per tavo paties serverį, su WireGuard. Vienas mygtukas prisijungti.",
   "ru": "VPN через твой собственный сервер на основе WireGuard. Подключение одной кнопкой.",
-  "skip": "server"
+  "skip": "server",
+  "bundle": "com.vakajank.veil"
  },
  {
   "id": "islet",
@@ -116,7 +119,8 @@
   "en": "Find out which Lithuanian grocery store is cheapest for your shopping list.",
   "lt": "Sužinok, kurioje Lietuvos parduotuvėje tavo pirkinių krepšelis pigiausias.",
   "ru": "Узнай, в каком магазине Литвы твой список покупок обойдётся дешевле всего.",
-  "screenshot": "../assets/pigiau.jpg"
+  "screenshot": "../assets/pigiau.jpg",
+  "bundle": "com.vakajank.pigiau"
  },
  {
   "id": "recall",
@@ -127,7 +131,8 @@
   "en": "A study helper: turns your notes into flashcards and tells you what to review each day.",
   "lt": "Mokymosi pagalbininkas: iš konspekto padaro korteles ir primena, ką kartoti kasdien.",
   "ru": "Помощник в учёбе: превращает конспекты в карточки и говорит, что повторить сегодня.",
-  "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/recall/main/assets/screenshot.jpg"
+  "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/recall/main/assets/screenshot.jpg",
+  "bundle": "com.vakajank.recall"
  },
  {
   "id": "room-404",
@@ -138,7 +143,8 @@
   "en": "Read the anime-style light novel \"Room 404\": academy action and horror, in English, Lithuanian and Russian.",
   "lt": "Skaityk anime stiliaus knygą „404 kambarys“: akademijos veiksmas ir siaubas, lietuviškai, angliškai ir rusiškai.",
   "ru": "Читай аниме-новеллу «Комната 404»: экшен и ужасы в академии — на английском, литовском и русском.",
-  "screenshot": "../assets/room-404.jpg"
+  "screenshot": "../assets/room-404.jpg",
+  "bundle": "com.novastudio.app404kambarys"
  },
  {
   "id": "europos-keliai",
@@ -150,7 +156,8 @@
   "en": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
   "lt": "Transporto simuliatorius tikrame Europos žemėlapyje: sunkvežimiai, autobusai, lėktuvai ir keltai.",
   "ru": "Транспортный симулятор на настоящей карте Европы: грузовики, автобусы, самолёты и паромы.",
-  "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png"
+  "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png",
+  "bundle": "com.vakajank.europoskeliai"
  },
  {
   "id": "drasiai",
@@ -161,7 +168,8 @@
   "skip": "server",
   "en": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
   "lt": "Tiesa ar drąsa ir butelio sukimas internetu su draugais: prisijunk su 4 raidžių kodu.",
-  "ru": "«Правда или действие» и «Бутылочка» онлайн с друзьями: вход по коду из 4 букв."
+  "ru": "«Правда или действие» и «Бутылочка» онлайн с друзьями: вход по коду из 4 букв.",
+  "bundle": "com.vakajank.drasiai"
  },
  {
   "id": "10fm",
@@ -172,7 +180,8 @@
   "en": "Listen to 10 FM, an internet radio station from Lithuania: music 24/7, news and weather.",
   "lt": "Klausyk 10 FM, internetinio radijo iš Lietuvos: muzika visą parą, žinios ir orai.",
   "ru": "Слушай 10 FM — интернет-радио из Литвы: музыка 24/7, новости и погода.",
-  "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/10fm/main/screenshot.png"
+  "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/10fm/main/screenshot.png",
+  "bundle": "com.vakajank.tenfm"
  },
  {
   "id": "10-app",
@@ -183,7 +192,8 @@
   "en": "10 FM radio, 10 TV and Control Center in one phone app that saves your mobile data.",
   "lt": "10 FM radijas, 10 TV ir Control Center vienoje telefono programėlėje, kuri taupo mobilius duomenis.",
   "ru": "Радио 10 FM, 10 TV и Control Center в одном приложении, которое экономит мобильный трафик.",
-  "icon": "icons/10-app.png"
+  "icon": "icons/10-app.png",
+  "bundle": "lt.vakaris.ten"
  },
  {
   "id": "lithuaniatv",
@@ -194,7 +204,8 @@
   "en": "Lithuanian TV channels and radio in your browser. No sign-up, no ads.",
   "lt": "Lietuvos TV kanalai ir radijas naršyklėje. Be registracijos ir reklamų.",
   "ru": "Литовские телеканалы и радио в браузере. Без регистрации и рекламы.",
-  "screenshot": "../assets/lithuaniatv.jpg"
+  "screenshot": "../assets/lithuaniatv.jpg",
+  "bundle": "com.vakajank.lithuaniatv"
  },
  {
   "id": "wave",
@@ -205,7 +216,8 @@
   "en": "A simple music player in your browser. Your songs stay on your device.",
   "lt": "Paprastas muzikos grotuvas naršyklėje. Tavo dainos lieka tavo įrenginyje.",
   "ru": "Простой музыкальный плеер в браузере. Твои песни остаются на твоём устройстве.",
-  "screenshot": "../assets/wave.jpg"
+  "screenshot": "../assets/wave.jpg",
+  "bundle": "com.vakajank.wave"
  },
  {
   "id": "depeche-mode-radio",
@@ -215,6 +227,7 @@
   "accent": "#636366",
   "en": "Non-stop Depeche Mode radio in your browser, with every studio album.",
   "lt": "Depeche Mode radijas be sustojimo naršyklėje, su visais studijiniais albumais.",
-  "ru": "Радио Depeche Mode без перерыва в браузере, со всеми студийными альбомами."
+  "ru": "Радио Depeche Mode без перерыва в браузере, со всеми студийными альбомами.",
+  "bundle": "com.vakajank.dmradio"
  }
 ]

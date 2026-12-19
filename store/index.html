@@ -117,6 +117,7 @@ footer{padding:40px 0 60px;color:var(--sub);font-size:13px;text-align:center}
     <h1 data-t="title">All my apps</h1>
     <p data-t="lead">Free and open source. Download the one you need, it updates itself.</p>
     <div class="os-note" id="osnote"></div>
+    <div id="banner"></div>
   </header>
 
   <nav class="chips" id="chips" aria-label="Categories"></nav>
@@ -130,19 +131,19 @@ footer{padding:40px 0 60px;color:var(--sub);font-size:13px;text-align:center}
 
 <script>
 const T = {
-  en: { brand: "Vakaris' App Store", title: 'All my apps', lead: 'Free and open source. Download the one you need, it updates itself.', portfolio: 'Portfolio',
+  en: { update: 'UPDATE', getApp: 'App Store for Android', getAppD: 'Install and update all my Android apps in one place.', alt: 'All my iPhone apps in AltStore', altD: 'Install AltStore or SideStore on your iPhone, then add my source: every app and every update shows up there.', addAlt: 'Add to AltStore', addSide: 'Add to SideStore', copyUrl: 'Copy address', copied: 'Copied', downloading: 'Downloading', brand: "Vakaris' App Store", title: 'All my apps', lead: 'Free and open source. Download the one you need, it updates itself.', portfolio: 'Portfolio',
     search: 'Search apps', get: 'GET', open: 'OPEN', view: 'VIEW', all: 'All', featured: 'Featured', version: 'Version', size: 'Size', category: 'Category', system: 'Works on', updated: 'Updated',
     downloads: 'Downloads', source: 'Source code on GitHub', releases: 'All versions', nothing: 'Nothing found.', soon: 'Download coming soon', yours: 'for your computer',
     on: 'You are on', smart: 'Windows may say "Windows protected your PC": choose More info → Run anyway. The apps are not code-signed yet.', listUpdated: 'Updated', apps: 'apps',
     cats: { create: 'Create', dev: 'Developer', tools: 'Tools', desktop: 'Desktop', games: 'Games', media: 'Radio, TV & music', life: 'Everyday' },
     os: { windows: 'Windows', mac: 'Mac', linux: 'Linux', android: 'Android', ios: 'iPhone', web: 'Browser' } },
-  lt: { brand: 'Vakario App Store', title: 'Visos mano programos', lead: 'Nemokamos ir atviro kodo. Atsisiųsk, ko reikia, o atsinaujins pačios.', portfolio: 'Portfolio',
+  lt: { update: 'ATNAUJINTI', getApp: 'App Store programėlė Android', getAppD: 'Įdiek ir atnaujink visas mano Android programas vienoje vietoje.', alt: 'Visos mano iPhone programos AltStore', altD: 'Įsidiek AltStore ar SideStore iPhone telefone ir pridėk mano šaltinį – ten atsiras visos programos ir jų atnaujinimai.', addAlt: 'Pridėti į AltStore', addSide: 'Pridėti į SideStore', copyUrl: 'Kopijuoti adresą', copied: 'Nukopijuota', downloading: 'Siunčiama', brand: 'Vakario App Store', title: 'Visos mano programos', lead: 'Nemokamos ir atviro kodo. Atsisiųsk, ko reikia, o atsinaujins pačios.', portfolio: 'Portfolio',
     search: 'Ieškoti programų', get: 'GAUTI', open: 'ATIDARYTI', view: 'ŽIŪRĖTI', all: 'Visos', featured: 'Rekomenduojamos', version: 'Versija', size: 'Dydis', category: 'Kategorija', system: 'Veikia', updated: 'Atnaujinta',
     downloads: 'Atsisiuntimai', source: 'Kodas GitHub\'e', releases: 'Visos versijos', nothing: 'Nieko nerasta.', soon: 'Atsisiuntimas netrukus', yours: 'tavo kompiuteriui',
     on: 'Tavo sistema', smart: 'Windows gali parašyti „Windows protected your PC“: spausk More info → Run anyway. Programos dar nepasirašytos.', listUpdated: 'Atnaujinta', apps: 'programų',
     cats: { create: 'Kūryba', dev: 'Programuotojams', tools: 'Įrankiai', desktop: 'Darbalaukis', games: 'Žaidimai', media: 'Radijas, TV ir muzika', life: 'Kasdienai' },
     os: { windows: 'Windows', mac: 'Mac', linux: 'Linux', android: 'Android', ios: 'iPhone', web: 'Naršyklė' } },
-  ru: { brand: 'App Store Вакариса', title: 'Все мои приложения', lead: 'Бесплатные и с открытым кодом. Скачай нужное — обновляется само.', portfolio: 'Портфолио',
+  ru: { update: 'ОБНОВИТЬ', getApp: 'App Store для Android', getAppD: 'Устанавливай и обновляй все мои Android-приложения в одном месте.', alt: 'Все мои iPhone-приложения в AltStore', altD: 'Установи AltStore или SideStore на iPhone и добавь мой источник — там появятся все приложения и обновления.', addAlt: 'Добавить в AltStore', addSide: 'Добавить в SideStore', copyUrl: 'Скопировать адрес', copied: 'Скопировано', downloading: 'Загрузка', brand: 'App Store Вакариса', title: 'Все мои приложения', lead: 'Бесплатные и с открытым кодом. Скачай нужное — обновляется само.', portfolio: 'Портфолио',
     search: 'Поиск приложений', get: 'СКАЧАТЬ', open: 'ОТКРЫТЬ', view: 'СМОТРЕТЬ', all: 'Все', featured: 'Рекомендуем', version: 'Версия', size: 'Размер', category: 'Категория', system: 'Работает на', updated: 'Обновлено',
     downloads: 'Загрузки', source: 'Код на GitHub', releases: 'Все версии', nothing: 'Ничего не найдено.', soon: 'Скоро можно будет скачать', yours: 'для твоего компьютера',
     on: 'Твоя система', smart: 'Windows может написать «Windows protected your PC»: нажми More info → Run anyway. Приложения пока не подписаны.', listUpdated: 'Обновлено', apps: 'прилож.',
@@ -159,10 +160,20 @@ const ORDER = ['create', 'dev', 'tools', 'desktop', 'games', 'media', 'life'];
 
 // which system is this visitor on
 const ua = navigator.userAgent;
-const OS = /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios'
+const OS = window.StoreAndroid ? 'android' : /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios'
   : /Windows/i.test(ua) ? 'windows' : /Macintosh|Mac OS X/i.test(ua) ? 'mac' : /Linux|CrOS/i.test(ua) ? 'linux' : 'windows';
 
 let DATA = { apps: [] }, cat = 'all', query = '';
+// inside the Android App Store app: it says which apps are installed and installs APKs
+const AND = window.StoreAndroid || null;
+let INSTALLED = {};
+const verParts = (v) => String(v || '').replace(/^v/, '').split('.').map((x) => parseInt(x, 10) || 0);
+const newer = (a, b) => { const x = verParts(a), y = verParts(b); for (let i = 0; i < 3; i++) { if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); } return false; };
+function refreshInstalled() { if (!AND) return; try { INSTALLED = JSON.parse(AND.installed(JSON.stringify(DATA.apps.map((a) => a.bundle).filter(Boolean)))); } catch { INSTALLED = {}; } }
+window.storeRefresh = () => { refreshInstalled(); render(); };
+window.storeBack = () => { if ($('#sheet').open) { $('#sheet').close(); return true; } return false; };
+const ALT_URL = new URL('altstore.json', location.href).href;
+const STORE_APK = 'https://github.com/Vakajank-cy/vakajank-cy-github-io/releases/latest/download/AppStore.apk';
 
 const size = (b) => !b ? '' : b > 1e9 ? (b / 1073741824).toFixed(1) + ' GB' : b > 1e6 ? Math.round(b / 1048576) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
 const desc = (a) => a[lang] || a.en;
@@ -173,6 +184,11 @@ const best = (a) => (OS === 'ios' && a.downloads.find((d) => d.os === 'web')) ||
 
 function getButton(a, blue) {
   const b = best(a);
+  if (AND && a.bundle && b && b.os === 'android') {
+    const have = INSTALLED[a.bundle];
+    if (have != null && !newer(a.version, have)) return `<a class="get${blue ? ' blue' : ''}" href="#" data-open="${esc(a.bundle)}">${t('open')}</a>`;
+    return `<a class="get${blue ? ' blue' : ''}" href="${esc(b.url)}" data-get="${esc(a.id)}" data-apk="${esc(b.url)}" data-name="${esc(b.name)}">${have != null ? t('update') : t('get')}</a>`;
+  }
   if (!b) return `<span class="get" aria-disabled="true">${t('view')}</span>`;
   const label = b.os === 'web' ? t('open') : t('get');
   return `<a class="get${blue ? ' blue' : ''}" href="${esc(b.url)}" data-get="${esc(a.id)}" title="${esc(b.name)}"${b.os === 'web' ? ' target="_blank" rel="noopener"' : ''}>${label}</a>`;
@@ -192,6 +208,10 @@ function render() {
   $('#q').placeholder = t('search');
   document.querySelectorAll('[data-lang]').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.lang === lang); b.style.color = b.dataset.lang === lang ? 'var(--text, #1d1d1f)' : ''; });
   $('#osnote').textContent = `${t('on')}: ${t('os')[OS]}`;
+  $('#banner').innerHTML = OS === 'ios' ? `<div class="warn" style="text-align:left"><b>${t('alt')}</b><br>${t('altD')}<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+      <a class="get blue" href="altstore://source?url=${encodeURIComponent(ALT_URL)}">${t('addAlt')}</a><a class="get" href="sidestore://source?url=${encodeURIComponent(ALT_URL)}">${t('addSide')}</a><a class="get" href="#" id="copyAlt">${t('copyUrl')}</a></div></div>`
+    : OS === 'android' && !AND ? `<div class="warn" style="text-align:left"><b>${t('getApp')}</b><br>${t('getAppD')}<div style="margin-top:10px"><a class="get blue" href="${STORE_APK}">${t('get')}</a></div></div>` : '';
+  const ca = $('#copyAlt'); if (ca) ca.onclick = (e) => { e.preventDefault(); navigator.clipboard?.writeText(ALT_URL); ca.textContent = t('copied'); };
   const cats = ['all', ...ORDER.filter((c) => DATA.apps.some((a) => a.category === c))];
   $('#chips').innerHTML = cats.map((c) => `<button class="chip" data-cat="${c}" aria-pressed="${c === cat}">${esc(c === 'all' ? t('all') : t('cats')[c])}</button>`).join('');
 
@@ -235,6 +255,7 @@ function openApp(id) {
         <b>${esc(t('os')[o])}</b> ${esc(d.label)}<span>${esc(size(d.size))}${d === mine ? ' · ' + t('yours') : ''}</span></a>`).join('')).join('') : `<p class="empty">${t('soon')}</p>`}
     </div>
     ${byOs.windows ? `<div class="warn">${t('smart')}</div>` : ''}
+    ${byOs.ios && a.bundle ? `<div class="warn">${t('altD')} <a href="altstore://source?url=${encodeURIComponent(ALT_URL)}">${t('addAlt')}</a> · <a href="sidestore://source?url=${encodeURIComponent(ALT_URL)}">${t('addSide')}</a></div>` : ''}
     <div class="links"><a href="${esc(a.source)}" target="_blank" rel="noopener">${t('source')} ↗</a><a href="${esc(a.release)}" target="_blank" rel="noopener">${t('releases')} ↗</a></div>`;
   $('#x').onclick = () => $('#sheet').close();
   const dlg = $('#sheet');
@@ -244,6 +265,21 @@ function openApp(id) {
 }
 
 document.addEventListener('click', (e) => {
+  const op = e.target.closest('[data-open]');
+  if (op && AND) { e.preventDefault(); AND.open(op.dataset.open); return; }
+  const apk = e.target.closest('[data-apk]');
+  if (apk && AND) {
+    e.preventDefault();
+    if (apk.dataset.busy) return;
+    const id = AND.install(apk.dataset.apk, apk.dataset.name);
+    if (id === '-1') return;
+    apk.dataset.busy = '1';
+    const tick = () => { let p = {}; try { p = JSON.parse(AND.progress(id)); } catch {}
+      if (p.status === 'running') { apk.textContent = p.total > 0 ? Math.round((p.done / p.total) * 100) + '%' : t('downloading'); setTimeout(tick, 500); }
+      else { delete apk.dataset.busy; apk.textContent = p.status === 'failed' ? '✕' : '✓'; } };
+    tick();
+    return;
+  }
   if (e.target.closest('[data-get]')) return; // the GET button downloads directly
   const c = e.target.closest('[data-cat]');
   if (c) { cat = c.dataset.cat; render(); return; }
@@ -257,7 +293,7 @@ $('#q').addEventListener('input', (e) => { query = e.target.value; render(); });
 document.querySelectorAll('[data-lang]').forEach((b) => b.onclick = () => { lang = b.dataset.lang; try { localStorage.setItem('store-lang', lang) } catch {} render(); if ($('#sheet').open) openApp(location.hash.slice(1)); });
 
 fetch('apps.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => {
-  DATA = d; render();
+  DATA = d; refreshInstalled(); render();
   if (location.hash.length > 1) openApp(decodeURIComponent(location.hash.slice(1)));
 }).catch(() => { $('#list').innerHTML = `<p class="empty">Could not load the app list.</p>`; });
 render();

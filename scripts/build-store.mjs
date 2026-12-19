@@ -71,4 +71,23 @@ for (const app of apps) {
   }
 }
 await writeFile(new URL('apps.json', root), JSON.stringify({ updated: new Date().toISOString(), owner: OWNER, apps: result }, null, 1) + '\n');
+
+// AltStore / SideStore source: on an iPhone, add this address once and every app (and its updates) shows up there.
+const SITE = `https://${OWNER.toLowerCase()}.github.io/vakajank-cy-github-io/store/`;
+const alt = {
+  name: "Vakaris' App Store", identifier: 'lt.vakaris.store', subtitle: 'All my iPhone apps', website: SITE, iconURL: SITE + 'icons/nova-studio.png', tintColor: '#0071e3',
+  description: 'Free, open-source apps by Vakaris Jonas Jankauskas. Updates appear here automatically.',
+  apps: result.filter((a) => a.bundle && a.downloads.some((d) => d.os === 'ios')).map((a) => {
+    const d = a.downloads.find((x) => x.os === 'ios');
+    return {
+      name: a.name, bundleIdentifier: a.bundle, developerName: 'Vakaris Jonas Jankauskas', subtitle: a.en, localizedDescription: a.en, iconURL: SITE + `icons/${a.id}.png`, tintColor: a.accent || '#0071e3',
+      screenshotURLs: a.screenshot ? [new URL(a.screenshot, SITE).href] : [], category: { dev: 'developer', create: 'photo-video', games: 'games', media: 'entertainment', life: 'lifestyle', tools: 'utilities', desktop: 'utilities' }[a.category] || 'other',
+      versions: [{ version: a.version || '1.0.0', date: a.date || new Date().toISOString().slice(0, 10), downloadURL: d.url, size: d.size || 0, minOSVersion: '15.0', localizedDescription: `${a.name} ${a.version}` }],
+      appPermissions: { entitlements: [], privacy: {} },
+    };
+  }),
+  news: [],
+};
+await writeFile(new URL('altstore.json', root), JSON.stringify(alt, null, 1) + '\n');
+console.log('wrote store/altstore.json with', alt.apps.length, 'iPhone apps');
 console.log('wrote store/apps.json with', result.length, 'apps');

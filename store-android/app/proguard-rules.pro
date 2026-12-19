@@ -1,0 +1,1 @@
+-keepclassmembers class lt.vakaris.store.Bridge { @android.webkit.JavascriptInterface <methods>; }

@@ -1,0 +1,353 @@
+{
+ "name": "Vakaris' App Store",
+ "identifier": "lt.vakaris.store",
+ "subtitle": "All my iPhone apps",
+ "website": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/",
+ "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/nova-studio.png",
+ "tintColor": "#0071e3",
+ "description": "Free, open-source apps by Vakaris Jonas Jankauskas. Updates appear here automatically.",
+ "apps": [
+  {
+   "name": "Prism",
+   "bundleIdentifier": "com.vakajank.prism",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "A photo editor with layers, brushes, selections, filters and text.",
+   "localizedDescription": "A photo editor with layers, brushes, selections, filters and text.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/prism.png",
+   "tintColor": "#5e5ce6",
+   "screenshotURLs": [],
+   "category": "photo-video",
+   "versions": [
+    {
+     "version": "1.1.5",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Prism 1.1.5"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Frameline",
+   "bundleIdentifier": "com.vakajank.frameline",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "A video editor: timeline, cuts, titles, music and MP4 export. No watermark.",
+   "localizedDescription": "A video editor: timeline, cuts, titles, music and MP4 export. No watermark.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/frameline.png",
+   "tintColor": "#ff9f0a",
+   "screenshotURLs": [
+    "https://raw.githubusercontent.com/Vakajank-cy/frameline/main/docs/screenshot.png"
+   ],
+   "category": "photo-video",
+   "versions": [
+    {
+     "version": "1.1.5",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Frameline 1.1.5"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Veil",
+   "bundleIdentifier": "com.vakajank.veil",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "A VPN through your own server, built on WireGuard. One button to connect.",
+   "localizedDescription": "A VPN through your own server, built on WireGuard. One button to connect.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/veil.png",
+   "tintColor": "#30d158",
+   "screenshotURLs": [],
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.1.6",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.0.0-iOS-unsigned.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Veil 1.1.6"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Pigiau",
+   "bundleIdentifier": "com.vakajank.pigiau",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Find out which Lithuanian grocery store is cheapest for your shopping list.",
+   "localizedDescription": "Find out which Lithuanian grocery store is cheapest for your shopping list.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/pigiau.png",
+   "tintColor": "#34c759",
+   "screenshotURLs": [
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/assets/pigiau.jpg"
+   ],
+   "category": "lifestyle",
+   "versions": [
+    {
+     "version": "1.2.1",
+     "date": "2026-12-14",
+     "downloadURL": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Pigiau 1.2.1"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Recall",
+   "bundleIdentifier": "com.vakajank.recall",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "A study helper: turns your notes into flashcards and tells you what to review each day.",
+   "localizedDescription": "A study helper: turns your notes into flashcards and tells you what to review each day.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/recall.png",
+   "tintColor": "#7c5cff",
+   "screenshotURLs": [
+    "https://raw.githubusercontent.com/Vakajank-cy/recall/main/assets/screenshot.jpg"
+   ],
+   "category": "lifestyle",
+   "versions": [
+    {
+     "version": "1.0.2",
+     "date": "2026-12-14",
+     "downloadURL": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Recall 1.0.2"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "404 kambarys",
+   "bundleIdentifier": "com.novastudio.app404kambarys",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Read the anime-style light novel \"Room 404\": academy action and horror, in English, Lithuanian and Russian.",
+   "localizedDescription": "Read the anime-style light novel \"Room 404\": academy action and horror, in English, Lithuanian and Russian.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/room-404.png",
+   "tintColor": "#ff453a",
+   "screenshotURLs": [
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/assets/room-404.jpg"
+   ],
+   "category": "lifestyle",
+   "versions": [
+    {
+     "version": "1.0.3",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "404 kambarys 1.0.3"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Europos Keliai",
+   "bundleIdentifier": "com.vakajank.europoskeliai",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
+   "localizedDescription": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/europos-keliai.png",
+   "tintColor": "#0a84ff",
+   "screenshotURLs": [
+    "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png"
+   ],
+   "category": "games",
+   "versions": [
+    {
+     "version": "9.2.0",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-iPhone.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Europos Keliai 9.2.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Drąsiai",
+   "bundleIdentifier": "com.vakajank.drasiai",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
+   "localizedDescription": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/drasiai.png",
+   "tintColor": "#ff4f8b",
+   "screenshotURLs": [],
+   "category": "games",
+   "versions": [
+    {
+     "version": "1.0.1",
+     "date": "2026-12-14",
+     "downloadURL": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Drąsiai 1.0.1"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "10 FM",
+   "bundleIdentifier": "com.vakajank.tenfm",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Listen to 10 FM, an internet radio station from Lithuania: music 24/7, news and weather.",
+   "localizedDescription": "Listen to 10 FM, an internet radio station from Lithuania: music 24/7, news and weather.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/10fm.png",
+   "tintColor": "#5e5ce6",
+   "screenshotURLs": [
+    "https://raw.githubusercontent.com/Vakajank-cy/10fm/main/screenshot.png"
+   ],
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.0.1",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "10 FM 1.0.1"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "10",
+   "bundleIdentifier": "lt.vakaris.ten",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "10 FM radio, 10 TV and Control Center in one phone app that saves your mobile data.",
+   "localizedDescription": "10 FM radio, 10 TV and Control Center in one phone app that saves your mobile data.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/10-app.png",
+   "tintColor": "#ff375f",
+   "screenshotURLs": [],
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.1.0",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "10 1.1.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "LithuaniaTV",
+   "bundleIdentifier": "com.vakajank.lithuaniatv",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Lithuanian TV channels and radio in your browser. No sign-up, no ads.",
+   "localizedDescription": "Lithuanian TV channels and radio in your browser. No sign-up, no ads.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/lithuaniatv.png",
+   "tintColor": "#c1272d",
+   "screenshotURLs": [
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/assets/lithuaniatv.jpg"
+   ],
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.2.0",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "LithuaniaTV 1.2.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Wave",
+   "bundleIdentifier": "com.vakajank.wave",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "A simple music player in your browser. Your songs stay on your device.",
+   "localizedDescription": "A simple music player in your browser. Your songs stay on your device.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/wave.png",
+   "tintColor": "#5e5ce6",
+   "screenshotURLs": [
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/assets/wave.jpg"
+   ],
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.2.0",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Wave 1.2.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Depeche Mode Radio",
+   "bundleIdentifier": "com.vakajank.dmradio",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Non-stop Depeche Mode radio in your browser, with every studio album.",
+   "localizedDescription": "Non-stop Depeche Mode radio in your browser, with every studio album.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/depeche-mode-radio.png",
+   "tintColor": "#636366",
+   "screenshotURLs": [],
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.2.0",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio.ipa",
+     "size": 0,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Depeche Mode Radio 1.2.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  }
+ ],
+ "news": []
+}
