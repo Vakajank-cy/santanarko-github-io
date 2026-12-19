@@ -98,12 +98,12 @@
    "category": "lifestyle",
    "versions": [
     {
-     "version": "1.2.1",
-     "date": "2026-12-14",
-     "downloadURL": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.ipa",
-     "size": 628005,
+     "version": "1.3.0",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.3.0/Pigiau.ipa",
+     "size": 630397,
      "minOSVersion": "15.0",
-     "localizedDescription": "Pigiau 1.2.1"
+     "localizedDescription": "Pigiau 1.3.0"
     }
    ],
    "appPermissions": {
@@ -125,12 +125,12 @@
    "category": "lifestyle",
    "versions": [
     {
-     "version": "1.0.2",
-     "date": "2026-12-14",
-     "downloadURL": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.ipa",
-     "size": 602284,
+     "version": "1.1.0",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.0/Recall.ipa",
+     "size": 604546,
      "minOSVersion": "15.0",
-     "localizedDescription": "Recall 1.0.2"
+     "localizedDescription": "Recall 1.1.0"
     }
    ],
    "appPermissions": {
@@ -204,12 +204,12 @@
    "category": "games",
    "versions": [
     {
-     "version": "1.0.1",
-     "date": "2026-12-14",
-     "downloadURL": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.ipa",
-     "size": 614554,
+     "version": "1.1.0",
+     "date": "2026-12-19",
+     "downloadURL": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.1.0/Drasiai.ipa",
+     "size": 616430,
      "minOSVersion": "15.0",
-     "localizedDescription": "Drąsiai 1.0.1"
+     "localizedDescription": "Drąsiai 1.1.0"
     }
    ],
    "appPermissions": {
@@ -283,12 +283,12 @@
    "category": "entertainment",
    "versions": [
     {
-     "version": "1.2.0",
+     "version": "1.3.0",
      "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV.ipa",
-     "size": 742606,
+     "downloadURL": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV.ipa",
+     "size": 743863,
      "minOSVersion": "15.0",
-     "localizedDescription": "LithuaniaTV 1.2.0"
+     "localizedDescription": "LithuaniaTV 1.3.0"
     }
    ],
    "appPermissions": {
@@ -310,12 +310,12 @@
    "category": "entertainment",
    "versions": [
     {
-     "version": "1.2.0",
+     "version": "1.3.0",
      "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave.ipa",
-     "size": 789974,
+     "downloadURL": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave.ipa",
+     "size": 791463,
      "minOSVersion": "15.0",
-     "localizedDescription": "Wave 1.2.0"
+     "localizedDescription": "Wave 1.3.0"
     }
    ],
    "appPermissions": {
@@ -335,12 +335,12 @@
    "category": "entertainment",
    "versions": [
     {
-     "version": "1.2.0",
+     "version": "1.3.0",
      "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio.ipa",
-     "size": 784414,
+     "downloadURL": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio.ipa",
+     "size": 785732,
      "minOSVersion": "15.0",
-     "localizedDescription": "Depeche Mode Radio 1.2.0"
+     "localizedDescription": "Depeche Mode Radio 1.3.0"
     }
    ],
    "appPermissions": {
