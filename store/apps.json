@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:50:55.363Z",
+ "updated": "2026-12-19T21:58:31.849Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -11,6 +11,7 @@
    "featured": true,
    "en": "Build apps for iPhone, Android, Windows, Linux, Mac and the web, by writing code or dragging blocks.",
    "lt": "Kurk programas iPhone, Android, Windows, Linux, Mac ir internetui: kodu arba tempdamas blokus.",
+   "ru": "Создавай приложения для iPhone, Android, Windows, Linux, Mac и интернета — кодом или перетаскивая блоки.",
    "screenshot": "../assets/nova-studio.jpg",
    "version": "1.2.6",
    "date": "2026-12-19",
@@ -60,8 +61,7 @@
      "size": 96387628
     }
    ],
-   "count": 7,
-   "ru": "Создавай приложения для iPhone, Android, Windows, Linux, Mac и интернета — кодом или перетаскивая блоки."
+   "count": 7
   },
   {
    "id": "cadenza",
@@ -72,6 +72,7 @@
    "featured": true,
    "en": "A music studio in the style of Logic Pro: tracks, instruments, effects and mixing.",
    "lt": "Muzikos studija Logic Pro stiliumi: takeliai, instrumentai, efektai ir maišymas.",
+   "ru": "Музыкальная студия в стиле Logic Pro: дорожки, инструменты, эффекты и сведение.",
    "screenshot": "../assets/cadenza.jpg",
    "version": "1.3.0",
    "date": "2026-12-19",
@@ -107,8 +108,7 @@
      "size": 16886264
     }
    ],
-   "count": 4,
-   "ru": "Музыкальная студия в стиле Logic Pro: дорожки, инструменты, эффекты и сведение."
+   "count": 4
   },
   {
    "id": "prism",
@@ -118,6 +118,7 @@
    "accent": "#5e5ce6",
    "en": "A photo editor with layers, brushes, selections, filters and text.",
    "lt": "Nuotraukų redaktorius su sluoksniais, teptukais, žymėjimu, filtrais ir tekstu.",
+   "ru": "Фоторедактор со слоями, кистями, выделением, фильтрами и текстом.",
    "version": "1.1.5",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/prism/releases/tag/v1.1.5",
@@ -173,8 +174,7 @@
      "size": 782672
     }
    ],
-   "count": 7,
-   "ru": "Фоторедактор со слоями, кистями, выделением, фильтрами и текстом."
+   "count": 7
   },
   {
    "id": "frameline",
@@ -184,6 +184,7 @@
    "accent": "#ff9f0a",
    "en": "A video editor: timeline, cuts, titles, music and MP4 export. No watermark.",
    "lt": "Video redaktorius: laiko juosta, karpymas, užrašai, muzika ir MP4 eksportas. Be vandenženklio.",
+   "ru": "Видеоредактор: таймлайн, нарезка, титры, музыка и экспорт в MP4. Без водяных знаков.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/frameline/main/docs/screenshot.png",
    "version": "1.1.5",
    "date": "2026-12-19",
@@ -233,8 +234,7 @@
      "size": 10957269
     }
    ],
-   "count": 7,
-   "ru": "Видеоредактор: таймлайн, нарезка, титры, музыка и экспорт в MP4. Без водяных знаков."
+   "count": 7
   },
   {
    "id": "bridge",
@@ -244,6 +244,7 @@
    "accent": "#0a84ff",
    "en": "Share your screen and control your computer over the internet, from another computer.",
    "lt": "Matyk ir valdyk savo kompiuterį per internetą iš kito kompiuterio.",
+   "ru": "Показывай экран и управляй своим компьютером через интернет с другого компьютера.",
    "screenshot": "../assets/bridge-home.png",
    "version": "1.2.5",
    "date": "2026-12-19",
@@ -300,8 +301,7 @@
      "size": 77946026
     }
    ],
-   "count": 7,
-   "ru": "Показывай экран и управляй своим компьютером через интернет с другого компьютера."
+   "count": 7
   },
   {
    "id": "veil",
@@ -311,6 +311,7 @@
    "accent": "#30d158",
    "en": "A VPN through your own server, built on WireGuard. One button to connect.",
    "lt": "VPN per tavo paties serverį, su WireGuard. Vienas mygtukas prisijungti.",
+   "ru": "VPN через твой собственный сервер на основе WireGuard. Подключение одной кнопкой.",
    "skip": "server",
    "version": "1.1.6",
    "date": "2026-12-19",
@@ -360,8 +361,7 @@
      "size": 1569434
     }
    ],
-   "count": 10,
-   "ru": "VPN через твой собственный сервер на основе WireGuard. Подключение одной кнопкой."
+   "count": 10
   },
   {
    "id": "islet",
@@ -371,6 +371,7 @@
    "accent": "#bf5af2",
    "en": "A Dynamic Island for Windows: music with lyrics, weather, timers and more at the top of the screen.",
    "lt": "Dynamic Island Windows'ui: muzika su dainų žodžiais, orai, laikmačiai ir daugiau ekrano viršuje.",
+   "ru": "Dynamic Island для Windows: музыка с текстом песен, погода, таймеры и другое вверху экрана.",
    "screenshot": "../assets/islet-music.png",
    "version": "1.3.2",
    "date": "2026-12-19",
@@ -385,8 +386,7 @@
      "size": 9940992
     }
    ],
-   "count": 1,
-   "ru": "Dynamic Island для Windows: музыка с текстом песен, погода, таймеры и другое вверху экрана."
+   "count": 1
   },
   {
    "id": "amber",
@@ -396,6 +396,7 @@
    "accent": "#ff9f0a",
    "en": "A Mac-style desktop for Windows: menu bar, Dock, Launchpad, Spotlight and Finder.",
    "lt": "Mac stiliaus darbalaukis Windows'ui: meniu juosta, Dock, Launchpad, Spotlight ir Finder.",
+   "ru": "Рабочий стол в стиле Mac для Windows: строка меню, Dock, Launchpad, Spotlight и Finder.",
    "version": "1.2.1",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/amber/releases/tag/v1.2.1",
@@ -409,8 +410,7 @@
      "size": 3460806
     }
    ],
-   "count": 1,
-   "ru": "Рабочий стол в стиле Mac для Windows: строка меню, Dock, Launchpad, Spotlight и Finder."
+   "count": 1
   },
   {
    "id": "keeper",
@@ -420,6 +420,7 @@
    "accent": "#64d2ff",
    "en": "Back up your folders to another drive in one click, and every day by itself.",
    "lt": "Atsarginės aplankų kopijos į kitą diską vienu paspaudimu ir kasdien automatiškai.",
+   "ru": "Резервная копия папок на другой диск одним нажатием — и каждый день сама.",
    "version": "1.1.0",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/keeper/releases/tag/v1.1.0",
@@ -468,8 +469,7 @@
      "size": 2262444
     }
    ],
-   "count": 6,
-   "ru": "Резервная копия папок на другой диск одним нажатием — и каждый день сама."
+   "count": 6
   },
   {
    "id": "control-center",
@@ -479,6 +479,7 @@
    "accent": "#30d158",
    "en": "See and control your home PC from your phone: the radio, the computer, the apps.",
    "lt": "Matyk ir valdyk namų kompiuterį iš telefono: radiją, kompiuterį, programas.",
+   "ru": "Смотри и управляй домашним ПК с телефона: радио, компьютер, программы.",
    "version": "1.1.0",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/control-center/releases/tag/v1.1.0",
@@ -527,8 +528,7 @@
      "size": 2296210
     }
    ],
-   "count": 6,
-   "ru": "Смотри и управляй домашним ПК с телефона: радио, компьютер, программы."
+   "count": 6
   },
   {
    "id": "pigiau",
@@ -538,6 +538,7 @@
    "accent": "#34c759",
    "en": "Find out which Lithuanian grocery store is cheapest for your shopping list.",
    "lt": "Sužinok, kurioje Lietuvos parduotuvėje tavo pirkinių krepšelis pigiausias.",
+   "ru": "Узнай, в каком магазине Литвы твой список покупок обойдётся дешевле всего.",
    "screenshot": "../assets/pigiau.jpg",
    "version": "1.2.1",
    "date": "2026-12-14",
@@ -594,8 +595,7 @@
      "size": 79868
     }
    ],
-   "count": 10,
-   "ru": "Узнай, в каком магазине Литвы твой список покупок обойдётся дешевле всего."
+   "count": 10
   },
   {
    "id": "recall",
@@ -605,6 +605,7 @@
    "accent": "#7c5cff",
    "en": "A study helper: turns your notes into flashcards and tells you what to review each day.",
    "lt": "Mokymosi pagalbininkas: iš konspekto padaro korteles ir primena, ką kartoti kasdien.",
+   "ru": "Помощник в учёбе: превращает конспекты в карточки и говорит, что повторить сегодня.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/recall/main/assets/screenshot.jpg",
    "version": "1.0.2",
    "date": "2026-12-14",
@@ -661,8 +662,7 @@
      "size": 69099
     }
    ],
-   "count": 11,
-   "ru": "Помощник в учёбе: превращает конспекты в карточки и говорит, что повторить сегодня."
+   "count": 11
   },
   {
    "id": "room-404",
@@ -672,6 +672,7 @@
    "accent": "#ff453a",
    "en": "Read the anime-style light novel \"Room 404\": academy action and horror, in English, Lithuanian and Russian.",
    "lt": "Skaityk anime stiliaus knygą „404 kambarys“: akademijos veiksmas ir siaubas, lietuviškai, angliškai ir rusiškai.",
+   "ru": "Читай аниме-новеллу «Комната 404»: экшен и ужасы в академии — на английском, литовском и русском.",
    "screenshot": "../assets/room-404.jpg",
    "version": "1.0.3",
    "date": "2026-12-19",
@@ -728,8 +729,7 @@
      "size": 1205976
     }
    ],
-   "count": 10,
-   "ru": "Читай аниме-новеллу «Комната 404»: экшен и ужасы в академии — на английском, литовском и русском."
+   "count": 10
   },
   {
    "id": "europos-keliai",
@@ -740,6 +740,7 @@
    "featured": true,
    "en": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
    "lt": "Transporto simuliatorius tikrame Europos žemėlapyje: sunkvežimiai, autobusai, lėktuvai ir keltai.",
+   "ru": "Транспортный симулятор на настоящей карте Европы: грузовики, автобусы, самолёты и паромы.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png",
    "version": "9.2.0",
    "date": "2026-12-19",
@@ -782,8 +783,7 @@
      "size": 24906217
     }
    ],
-   "count": 5,
-   "ru": "Транспортный симулятор на настоящей карте Европы: грузовики, автобусы, самолёты и паромы."
+   "count": 5
   },
   {
    "id": "drasiai",
@@ -794,6 +794,7 @@
    "skip": "server",
    "en": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
    "lt": "Tiesa ar drąsa ir butelio sukimas internetu su draugais: prisijunk su 4 raidžių kodu.",
+   "ru": "«Правда или действие» и «Бутылочка» онлайн с друзьями: вход по коду из 4 букв.",
    "version": "1.0.1",
    "date": "2026-12-14",
    "release": "https://github.com/Vakajank-cy/drasiai/releases/tag/v1.0.1",
@@ -849,8 +850,7 @@
      "size": 47527
     }
    ],
-   "count": 13,
-   "ru": "«Правда или действие» и «Бутылочка» онлайн с друзьями: вход по коду из 4 букв."
+   "count": 13
   },
   {
    "id": "10fm",
@@ -860,6 +860,7 @@
    "accent": "#5e5ce6",
    "en": "Listen to 10 FM, an internet radio station from Lithuania: music 24/7, news and weather.",
    "lt": "Klausyk 10 FM, internetinio radijo iš Lietuvos: muzika visą parą, žinios ir orai.",
+   "ru": "Слушай 10 FM — интернет-радио из Литвы: музыка 24/7, новости и погода.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/10fm/main/screenshot.png",
    "version": "1.0.1",
    "date": "2026-12-13",
@@ -916,8 +917,7 @@
      "size": 865154
     }
    ],
-   "count": 1,
-   "ru": "Слушай 10 FM — интернет-радио из Литвы: музыка 24/7, новости и погода."
+   "count": 1
   },
   {
    "id": "10-app",
@@ -927,6 +927,7 @@
    "accent": "#ff375f",
    "en": "10 FM radio, 10 TV and Control Center in one phone app that saves your mobile data.",
    "lt": "10 FM radijas, 10 TV ir Control Center vienoje telefono programėlėje, kuri taupo mobilius duomenis.",
+   "ru": "Радио 10 FM, 10 TV и Control Center в одном приложении, которое экономит мобильный трафик.",
    "icon": "icons/10-app.png",
    "version": "1.1.0",
    "date": "2026-12-19",
@@ -990,8 +991,7 @@
      "size": 527151
     }
    ],
-   "count": 9,
-   "ru": "Радио 10 FM, 10 TV и Control Center в одном приложении, которое экономит мобильный трафик."
+   "count": 9
   },
   {
    "id": "lithuaniatv",
@@ -1001,6 +1001,7 @@
    "accent": "#c1272d",
    "en": "Lithuanian TV channels and radio in your browser. No sign-up, no ads.",
    "lt": "Lietuvos TV kanalai ir radijas naršyklėje. Be registracijos ir reklamų.",
+   "ru": "Литовские телеканалы и радио в браузере. Без регистрации и рекламы.",
    "screenshot": "../assets/lithuaniatv.jpg",
    "version": "1.2.0",
    "date": "2026-12-19",
@@ -1071,8 +1072,7 @@
      "size": 23137
     }
    ],
-   "count": 10,
-   "ru": "Литовские телеканалы и радио в браузере. Без регистрации и рекламы."
+   "count": 10
   },
   {
    "id": "wave",
@@ -1082,6 +1082,7 @@
    "accent": "#5e5ce6",
    "en": "A simple music player in your browser. Your songs stay on your device.",
    "lt": "Paprastas muzikos grotuvas naršyklėje. Tavo dainos lieka tavo įrenginyje.",
+   "ru": "Простой музыкальный плеер в браузере. Твои песни остаются на твоём устройстве.",
    "screenshot": "../assets/wave.jpg",
    "version": "1.2.0",
    "date": "2026-12-19",
@@ -1152,8 +1153,7 @@
      "size": 13644
     }
    ],
-   "count": 10,
-   "ru": "Простой музыкальный плеер в браузере. Твои песни остаются на твоём устройстве."
+   "count": 10
   },
   {
    "id": "depeche-mode-radio",
@@ -1163,6 +1163,7 @@
    "accent": "#636366",
    "en": "Non-stop Depeche Mode radio in your browser, with every studio album.",
    "lt": "Depeche Mode radijas be sustojimo naršyklėje, su visais studijiniais albumais.",
+   "ru": "Радио Depeche Mode без перерыва в браузере, со всеми студийными альбомами.",
    "version": "1.2.0",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/Depechemoderadio/releases/tag/v1.2.0",
@@ -1232,8 +1233,7 @@
      "size": 213427
     }
    ],
-   "count": 10,
-   "ru": "Радио Depeche Mode без перерыва в браузере, со всеми студийными альбомами."
+   "count": 10
   }
  ]
 }
