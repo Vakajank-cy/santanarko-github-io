@@ -22,7 +22,7 @@
      "version": "1.1.5",
      "date": "2026-12-19",
      "downloadURL": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism.ipa",
-     "size": 0,
+     "size": 1397823,
      "minOSVersion": "15.0",
      "localizedDescription": "Prism 1.1.5"
     }
@@ -49,7 +49,7 @@
      "version": "1.1.5",
      "date": "2026-12-19",
      "downloadURL": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline.ipa",
-     "size": 0,
+     "size": 10957269,
      "minOSVersion": "15.0",
      "localizedDescription": "Frameline 1.1.5"
     }
@@ -74,7 +74,7 @@
      "version": "1.1.6",
      "date": "2026-12-19",
      "downloadURL": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.0.0-iOS-unsigned.ipa",
-     "size": 0,
+     "size": 1569434,
      "minOSVersion": "15.0",
      "localizedDescription": "Veil 1.1.6"
     }
@@ -101,7 +101,7 @@
      "version": "1.2.1",
      "date": "2026-12-14",
      "downloadURL": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.ipa",
-     "size": 0,
+     "size": 628005,
      "minOSVersion": "15.0",
      "localizedDescription": "Pigiau 1.2.1"
     }
@@ -128,7 +128,7 @@
      "version": "1.0.2",
      "date": "2026-12-14",
      "downloadURL": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.ipa",
-     "size": 0,
+     "size": 602284,
      "minOSVersion": "15.0",
      "localizedDescription": "Recall 1.0.2"
     }
@@ -155,7 +155,7 @@
      "version": "1.0.3",
      "date": "2026-12-19",
      "downloadURL": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.ipa",
-     "size": 0,
+     "size": 1050921,
      "minOSVersion": "15.0",
      "localizedDescription": "404 kambarys 1.0.3"
     }
@@ -182,7 +182,7 @@
      "version": "9.2.0",
      "date": "2026-12-19",
      "downloadURL": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-iPhone.ipa",
-     "size": 0,
+     "size": 24906217,
      "minOSVersion": "15.0",
      "localizedDescription": "Europos Keliai 9.2.0"
     }
@@ -207,7 +207,7 @@
      "version": "1.0.1",
      "date": "2026-12-14",
      "downloadURL": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.ipa",
-     "size": 0,
+     "size": 614554,
      "minOSVersion": "15.0",
      "localizedDescription": "Drąsiai 1.0.1"
     }
@@ -232,9 +232,9 @@
    "versions": [
     {
      "version": "1.0.1",
-     "date": "2026-12-19",
+     "date": "2026-12-13",
      "downloadURL": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.ipa",
-     "size": 0,
+     "size": 865154,
      "minOSVersion": "15.0",
      "localizedDescription": "10 FM 1.0.1"
     }
@@ -259,7 +259,7 @@
      "version": "1.1.0",
      "date": "2026-12-19",
      "downloadURL": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10.ipa",
-     "size": 0,
+     "size": 527151,
      "minOSVersion": "15.0",
      "localizedDescription": "10 1.1.0"
     }
@@ -286,7 +286,7 @@
      "version": "1.2.0",
      "date": "2026-12-19",
      "downloadURL": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.2.0/LithuaniaTV.ipa",
-     "size": 0,
+     "size": 742606,
      "minOSVersion": "15.0",
      "localizedDescription": "LithuaniaTV 1.2.0"
     }
@@ -313,7 +313,7 @@
      "version": "1.2.0",
      "date": "2026-12-19",
      "downloadURL": "https://github.com/Vakajank-cy/Wave/releases/download/v1.2.0/Wave.ipa",
-     "size": 0,
+     "size": 789974,
      "minOSVersion": "15.0",
      "localizedDescription": "Wave 1.2.0"
     }
@@ -338,7 +338,7 @@
      "version": "1.2.0",
      "date": "2026-12-19",
      "downloadURL": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.2.0/Depeche-Mode-Radio.ipa",
-     "size": 0,
+     "size": 784414,
      "minOSVersion": "15.0",
      "localizedDescription": "Depeche Mode Radio 1.2.0"
     }
