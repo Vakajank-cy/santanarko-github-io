@@ -8,6 +8,33 @@
  "description": "Free, open-source apps by Vakaris Jonas Jankauskas. Updates appear here automatically.",
  "apps": [
   {
+   "name": "Nova Studio",
+   "bundleIdentifier": "com.vakaris.novastudio",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Build apps for iPhone, Android, Windows, Linux, Mac and the web, by writing code or dragging blocks.",
+   "localizedDescription": "Build apps for iPhone, Android, Windows, Linux, Mac and the web, by writing code or dragging blocks.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/nova-studio.png",
+   "tintColor": "#7c5cff",
+   "screenshotURLs": [
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/assets/nova-studio.jpg"
+   ],
+   "category": "developer",
+   "versions": [
+    {
+     "version": "1.3.0",
+     "date": "2026-12-20",
+     "downloadURL": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.3.0/Nova-Studio.ipa",
+     "size": 3877602,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Nova Studio 1.3.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
    "name": "Prism",
    "bundleIdentifier": "com.vakajank.prism",
    "developerName": "Vakaris Jonas Jankauskas",
@@ -19,12 +46,12 @@
    "category": "photo-video",
    "versions": [
     {
-     "version": "1.1.5",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.5/Prism.ipa",
-     "size": 1397823,
+     "version": "1.2.0",
+     "date": "2026-12-20",
+     "downloadURL": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.0/Prism.ipa",
+     "size": 1408415,
      "minOSVersion": "15.0",
-     "localizedDescription": "Prism 1.1.5"
+     "localizedDescription": "Prism 1.2.0"
     }
    ],
    "appPermissions": {
@@ -46,12 +73,12 @@
    "category": "photo-video",
    "versions": [
     {
-     "version": "1.1.5",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.5/Frameline.ipa",
-     "size": 10957269,
+     "version": "1.2.0",
+     "date": "2026-12-20",
+     "downloadURL": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.0/Frameline.ipa",
+     "size": 10960769,
      "minOSVersion": "15.0",
-     "localizedDescription": "Frameline 1.1.5"
+     "localizedDescription": "Frameline 1.2.0"
     }
    ],
    "appPermissions": {
@@ -71,12 +98,12 @@
    "category": "utilities",
    "versions": [
     {
-     "version": "1.1.6",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.6/Veil-1.0.0-iOS-unsigned.ipa",
-     "size": 1569434,
+     "version": "1.2.0",
+     "date": "2026-12-20",
+     "downloadURL": "https://github.com/Vakajank-cy/veil/releases/download/v1.2.0/Veil-1.0.0-iOS-unsigned.ipa",
+     "size": 1574314,
      "minOSVersion": "15.0",
-     "localizedDescription": "Veil 1.1.6"
+     "localizedDescription": "Veil 1.2.0"
     }
    ],
    "appPermissions": {
@@ -98,12 +125,12 @@
    "category": "lifestyle",
    "versions": [
     {
-     "version": "1.3.0",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.3.0/Pigiau.ipa",
-     "size": 630397,
+     "version": "1.4.0",
+     "date": "2026-12-20",
+     "downloadURL": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau.ipa",
+     "size": 634051,
      "minOSVersion": "15.0",
-     "localizedDescription": "Pigiau 1.3.0"
+     "localizedDescription": "Pigiau 1.4.0"
     }
    ],
    "appPermissions": {
@@ -179,12 +206,12 @@
    "category": "games",
    "versions": [
     {
-     "version": "9.2.0",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.2.0/EuroposKeliai-iPhone.ipa",
-     "size": 24906217,
+     "version": "9.3.0",
+     "date": "2026-12-20",
+     "downloadURL": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.3.0/EuroposKeliai-iPhone.ipa",
+     "size": 24909848,
      "minOSVersion": "15.0",
-     "localizedDescription": "Europos Keliai 9.2.0"
+     "localizedDescription": "Europos Keliai 9.3.0"
     }
    ],
    "appPermissions": {
@@ -341,6 +368,81 @@
      "size": 785732,
      "minOSVersion": "15.0",
      "localizedDescription": "Depeche Mode Radio 1.3.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Kibimas",
+   "bundleIdentifier": "lt.vakaris.kibimas",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Fishing app: bite forecast, weather, fishing spots on a map and your catch diary.",
+   "localizedDescription": "Fishing app: bite forecast, weather, fishing spots on a map and your catch diary.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/kibimas.png",
+   "tintColor": "#0a84ff",
+   "screenshotURLs": [],
+   "category": "lifestyle",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-20",
+     "downloadURL": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas.ipa",
+     "size": 637543,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Kibimas 1.0.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Mynk",
+   "bundleIdentifier": "lt.vakaris.mynk",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Bike maps like Waze: bike routes, voice navigation and reports from other riders.",
+   "localizedDescription": "Bike maps like Waze: bike routes, voice navigation and reports from other riders.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/mynk.png",
+   "tintColor": "#30d158",
+   "screenshotURLs": [],
+   "category": "lifestyle",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-20",
+     "downloadURL": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk.ipa",
+     "size": 862365,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Mynk 1.0.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Pulsas",
+   "bundleIdentifier": "lt.vakaris.pulsas",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Phone health check: battery wear, storage, usage and hardware tests.",
+   "localizedDescription": "Phone health check: battery wear, storage, usage and hardware tests.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/pulsas.png",
+   "tintColor": "#ff375f",
+   "screenshotURLs": [],
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "date": "2026-12-20",
+     "downloadURL": "https://github.com/Vakajank-cy/pulsas/releases/download/v1.0.0/Pulsas.ipa",
+     "size": 165839,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Pulsas 1.0.0"
     }
    ],
    "appPermissions": {
