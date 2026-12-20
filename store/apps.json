@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:03:27.845Z",
+ "updated": "2026-12-20T07:56:44.937Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -364,7 +364,7 @@
      "size": 1569434
     }
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "islet",
@@ -1247,6 +1247,93 @@
     }
    ],
    "count": 11
+  },
+  {
+   "id": "kibimas",
+   "repo": "kibimas",
+   "name": "Kibimas",
+   "category": "life",
+   "accent": "#0a84ff",
+   "bundle": "lt.vakaris.kibimas",
+   "en": "Fishing app: bite forecast, weather, fishing spots on a map and your catch diary.",
+   "lt": "Žvejybos programėlė: kibimo prognozė, orai, žvejybos vietos žemėlapyje ir laimikio dienoraštis.",
+   "ru": "Приложение для рыбалки: прогноз клёва, погода, места на карте и дневник улова.",
+   "version": "1.0.0",
+   "date": "2026-12-20",
+   "release": "https://github.com/Vakajank-cy/kibimas/releases/tag/v1.0.0",
+   "source": "https://github.com/Vakajank-cy/kibimas",
+   "downloads": [
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "Kibimas.html",
+     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas.html",
+     "size": 254863
+    }
+   ],
+   "count": 0
+  },
+  {
+   "id": "mynk",
+   "repo": "mynk",
+   "name": "Mynk",
+   "category": "life",
+   "accent": "#30d158",
+   "bundle": "lt.vakaris.mynk",
+   "en": "Bike maps like Waze: bike routes, voice navigation and reports from other riders.",
+   "lt": "Dviračių žemėlapiai kaip Waze: dviračių maršrutai, balsu navigacija ir kitų dviratininkų pranešimai.",
+   "ru": "Велокарты как Waze: веломаршруты, голосовая навигация и сообщения других велосипедистов.",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/mynk/releases",
+   "source": "https://github.com/Vakajank-cy/mynk",
+   "downloads": []
+  },
+  {
+   "id": "pulsas",
+   "repo": "pulsas",
+   "name": "Pulsas",
+   "category": "tools",
+   "accent": "#ff375f",
+   "bundle": "lt.vakaris.pulsas",
+   "en": "Phone health check: battery wear, storage, usage and hardware tests.",
+   "lt": "Telefono sveikatos patikra: baterijos nusidėvėjimas, atmintis, naudojimas ir aparatūros testai.",
+   "ru": "Проверка здоровья телефона: износ батареи, память, использование и тесты железа.",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/pulsas/releases",
+   "source": "https://github.com/Vakajank-cy/pulsas",
+   "downloads": []
+  },
+  {
+   "id": "servisas",
+   "repo": "servisas",
+   "name": "Servisas",
+   "category": "tools",
+   "accent": "#ff9f0a",
+   "en": "Computer optimizer and repair: cleans junk, speeds up and fixes my apps without reinstalling.",
+   "lt": "Kompiuterio optimizatorius ir taisymas: išvalo šiukšles, pagreitina ir pataiso mano programas be perinstaliavimo.",
+   "ru": "Оптимизатор и ремонт компьютера: чистит мусор, ускоряет и чинит мои программы без переустановки.",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/servisas/releases",
+   "source": "https://github.com/Vakajank-cy/servisas",
+   "downloads": []
+  },
+  {
+   "id": "pakas",
+   "repo": "pakas",
+   "name": "Pakas",
+   "category": "tools",
+   "accent": "#bf5af2",
+   "en": "Archive app like 7-Zip: opens ZIP, 7Z, RAR and TAR, makes ZIP with a password.",
+   "lt": "Archyvų programa kaip 7-Zip: atidaro ZIP, 7Z, RAR ir TAR, kuria ZIP su slaptažodžiu.",
+   "ru": "Архиватор как 7-Zip: открывает ZIP, 7Z, RAR и TAR, создаёт ZIP с паролем.",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/pakas/releases",
+   "source": "https://github.com/Vakajank-cy/pakas",
+   "downloads": []
   }
  ]
 }
