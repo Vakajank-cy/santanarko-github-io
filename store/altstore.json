@@ -256,12 +256,12 @@
    "category": "entertainment",
    "versions": [
     {
-     "version": "1.1.0",
+     "version": "1.2.0",
      "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10.ipa",
+     "downloadURL": "https://github.com/Vakajank-cy/10-app/releases/download/v1.2.0/10.ipa",
      "size": 527151,
      "minOSVersion": "15.0",
-     "localizedDescription": "10 1.1.0"
+     "localizedDescription": "10 1.2.0"
     }
    ],
    "appPermissions": {

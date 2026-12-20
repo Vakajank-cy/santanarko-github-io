@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:03:06.058Z",
+ "updated": "2026-12-20T05:03:27.845Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -248,59 +248,59 @@
    "lt": "Matyk ir valdyk savo kompiuterį per internetą iš kito kompiuterio.",
    "ru": "Показывай экран и управляй своим компьютером через интернет с другого компьютера.",
    "screenshot": "../assets/bridge-home.png",
-   "version": "1.2.5",
+   "version": "1.2.6",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/bridge/releases/tag/v1.2.5",
+   "release": "https://github.com/Vakajank-cy/bridge/releases/tag/v1.2.6",
    "source": "https://github.com/Vakajank-cy/bridge",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
      "name": "Bridge-Setup-1.2.5.exe",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-Setup-1.2.5.exe",
-     "size": 129470787
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-Setup-1.2.5.exe",
+     "size": 129473349
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Bridge-1.2.5-portable.exe",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-portable.exe",
-     "size": 77708184
+     "name": "Bridge-1.2.6-portable.exe",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-portable.exe",
+     "size": 77709965
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Bridge-1.2.5-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-mac-arm64.dmg",
-     "size": 103998939
+     "name": "Bridge-1.2.6-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-mac-arm64.dmg",
+     "size": 104003657
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Bridge-1.2.5-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-mac-x64.dmg",
-     "size": 108603251
+     "name": "Bridge-1.2.6-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-mac-x64.dmg",
+     "size": 108611949
     },
     {
      "os": "mac",
      "label": "Older Intel Mac",
-     "name": "Bridge-1.2.5-mac-legacy-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-mac-legacy-x64.dmg",
-     "size": 98720553
+     "name": "Bridge-1.2.6-mac-legacy-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-mac-legacy-x64.dmg",
+     "size": 98748812
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Bridge-1.2.5-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-linux-x64.AppImage",
-     "size": 113673015
+     "name": "Bridge-1.2.6-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-linux-x64.AppImage",
+     "size": 113672996
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Bridge-1.2.5-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.5/Bridge-1.2.5-linux-amd64.deb",
-     "size": 77946026
+     "name": "Bridge-1.2.6-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-linux-amd64.deb",
+     "size": 77936504
     }
    ],
    "count": 7
@@ -424,52 +424,52 @@
    "en": "Back up your folders to another drive in one click, and every day by itself.",
    "lt": "Atsarginės aplankų kopijos į kitą diską vienu paspaudimu ir kasdien automatiškai.",
    "ru": "Резервная копия папок на другой диск одним нажатием — и каждый день сама.",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/keeper/releases/tag/v1.1.0",
+   "release": "https://github.com/Vakajank-cy/keeper/releases/tag/v1.2.0",
    "source": "https://github.com/Vakajank-cy/keeper",
    "downloads": [
     {
      "os": "windows",
      "label": "App",
      "name": "Keeper.exe",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper.exe",
-     "size": 7594496
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper.exe",
+     "size": 7597568
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Keeper-1.1.0-mac-arm64.zip",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-mac-arm64.zip",
-     "size": 2952730
+     "name": "Keeper-1.2.0-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-mac-arm64.zip",
+     "size": 2956241
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Keeper-1.1.0-mac-x64.zip",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-mac-x64.zip",
-     "size": 3152429
+     "name": "Keeper-1.2.0-mac-x64.zip",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-mac-x64.zip",
+     "size": 3154942
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Keeper-1.1.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-linux-x64.AppImage",
+     "name": "Keeper-1.2.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-linux-x64.AppImage",
      "size": 3660280
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Keeper-1.1.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-linux-amd64.deb",
-     "size": 2517618
+     "name": "Keeper-1.2.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-linux-amd64.deb",
+     "size": 2517960
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Keeper-1.1.0-linux-arm64.deb",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.1.0/Keeper-1.1.0-linux-arm64.deb",
-     "size": 2262444
+     "name": "Keeper-1.2.0-linux-arm64.deb",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-linux-arm64.deb",
+     "size": 2262960
     }
    ],
    "count": 6
@@ -483,52 +483,52 @@
    "en": "See and control your home PC from your phone: the radio, the computer, the apps.",
    "lt": "Matyk ir valdyk namų kompiuterį iš telefono: radiją, kompiuterį, programas.",
    "ru": "Смотри и управляй домашним ПК с телефона: радио, компьютер, программы.",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/control-center/releases/tag/v1.1.0",
+   "release": "https://github.com/Vakajank-cy/control-center/releases/tag/v1.2.0",
    "source": "https://github.com/Vakajank-cy/control-center",
    "downloads": [
     {
      "os": "windows",
      "label": "App",
      "name": "ControlCenter.exe",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/ControlCenter.exe",
-     "size": 7368192
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/ControlCenter.exe",
+     "size": 7371776
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Control-Center-1.1.0-mac-arm64.zip",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-mac-arm64.zip",
-     "size": 3002987
+     "name": "Control-Center-1.2.0-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-mac-arm64.zip",
+     "size": 2999870
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Control-Center-1.1.0-mac-x64.zip",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-mac-x64.zip",
-     "size": 3200792
+     "name": "Control-Center-1.2.0-mac-x64.zip",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-mac-x64.zip",
+     "size": 3201119
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Control-Center-1.1.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-linux-x64.AppImage",
-     "size": 3697144
+     "name": "Control-Center-1.2.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-linux-x64.AppImage",
+     "size": 3693048
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Control-Center-1.1.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-linux-amd64.deb",
-     "size": 2553076
+     "name": "Control-Center-1.2.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-linux-amd64.deb",
+     "size": 2554682
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Control-Center-1.1.0-linux-arm64.deb",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.1.0/Control-Center-1.1.0-linux-arm64.deb",
-     "size": 2296210
+     "name": "Control-Center-1.2.0-linux-arm64.deb",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-linux-arm64.deb",
+     "size": 2297854
     }
    ],
    "count": 6
@@ -549,6 +549,34 @@
    "release": "https://github.com/Vakajank-cy/pigiau/releases/tag/v1.3.0",
    "source": "https://github.com/Vakajank-cy/pigiau",
    "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Pigiau-Setup-1.3.0.exe",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.3.0/Pigiau-Setup-1.3.0.exe",
+     "size": 123233564
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Pigiau-1.3.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.3.0/Pigiau-1.3.0-portable.exe",
+     "size": 74390746
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Pigiau-1.3.0-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.3.0/Pigiau-1.3.0-mac-arm64.dmg",
+     "size": 98325549
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Pigiau-1.3.0-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.3.0/Pigiau-1.3.0-mac-x64.dmg",
+     "size": 102922023
+    },
     {
      "os": "android",
      "label": "APK",
@@ -571,7 +599,7 @@
      "size": 86162
     }
    ],
-   "count": 0
+   "count": 7
   },
   {
    "id": "recall",
@@ -639,7 +667,7 @@
      "size": 75224
     }
    ],
-   "count": 0
+   "count": 19
   },
   {
    "id": "room-404",
@@ -830,7 +858,7 @@
      "size": 52715
     }
    ],
-   "count": 0
+   "count": 15
   },
   {
    "id": "10fm",
@@ -898,7 +926,7 @@
      "size": 865154
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "id": "10-app",
@@ -911,69 +939,69 @@
    "ru": "Радио 10 FM, 10 TV и Control Center в одном приложении, которое экономит мобильный трафик.",
    "icon": "icons/10-app.png",
    "bundle": "lt.vakaris.ten",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/10-app/releases/tag/v1.1.0",
+   "release": "https://github.com/Vakajank-cy/10-app/releases/tag/v1.2.0",
    "source": "https://github.com/Vakajank-cy/10-app",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "10-Setup-1.1.0.exe",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-Setup-1.1.0.exe",
-     "size": 123643043
+     "name": "10-Setup-1.2.0.exe",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.2.0/10-Setup-1.2.0.exe",
+     "size": 123643780
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "10-1.1.0-portable.exe",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-portable.exe",
-     "size": 74497495
+     "name": "10-1.2.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.2.0/10-1.2.0-portable.exe",
+     "size": 74497426
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "10-1.1.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-mac-arm64.dmg",
-     "size": 98895455
+     "name": "10-1.2.0-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.2.0/10-1.2.0-mac-arm64.dmg",
+     "size": 98911811
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "10-1.1.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-mac-x64.dmg",
-     "size": 103501912
+     "name": "10-1.2.0-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.2.0/10-1.2.0-mac-x64.dmg",
+     "size": 103510960
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "10-1.1.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-linux-x64.AppImage",
-     "size": 108421326
+     "name": "10-1.2.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.2.0/10-1.2.0-linux-x64.AppImage",
+     "size": 108421285
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "10-1.1.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10-1.1.0-linux-amd64.deb",
-     "size": 75116960
+     "name": "10-1.2.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.2.0/10-1.2.0-linux-amd64.deb",
+     "size": 75111202
     },
     {
      "os": "android",
      "label": "APK",
      "name": "10.apk",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10.apk",
-     "size": 9885514
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.2.0/10.apk",
+     "size": 9894642
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "10.ipa",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.1.0/10.ipa",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.2.0/10.ipa",
      "size": 527151
     }
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "lithuaniatv",
@@ -1055,7 +1083,7 @@
      "size": 26143
     }
    ],
-   "count": 0
+   "count": 11
   },
   {
    "id": "wave",
@@ -1137,7 +1165,7 @@
      "size": 17185
     }
    ],
-   "count": 0
+   "count": 11
   },
   {
    "id": "depeche-mode-radio",
@@ -1218,7 +1246,7 @@
      "size": 217623
     }
    ],
-   "count": 0
+   "count": 11
   }
  ]
 }
