@@ -334,3 +334,7 @@ RU.update({
     'Computer optimizer and repair: cleans junk, speeds up and fixes my apps without reinstalling.': 'Оптимизатор и ремонт компьютера: чистит мусор, ускоряет и чинит мои программы без переустановки.',
     'Archive app like 7-Zip: opens ZIP, 7Z, RAR and TAR, makes ZIP with a password.': 'Архиватор как 7-Zip: открывает ZIP, 7Z, RAR и TAR, создаёт ZIP с паролем.',
 })
+
+# Nova Studio in the browser (Dec 20, 2026)
+LT.update({'Open in the browser': 'Atidaryti naršyklėje'})
+RU.update({'Open in the browser': 'Открыть в браузере'})

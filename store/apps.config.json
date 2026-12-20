@@ -9,7 +9,8 @@
     "en": "Build apps for iPhone, Android, Windows, Linux, Mac and the web, by writing code or dragging blocks.",
     "lt": "Kurk programas iPhone, Android, Windows, Linux, Mac ir internetui: kodu arba tempdamas blokus.",
     "ru": "Создавай приложения для iPhone, Android, Windows, Linux, Mac и интернета — кодом или перетаскивая блоки.",
-    "screenshot": "../assets/nova-studio.jpg"
+    "screenshot": "../assets/nova-studio.jpg",
+    "bundle": "com.vakaris.novastudio"
   },
   {
     "id": "cadenza",
