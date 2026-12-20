@@ -318,3 +318,19 @@ WORDS = {
            ("All devices", "Все устройства"), ("Fan project", "Фанатский проект"), ("browser", "браузер"), ("Browser", "Браузер"),
            (" + phone", " + телефон"), ("4 volumes", "4 тома")],
 }
+
+# Kibimas texts (Dec 20, 2026)
+LT.update({
+    'Fishing app: bite forecast, weather, fishing spots on a map and your catch diary.': 'Žvejybos programėlė: kibimo prognozė, orai, žvejybos vietos žemėlapyje ir laimikio dienoraštis.',
+    'Bike maps like Waze: bike routes, voice navigation and reports from other riders.': 'Dviračių žemėlapiai kaip Waze: dviračių maršrutai, balsu navigacija ir kitų dviratininkų pranešimai.',
+    'Phone health check: battery wear, storage, usage and hardware tests.': 'Telefono sveikatos patikra: baterijos nusidėvėjimas, atmintis, naudojimas ir aparatūros testai.',
+    'Computer optimizer and repair: cleans junk, speeds up and fixes my apps without reinstalling.': 'Kompiuterio optimizatorius ir taisymas: išvalo šiukšles, pagreitina ir pataiso mano programas be perinstaliavimo.',
+    'Archive app like 7-Zip: opens ZIP, 7Z, RAR and TAR, makes ZIP with a password.': 'Archyvų programa kaip 7-Zip: atidaro ZIP, 7Z, RAR ir TAR, kuria ZIP su slaptažodžiu.',
+})
+RU.update({
+    'Fishing app: bite forecast, weather, fishing spots on a map and your catch diary.': 'Приложение для рыбалки: прогноз клёва, погода, места на карте и дневник улова.',
+    'Bike maps like Waze: bike routes, voice navigation and reports from other riders.': 'Велокарты как Waze: веломаршруты, голосовая навигация и сообщения других велосипедистов.',
+    'Phone health check: battery wear, storage, usage and hardware tests.': 'Проверка здоровья телефона: износ батареи, память, использование и тесты железа.',
+    'Computer optimizer and repair: cleans junk, speeds up and fixes my apps without reinstalling.': 'Оптимизатор и ремонт компьютера: чистит мусор, ускоряет и чинит мои программы без переустановки.',
+    'Archive app like 7-Zip: opens ZIP, 7Z, RAR and TAR, makes ZIP with a password.': 'Архиватор как 7-Zip: открывает ZIP, 7Z, RAR и TAR, создаёт ZIP с паролем.',
+})
