@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:33:44.883Z",
+ "updated": "2026-12-20T20:06:21.236Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -90,7 +90,7 @@
      "size": 3897857
     }
    ],
-   "count": 14
+   "count": 16
   },
   {
    "id": "cadenza",
@@ -137,7 +137,7 @@
      "size": 16898552
     }
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "prism",
@@ -204,7 +204,7 @@
      "size": 813213
     }
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "frameline",
@@ -265,7 +265,7 @@
      "size": 10960769
     }
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "bridge",
@@ -332,7 +332,7 @@
      "size": 77936504
     }
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "veil",
@@ -400,7 +400,7 @@
      "size": 1574314
     }
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "islet",
@@ -508,7 +508,7 @@
      "size": 2262960
     }
    ],
-   "count": 6
+   "count": 8
   },
   {
    "id": "control-center",
@@ -567,7 +567,7 @@
      "size": 2297854
     }
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "pigiau",
@@ -826,7 +826,7 @@
      "size": 24909848
     }
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "drasiai",
@@ -962,7 +962,7 @@
      "size": 865154
     }
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "10-app",
@@ -1037,7 +1037,7 @@
      "size": 534646
     }
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "lithuaniatv",
@@ -1119,7 +1119,7 @@
      "size": 26143
     }
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "wave",
@@ -1201,7 +1201,7 @@
      "size": 17185
     }
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "depeche-mode-radio",
@@ -1282,7 +1282,7 @@
      "size": 217623
     }
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "kibimas",
@@ -1363,7 +1363,7 @@
      "size": 254863
     }
    ],
-   "count": 12
+   "count": 15
   },
   {
    "id": "mynk",
@@ -1451,7 +1451,7 @@
      "size": 218164
     }
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "pulsas",
@@ -1549,7 +1549,7 @@
      "size": 2344144
     }
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "pakas",
@@ -1608,7 +1608,7 @@
      "size": 2997730
     }
    ],
-   "count": 6
+   "count": 7
   }
  ]
 }
