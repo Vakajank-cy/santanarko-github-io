@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:06:21.236Z",
+ "updated": "2026-12-21T17:55:57.111Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -90,7 +90,7 @@
      "size": 3897857
     }
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "cadenza",
@@ -204,7 +204,7 @@
      "size": 813213
     }
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "frameline",
@@ -265,7 +265,7 @@
      "size": 10960769
     }
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "bridge",
@@ -332,7 +332,7 @@
      "size": 77936504
     }
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "veil",
@@ -400,7 +400,7 @@
      "size": 1574314
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "islet",
@@ -635,7 +635,7 @@
      "size": 97884
     }
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "recall",
@@ -703,7 +703,7 @@
      "size": 75224
     }
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "room-404",
@@ -771,7 +771,7 @@
      "size": 1205976
     }
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "europos-keliai",
@@ -1549,7 +1549,7 @@
      "size": 2344144
     }
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "pakas",
