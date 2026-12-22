@@ -20,7 +20,7 @@ LT = {
     "Public code and real releases": "Viešas kodas ir tikri leidimai",
     "Open source on GitHub, with installers anyone can download.": "Atviras kodas GitHub'e, su diegimo programomis, kurias gali parsisiųsti kiekvienas.",
     "Featured projects": "Svarbiausi projektai",
-    "20 released projects. These four are the biggest: finished, used every day and open source, with downloads on GitHub.":
+    "26 released projects. These four are the biggest: finished, used every day and open source, with downloads on GitHub.":
         "Daugiau nei 20 išleistų projektų. Šie keturi yra didžiausi: baigti, naudojami kasdien, atviro kodo ir parsisiunčiami iš GitHub.",
     "A free, open-source music studio like Logic Pro: record, compose in the piano roll, mix with effects and export your songs. New in 1.3: 50+ tools, like chords, arpeggiator, strum, a melody generator, MIDI export, autosave and a master limiter.":
         "Nemokama atviro kodo muzikos studija kaip Logic Pro: įrašyk, kurk fortepijono juostoje, maišyk su efektais ir eksportuok dainas. Nauja 1.3 versijoje: daugiau nei 50 įrankių – akordai, arpedžiatorius, braukimas, melodijų generatorius, MIDI eksportas, automatinis išsaugojimas ir galutinis ribotuvas.",
@@ -174,7 +174,7 @@ RU = {
     "Public code and real releases": "Открытый код и настоящие релизы",
     "Open source on GitHub, with installers anyone can download.": "Открытый код на GitHub и установщики, которые может скачать любой.",
     "Featured projects": "Главные проекты",
-    "20 released projects. These four are the biggest: finished, used every day and open source, with downloads on GitHub.":
+    "26 released projects. These four are the biggest: finished, used every day and open source, with downloads on GitHub.":
         "Более 20 выпущенных проектов. Эти четыре — самые большие: законченные, используются каждый день, с открытым кодом и загрузками на GitHub.",
     "A free, open-source music studio like Logic Pro: record, compose in the piano roll, mix with effects and export your songs. New in 1.3: 50+ tools, like chords, arpeggiator, strum, a melody generator, MIDI export, autosave and a master limiter.":
         "Бесплатная музыкальная студия с открытым кодом, как Logic Pro: записывай, сочиняй в пиано-ролле, своди с эффектами и экспортируй песни. Новое в 1.3: более 50 инструментов — аккорды, арпеджиатор, бой, генератор мелодий, экспорт MIDI, автосохранение и мастер-лимитер.",
@@ -338,3 +338,7 @@ RU.update({
 # Nova Studio in the browser (Dec 20, 2026)
 LT.update({'Open in the browser': 'Atidaryti naršyklėje'})
 RU.update({'Open in the browser': 'Открыть в браузере'})
+
+# Redesign texts (Dec 22, 2026)
+LT.update({"How I built it": "Kaip tai sukūriau", "For shopping, studying, music, travel and your phone.": "Pirkiniams, mokslams, muzikai, kelionėms ir telefonui."})
+RU.update({"How I built it": "Как я это сделал", "For shopping, studying, music, travel and your phone.": "Для покупок, учёбы, музыки, поездок и телефона."})
