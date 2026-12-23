@@ -112,7 +112,7 @@
    }
   },
   {
-   "name": "Pigiau",
+   "name": "Cheaper",
    "bundleIdentifier": "com.vakajank.pigiau",
    "developerName": "Vakaris Jonas Jankauskas",
    "subtitle": "Find out which Lithuanian grocery store is cheapest for your shopping list.",
@@ -130,7 +130,7 @@
      "downloadURL": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau.ipa",
      "size": 634051,
      "minOSVersion": "15.0",
-     "localizedDescription": "Pigiau 1.4.0"
+     "localizedDescription": "Cheaper 1.4.0"
     }
    ],
    "appPermissions": {
@@ -166,7 +166,7 @@
    }
   },
   {
-   "name": "404 kambarys",
+   "name": "Room 404",
    "bundleIdentifier": "com.novastudio.app404kambarys",
    "developerName": "Vakaris Jonas Jankauskas",
    "subtitle": "Read the anime-style light novel \"Room 404\": academy action and horror, in English, Lithuanian and Russian.",
@@ -184,7 +184,7 @@
      "downloadURL": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.ipa",
      "size": 1050921,
      "minOSVersion": "15.0",
-     "localizedDescription": "404 kambarys 1.0.3"
+     "localizedDescription": "Room 404 1.0.3"
     }
    ],
    "appPermissions": {
@@ -193,7 +193,7 @@
    }
   },
   {
-   "name": "Europos Keliai",
+   "name": "Roads of Europe",
    "bundleIdentifier": "com.vakajank.europoskeliai",
    "developerName": "Vakaris Jonas Jankauskas",
    "subtitle": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
@@ -211,7 +211,7 @@
      "downloadURL": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.3.0/EuroposKeliai-iPhone.ipa",
      "size": 24909848,
      "minOSVersion": "15.0",
-     "localizedDescription": "Europos Keliai 9.3.0"
+     "localizedDescription": "Roads of Europe 9.3.0"
     }
    ],
    "appPermissions": {
@@ -220,7 +220,7 @@
    }
   },
   {
-   "name": "Drąsiai",
+   "name": "Dare You",
    "bundleIdentifier": "com.vakajank.drasiai",
    "developerName": "Vakaris Jonas Jankauskas",
    "subtitle": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
@@ -236,7 +236,7 @@
      "downloadURL": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.2.2/Drasiai.ipa",
      "size": 616429,
      "minOSVersion": "15.0",
-     "localizedDescription": "Drąsiai 1.2.2"
+     "localizedDescription": "Dare You 1.2.2"
     }
    ],
    "appPermissions": {
@@ -376,7 +376,7 @@
    }
   },
   {
-   "name": "Kibimas",
+   "name": "FishBite",
    "bundleIdentifier": "lt.vakaris.kibimas",
    "developerName": "Vakaris Jonas Jankauskas",
    "subtitle": "Fishing app: bite forecast, weather, fishing spots on a map and your catch diary.",
@@ -392,7 +392,7 @@
      "downloadURL": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas.ipa",
      "size": 637543,
      "minOSVersion": "15.0",
-     "localizedDescription": "Kibimas 1.0.0"
+     "localizedDescription": "FishBite 1.0.0"
     }
    ],
    "appPermissions": {
@@ -401,7 +401,7 @@
    }
   },
   {
-   "name": "Mynk",
+   "name": "Pedal",
    "bundleIdentifier": "lt.vakaris.mynk",
    "developerName": "Vakaris Jonas Jankauskas",
    "subtitle": "Bike maps like Waze: bike routes, voice navigation and reports from other riders.",
@@ -417,7 +417,7 @@
      "downloadURL": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk.ipa",
      "size": 862365,
      "minOSVersion": "15.0",
-     "localizedDescription": "Mynk 1.0.0"
+     "localizedDescription": "Pedal 1.0.0"
     }
    ],
    "appPermissions": {
@@ -426,7 +426,7 @@
    }
   },
   {
-   "name": "Pulsas",
+   "name": "Pulse",
    "bundleIdentifier": "lt.vakaris.pulsas",
    "developerName": "Vakaris Jonas Jankauskas",
    "subtitle": "Phone health check: battery wear, storage, usage and hardware tests.",
@@ -442,7 +442,7 @@
      "downloadURL": "https://github.com/Vakajank-cy/pulsas/releases/download/v1.0.0/Pulsas.ipa",
      "size": 165839,
      "minOSVersion": "15.0",
-     "localizedDescription": "Pulsas 1.0.0"
+     "localizedDescription": "Pulse 1.0.0"
     }
    ],
    "appPermissions": {

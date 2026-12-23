@@ -630,7 +630,7 @@
   {
    "id": "pigiau",
    "repo": "pigiau",
-   "name": "Pigiau",
+   "name": "Cheaper",
    "category": "life",
    "accent": "#34c759",
    "en": "Find out which Lithuanian grocery store is cheapest for your shopping list.",
@@ -698,7 +698,8 @@
      "size": 97884
     }
    ],
-   "count": 15
+   "count": 15,
+   "was": "Pigiau"
   },
   {
    "id": "recall",
@@ -776,7 +777,7 @@
   {
    "id": "room-404",
    "repo": "room-404",
-   "name": "404 kambarys",
+   "name": "Room 404",
    "category": "life",
    "accent": "#ff453a",
    "en": "Read the anime-style light novel \"Room 404\": academy action and horror, in English, Lithuanian and Russian.",
@@ -844,12 +845,13 @@
      "size": 1205976
     }
    ],
-   "count": 12
+   "count": 12,
+   "was": "404 kambarys"
   },
   {
    "id": "europos-keliai",
    "repo": "europos-keliai",
-   "name": "Europos Keliai",
+   "name": "Roads of Europe",
    "category": "games",
    "accent": "#0a84ff",
    "featured": true,
@@ -908,12 +910,13 @@
      "size": 24909848
     }
    ],
-   "count": 10
+   "count": 10,
+   "was": "Europos Keliai"
   },
   {
    "id": "drasiai",
    "repo": "drasiai",
-   "name": "Drąsiai",
+   "name": "Dare You",
    "category": "games",
    "accent": "#ff4f8b",
    "skip": "server",
@@ -981,7 +984,8 @@
      "size": 52801
     }
    ],
-   "count": 15
+   "count": 15,
+   "was": "Drąsiai"
   },
   {
    "id": "10fm",
@@ -1399,7 +1403,7 @@
   {
    "id": "kibimas",
    "repo": "kibimas",
-   "name": "Kibimas",
+   "name": "FishBite",
    "category": "life",
    "accent": "#0a84ff",
    "bundle": "lt.vakaris.kibimas",
@@ -1480,12 +1484,13 @@
      "size": 254863
     }
    ],
-   "count": 17
+   "count": 17,
+   "was": "Kibimas"
   },
   {
    "id": "mynk",
    "repo": "mynk",
-   "name": "Mynk",
+   "name": "Pedal",
    "category": "life",
    "accent": "#30d158",
    "bundle": "lt.vakaris.mynk",
@@ -1573,12 +1578,13 @@
      "size": 218164
     }
    ],
-   "count": 17
+   "count": 17,
+   "was": "Mynk"
   },
   {
    "id": "pulsas",
    "repo": "pulsas",
-   "name": "Pulsas",
+   "name": "Pulse",
    "category": "tools",
    "accent": "#ff375f",
    "bundle": "lt.vakaris.pulsas",
@@ -1617,12 +1623,13 @@
      "size": 51249
     }
    ],
-   "count": 7
+   "count": 7,
+   "was": "Pulsas"
   },
   {
    "id": "servisas",
    "repo": "servisas",
-   "name": "Servisas",
+   "name": "FixKit",
    "category": "tools",
    "accent": "#ff9f0a",
    "en": "Computer optimizer and repair: cleans junk, speeds up and fixes my apps without reinstalling.",
@@ -1681,12 +1688,13 @@
      "size": 2344144
     }
    ],
-   "count": 9
+   "count": 9,
+   "was": "Servisas"
   },
   {
    "id": "pakas",
    "repo": "pakas",
-   "name": "Pakas",
+   "name": "Zipbox",
    "category": "tools",
    "accent": "#bf5af2",
    "en": "Archive app like 7-Zip: opens ZIP, 7Z, RAR and TAR, makes ZIP with a password.",
@@ -1745,7 +1753,8 @@
      "size": 2997730
     }
    ],
-   "count": 7
+   "count": 7,
+   "was": "Pakas"
   }
  ]
 }

@@ -3,7 +3,7 @@
 # A text that is not listed here stays in English (names of apps and tools).
 
 LT = {
-    "My own font. Gulbė means swan in Lithuanian: thin lines, strong stems, round drop endings and a Q with a long curved tail. Made for titles, logos and book covers, in Lithuanian, English, Russian and most other European languages.": "Mano paties šriftas. Plonos linijos, tvirti stiebai, apvalūs lašo formos galiukai ir Q su ilga lenkta uodega kaip gulbės kaklas. Skirtas antraštėms, logotipams ir knygų viršeliams – lietuvių, anglų, rusų ir daugumai kitų Europos kalbų.",
+    "My own font, named after the swans on the Curonian Lagoon: thin lines, strong stems, round drop endings and a Q with a long curved tail. Made for titles, logos and book covers, in Lithuanian, English, Russian and most other European languages.": "Mano paties šriftas, pavadintas Kuršių marių gulbių vardu. Plonos linijos, tvirti stiebai, apvalūs lašo formos galiukai ir Q su ilga lenkta uodega kaip gulbės kaklas. Skirtas antraštėms, logotipams ir knygų viršeliams – lietuvių, anglų, rusų ir daugumai kitų Europos kalbų.",
     "Try the font": "Išbandyti šriftą",
     "v1.0 · Dec 23, 2026 · Regular, Medium, Bold · free (OFL license)": "v1.0 · 2026-12-23 · Regular, Medium, Bold · nemokamas (OFL licencija)",
     "Work": "Darbai",
@@ -153,14 +153,14 @@ LT = {
     "Room 404 book cover": "Knygos „404 kambarys“ viršelis",
     "Wave music player start screen": "Wave muzikos grotuvo pradžios ekranas",
     "LithuaniaTV player with the list of TV and radio channels": "LithuaniaTV grotuvas su TV ir radijo kanalų sąrašu",
-    "Pigiau product list showing the cheapest store for each item": "Pigiau prekių sąrašas, rodantis pigiausią parduotuvę kiekvienai prekei",
+    "Cheaper product list showing the cheapest store for each item": "Cheaper prekių sąrašas, rodantis pigiausią parduotuvę kiekvienai prekei",
     # page
     "Vakaris Jankauskas Portfolio": "Vakaris Jankauskas – portfolio",
-    "Room 404": "404 kambarys",
+    "Room 404": "Room 404",
 }
 
 RU = {
-    "My own font. Gulbė means swan in Lithuanian: thin lines, strong stems, round drop endings and a Q with a long curved tail. Made for titles, logos and book covers, in Lithuanian, English, Russian and most other European languages.": "Мой собственный шрифт. Gulbė по-литовски — лебедь: тонкие линии, крепкие штрихи, круглые каплевидные окончания и Q с длинным изогнутым хвостом. Для заголовков, логотипов и обложек книг — на литовском, английском, русском и большинстве других языков Европы.",
+    "My own font, named after the swans on the Curonian Lagoon: thin lines, strong stems, round drop endings and a Q with a long curved tail. Made for titles, logos and book covers, in Lithuanian, English, Russian and most other European languages.": "Мой собственный шрифт, названный в честь лебедей Куршского залива: тонкие линии, крепкие штрихи, круглые каплевидные окончания и Q с длинным изогнутым хвостом. Для заголовков, логотипов и обложек книг — на литовском, английском, русском и большинстве других языков Европы.",
     "Try the font": "Попробовать шрифт",
     "v1.0 · Dec 23, 2026 · Regular, Medium, Bold · free (OFL license)": "v1.0 · 23 дек. 2026 · Regular, Medium, Bold · бесплатно (лицензия OFL)",
     "Work": "Работы",
@@ -309,7 +309,7 @@ RU = {
     "Room 404 book cover": "Обложка книги «Комната 404»",
     "Wave music player start screen": "Стартовый экран плеера Wave",
     "LithuaniaTV player with the list of TV and radio channels": "Плеер LithuaniaTV со списком ТВ и радиоканалов",
-    "Pigiau product list showing the cheapest store for each item": "Список товаров Pigiau с самым дешёвым магазином для каждого товара",
+    "Cheaper product list showing the cheapest store for each item": "Список товаров Cheaper с самым дешёвым магазином для каждого товара",
     "Vakaris Jankauskas Portfolio": "Vakaris Jankauskas — портфолио",
     "Room 404": "Комната 404",
 }
@@ -319,13 +319,13 @@ MONTHS = {"lt": "", "ru": ["янв.", "февр.", "марта", "апр.", "м�
 WORDS = {
     "lt": [("Windows 10 and 11", "Windows 10 ir 11"), ("Windows and Mac", "Windows ir Mac"), ("all devices", "visi įrenginiai"),
            ("All devices", "Visi įrenginiai"), ("Fan project", "Gerbėjų projektas"), ("browser", "naršyklė"), ("Browser", "Naršyklė"),
-           (" + phone", " + telefonas"), ("4 volumes", "4 tomai")],
+           (" + phone", " + telefonas"), ("4 volumes", "4 tomai"), ("formerly", "anksčiau")],
     "ru": [("Windows 10 and 11", "Windows 10 и 11"), ("Windows and Mac", "Windows и Mac"), ("all devices", "все устройства"),
            ("All devices", "Все устройства"), ("Fan project", "Фанатский проект"), ("browser", "браузер"), ("Browser", "Браузер"),
-           (" + phone", " + телефон"), ("4 volumes", "4 тома")],
+           (" + phone", " + телефон"), ("4 volumes", "4 тома"), ("formerly", "раньше")],
 }
 
-# Kibimas texts (Dec 20, 2026)
+# FishBite texts (Dec 20, 2026)
 LT.update({
     'Fishing app: bite forecast, weather, fishing spots on a map and your catch diary.': 'Žvejybos programėlė: kibimo prognozė, orai, žvejybos vietos žemėlapyje ir laimikio dienoraštis.',
     'Bike maps like Waze: bike routes, voice navigation and reports from other riders.': 'Dviračių žemėlapiai kaip Waze: dviračių maršrutai, balsu navigacija ir kitų dviratininkų pranešimai.',

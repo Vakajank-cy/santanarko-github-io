@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>App Store · Vakaris Jankauskas</title>
-<meta name="description" content="Download all apps by Vakaris Jonas Jankauskas: Nova Studio, Cadenza, Prism, Frameline, Bridge, Veil, Islet, Europos Keliai and more. Free and open source.">
+<meta name="description" content="Download all apps by Vakaris Jonas Jankauskas: Nova Studio, Cadenza, Prism, Frameline, Bridge, Veil, Islet, Roads of Europe and more. Free and open source.">
 <link rel="canonical" href="https://vakajank-cy.github.io/vakajank-cy-github-io/store/">
 <meta name="author" content="Vakaris Jonas Jankauskas">
 <meta property="og:title" content="Vakaris' App Store">
@@ -75,7 +75,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;paddin
 .fcard .shot{margin:auto 0 0 clamp(20px,2.4vw,30px);height:clamp(190px,21vw,270px);border-radius:14px 0 0 0;background:#0b0e13 top left/cover no-repeat;box-shadow:0 0 44px -10px #000a}
 .fcard:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center}
 .fcard:first-child .shot{height:clamp(230px,33vw,410px);margin:clamp(20px,3vw,40px) 0 0;align-self:end}
-@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}.fcard:first-child{display:flex}.fcard:first-child .shot,.fcard .shot{height:52vw;margin:0 0 0 20px}}
+@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}.fcard:first-child{display:flex}.fcard:first-child .shot,.fcard .shot{height:52vw;margin:0 0 0 20px;align-self:stretch}}
 
 .group{padding-top:clamp(36px,4.4vw,56px)}
 .group h2{font-size:clamp(26px,3vw,34px);padding-bottom:16px;border-bottom:1px solid var(--line)}
@@ -109,7 +109,7 @@ dialog[open]{animation:up .28s cubic-bezier(.2,.9,.3,1)}@keyframes up{from{trans
 .facts{display:flex;flex-wrap:wrap;gap:12px 34px;margin-bottom:22px}
 .facts small{display:block;font-size:14px;color:var(--sub)}.facts b{font-size:18px}
 .dshot{width:100%;border-radius:16px;display:block;margin:0 0 20px;background:var(--fill)}
-.desc{font-size:19px;margin:0 0 20px}
+.desc{font-size:19px;margin:0 0 20px}.was{color:var(--sub);font-size:16px;margin:-10px 0 20px}
 .dl h4{margin:0 0 8px;font-size:19px;letter-spacing:-.012em}
 .dl a{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 0;border-top:1px solid var(--line);color:var(--ink)}
 .dl a:hover b{text-decoration:underline}
@@ -158,19 +158,19 @@ dialog[open]{animation:up .28s cubic-bezier(.2,.9,.3,1)}@keyframes up{from{trans
 
 <script>
 const T = {
-  en: { update: 'Update', more: (n) => `and ${n} more`, getApp: 'App Store for Android', getAppD: 'Install and update all my Android apps in one place.', alt: 'All my iPhone apps in AltStore', altD: 'Install AltStore or SideStore on your iPhone, then add my source: every app and every update shows up there.', addAlt: 'Add to AltStore', addSide: 'Add to SideStore', copyUrl: 'Copy address', copied: 'Copied', downloading: 'Downloading', brand: "Vakaris' App Store", title: 'All my apps', lead: 'Free and open source. Download the one you need, it updates itself.', portfolio: 'Portfolio',
+  en: { update: 'Update', was: (n) => `Still called ${n} after you install it, until its next version.`, more: (n) => `and ${n} more`, getApp: 'App Store for Android', getAppD: 'Install and update all my Android apps in one place.', alt: 'All my iPhone apps in AltStore', altD: 'Install AltStore or SideStore on your iPhone, then add my source: every app and every update shows up there.', addAlt: 'Add to AltStore', addSide: 'Add to SideStore', copyUrl: 'Copy address', copied: 'Copied', downloading: 'Downloading', brand: "Vakaris' App Store", title: 'All my apps', lead: 'Free and open source. Download the one you need, it updates itself.', portfolio: 'Portfolio',
     search: 'Search apps', get: 'Get', open: 'Open', view: 'View', all: 'All', featured: 'Featured', version: 'Version', size: 'Size', category: 'Category', system: 'Works on', updated: 'Updated',
     downloads: 'Downloads', source: 'Source code on GitHub', releases: 'All versions', nothing: 'Nothing found.', soon: 'Download coming soon', yours: 'for your computer',
     on: 'You are on', smart: 'Windows may say "Windows protected your PC": choose More info → Run anyway. The apps are not code-signed yet.', listUpdated: 'Updated', apps: 'apps',
     cats: { create: 'Create and code', dev: 'Developer', tools: 'Tools', desktop: 'Desktop', games: 'Games', media: 'Radio, TV & music', life: 'Everyday' },
     os: { windows: 'Windows', mac: 'Mac', linux: 'Linux', android: 'Android', ios: 'iPhone', web: 'Browser' } },
-  lt: { update: 'Atnaujinti', more: (n) => `ir dar ${n}`, getApp: 'App Store programėlė Android', getAppD: 'Įdiek ir atnaujink visas mano Android programas vienoje vietoje.', alt: 'Visos mano iPhone programos AltStore', altD: 'Įsidiek AltStore ar SideStore iPhone telefone ir pridėk mano šaltinį – ten atsiras visos programos ir jų atnaujinimai.', addAlt: 'Pridėti į AltStore', addSide: 'Pridėti į SideStore', copyUrl: 'Kopijuoti adresą', copied: 'Nukopijuota', downloading: 'Siunčiama', brand: 'Vakario App Store', title: 'Visos mano programos', lead: 'Nemokamos ir atviro kodo. Atsisiųsk, ko reikia, o atsinaujins pačios.', portfolio: 'Portfolio',
+  lt: { update: 'Atnaujinti', was: (n) => `Įdiegus dar vadinasi ${n}, kol išeis nauja versija.`, more: (n) => `ir dar ${n}`, getApp: 'App Store programėlė Android', getAppD: 'Įdiek ir atnaujink visas mano Android programas vienoje vietoje.', alt: 'Visos mano iPhone programos AltStore', altD: 'Įsidiek AltStore ar SideStore iPhone telefone ir pridėk mano šaltinį – ten atsiras visos programos ir jų atnaujinimai.', addAlt: 'Pridėti į AltStore', addSide: 'Pridėti į SideStore', copyUrl: 'Kopijuoti adresą', copied: 'Nukopijuota', downloading: 'Siunčiama', brand: 'Vakario App Store', title: 'Visos mano programos', lead: 'Nemokamos ir atviro kodo. Atsisiųsk, ko reikia, o atsinaujins pačios.', portfolio: 'Portfolio',
     search: 'Ieškoti programų', get: 'Gauti', open: 'Atidaryti', view: 'Žiūrėti', all: 'Visos', featured: 'Rekomenduojamos', version: 'Versija', size: 'Dydis', category: 'Kategorija', system: 'Veikia', updated: 'Atnaujinta',
     downloads: 'Atsisiuntimai', source: 'Kodas GitHub\'e', releases: 'Visos versijos', nothing: 'Nieko nerasta.', soon: 'Atsisiuntimas netrukus', yours: 'tavo kompiuteriui',
     on: 'Tavo sistema', smart: 'Windows gali parašyti „Windows protected your PC“: spausk More info → Run anyway. Programos dar nepasirašytos.', listUpdated: 'Atnaujinta', apps: 'programų',
     cats: { create: 'Kūryba ir kodas', dev: 'Programuotojams', tools: 'Įrankiai', desktop: 'Darbalaukis', games: 'Žaidimai', media: 'Radijas, TV ir muzika', life: 'Kasdienai' },
     os: { windows: 'Windows', mac: 'Mac', linux: 'Linux', android: 'Android', ios: 'iPhone', web: 'Naršyklė' } },
-  ru: { update: 'Обновить', more: (n) => `и ещё ${n}`, getApp: 'App Store для Android', getAppD: 'Устанавливай и обновляй все мои Android-приложения в одном месте.', alt: 'Все мои iPhone-приложения в AltStore', altD: 'Установи AltStore или SideStore на iPhone и добавь мой источник — там появятся все приложения и обновления.', addAlt: 'Добавить в AltStore', addSide: 'Добавить в SideStore', copyUrl: 'Скопировать адрес', copied: 'Скопировано', downloading: 'Загрузка', brand: 'App Store Вакариса', title: 'Все мои приложения', lead: 'Бесплатные и с открытым кодом. Скачай нужное — обновляется само.', portfolio: 'Портфолио',
+  ru: { update: 'Обновить', was: (n) => `После установки пока называется ${n}, до следующей версии.`, more: (n) => `и ещё ${n}`, getApp: 'App Store для Android', getAppD: 'Устанавливай и обновляй все мои Android-приложения в одном месте.', alt: 'Все мои iPhone-приложения в AltStore', altD: 'Установи AltStore или SideStore на iPhone и добавь мой источник — там появятся все приложения и обновления.', addAlt: 'Добавить в AltStore', addSide: 'Добавить в SideStore', copyUrl: 'Скопировать адрес', copied: 'Скопировано', downloading: 'Загрузка', brand: 'App Store Вакариса', title: 'Все мои приложения', lead: 'Бесплатные и с открытым кодом. Скачай нужное — обновляется само.', portfolio: 'Портфолио',
     search: 'Поиск приложений', get: 'Скачать', open: 'Открыть', view: 'Смотреть', all: 'Все', featured: 'Рекомендуем', version: 'Версия', size: 'Размер', category: 'Категория', system: 'Работает на', updated: 'Обновлено',
     downloads: 'Загрузки', source: 'Код на GitHub', releases: 'Все версии', nothing: 'Ничего не найдено.', soon: 'Скоро можно будет скачать', yours: 'для твоего компьютера',
     on: 'Твоя система', smart: 'Windows может написать «Windows protected your PC»: нажми More info → Run anyway. Приложения пока не подписаны.', listUpdated: 'Обновлено', apps: 'прилож.',
@@ -255,7 +255,7 @@ function render() {
   $('#chips').innerHTML = cats.map((c) => `<button class="chip" data-cat="${c}" aria-pressed="${c === cat}">${esc(c === 'all' ? t('all') : t('cats')[c])}</button>`).join('');
 
   const q = query.trim().toLowerCase();
-  const match = (a) => (cat === 'all' || catOf(a) === cat) && (!q || [a.name, a.en, a.lt, a.ru, a.id].join(' ').toLowerCase().includes(q));
+  const match = (a) => (cat === 'all' || catOf(a) === cat) && (!q || [a.name, a.was, a.en, a.lt, a.ru, a.id].join(' ').toLowerCase().includes(q));
   const shown = DATA.apps.filter(match);
 
   const feat = cat === 'all' && !q ? DATA.apps.filter((a) => a.featured && a.screenshot) : [];
@@ -292,6 +292,7 @@ function openApp(id) {
     </div>
     ${a.screenshot ? `<img class="dshot" src="${esc(a.screenshot)}" alt="" loading="lazy">` : ''}
     <p class="desc">${esc(desc(a))}</p>
+    ${a.was ? `<p class="was">${esc(t('was')(a.was))}</p>` : ''}
     <div class="dl"><h4>${t('downloads')}</h4>
       ${osOrder.length ? osOrder.map((o) => byOs[o].map((d) => `<a href="${esc(d.url)}" class="${d === mine ? 'mine' : ''}"${o === 'web' ? ' target="_blank" rel="noopener"' : ''}>
         <b>${esc(t('os')[o])}</b> ${esc(d.label)}<span>${esc(size(d.size))}${d === mine ? (size(d.size) ? ', ' : '') + t('yours') : ''}</span></a>`).join('')).join('') : `<p class="empty">${t('soon')}</p>`}

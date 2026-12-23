@@ -12,9 +12,9 @@ GitHub: [@Vakajank-cy](https://github.com/Vakajank-cy)
 
 The list is built from the newest GitHub release of every app by the [Update App Store](.github/workflows/store.yml) workflow, every 4 hours. To add an app, add it to [`store/apps.config.json`](store/apps.config.json) and draw its logo in [`scripts/build-icons.py`](scripts/build-icons.py), which makes `store/icons/<id>.png`.
 
-## Gulbė, my own font
+## Swan Lagoon, my own font
 
-**https://vakajank-cy.github.io/vakajank-cy-github-io/gulbe/**: an elegant serif for titles, with Lithuanian, English and Russian letters. Free under the SIL Open Font License ([`gulbe/OFL.txt`](gulbe/OFL.txt)).
+**https://vakajank-cy.github.io/vakajank-cy-github-io/swan/**: an elegant serif for titles, with Lithuanian, English and Russian letters. Free under the SIL Open Font License ([`swan/OFL.txt`](swan/OFL.txt)).
 
 ## Featured projects
 
@@ -29,10 +29,10 @@ The list is built from the newest GitHub release of every app by the [Update App
 
 | Group | Projects |
 |---|---|
-| Creative tools | [Prism](https://github.com/Vakajank-cy/prism) (photo editor), [Frameline](https://github.com/Vakajank-cy/frameline) (video editor), [Gulbė](gulbe/) (my own font) |
-| For Windows and my home PC | [Amber](https://github.com/Vakajank-cy/amber) (Mac-style shell), [Keeper](https://github.com/Vakajank-cy/keeper) (backups), [Nova Setup](https://github.com/Vakajank-cy/nova-setup) (installer), [Control Center](https://github.com/Vakajank-cy/control-center) (home PC dashboard), [Veil](https://github.com/Vakajank-cy/veil) (VPN with ad blocker), [Servisas](https://github.com/Vakajank-cy/servisas) (optimizer and repair), [Pakas](https://github.com/Vakajank-cy/pakas) (archives) |
-| Everyday apps | [Pigiau](https://github.com/Vakajank-cy/pigiau) (grocery prices), [Recall](https://github.com/Vakajank-cy/recall) (study flashcards), [LithuaniaTV](https://github.com/Vakajank-cy/LithuaniaTV) (TV and radio), [Wave](https://github.com/Vakajank-cy/Wave) (music player), [Kibimas](https://github.com/Vakajank-cy/kibimas) (fishing), [Mynk](https://github.com/Vakajank-cy/mynk) (bike maps), [Pulsas](https://github.com/Vakajank-cy/pulsas) (phone health) |
-| Games | [Europos Keliai](https://github.com/Vakajank-cy/europos-keliai) (transport simulator), [Drąsiai](https://github.com/Vakajank-cy/drasiai) (Truth or Dare) |
+| Creative tools | [Prism](https://github.com/Vakajank-cy/prism) (photo editor), [Frameline](https://github.com/Vakajank-cy/frameline) (video editor), [Swan Lagoon](swan/) (my own font) |
+| For Windows and my home PC | [Amber](https://github.com/Vakajank-cy/amber) (Mac-style shell), [Keeper](https://github.com/Vakajank-cy/keeper) (backups), [Nova Setup](https://github.com/Vakajank-cy/nova-setup) (installer), [Control Center](https://github.com/Vakajank-cy/control-center) (home PC dashboard), [Veil](https://github.com/Vakajank-cy/veil) (VPN with ad blocker), [FixKit](https://github.com/Vakajank-cy/servisas) (optimizer and repair), [Zipbox](https://github.com/Vakajank-cy/pakas) (archives) |
+| Everyday apps | [Cheaper](https://github.com/Vakajank-cy/pigiau) (grocery prices), [Recall](https://github.com/Vakajank-cy/recall) (study flashcards), [LithuaniaTV](https://github.com/Vakajank-cy/LithuaniaTV) (TV and radio), [Wave](https://github.com/Vakajank-cy/Wave) (music player), [FishBite](https://github.com/Vakajank-cy/kibimas) (fishing), [Pedal](https://github.com/Vakajank-cy/mynk) (bike maps), [Pulse](https://github.com/Vakajank-cy/pulsas) (phone health) |
+| Games | [Roads of Europe](https://github.com/Vakajank-cy/europos-keliai) (transport simulator), [Dare You](https://github.com/Vakajank-cy/drasiai) (Truth or Dare) |
 | Radio and stories | [10 FM](https://github.com/Vakajank-cy/10fm) (my radio station), [10](https://github.com/Vakajank-cy/10-app) (phone app for 10 FM, 10 TV and Control Center), [Room 404](https://github.com/Vakajank-cy/room-404) (light novel), [Depeche Mode Radio](https://github.com/Vakajank-cy/Depechemoderadio), Intelligent Stories (YouTube) |
 
 ## How it is built
@@ -41,4 +41,4 @@ One file, `index.html`, with plain HTML, CSS and a little JavaScript. It works o
 
 ## License
 
-[MIT](LICENSE). The Gulbė font is under the [SIL Open Font License](gulbe/OFL.txt).
+[MIT](LICENSE). The Swan Lagoon font is under the [SIL Open Font License](swan/OFL.txt).

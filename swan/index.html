@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swan Lagoon, a free font by Vakaris Jankauskas</title>
+<meta name="description" content="Swan Lagoon is a free, elegant serif font with Lithuanian, English and Russian letters. Type your own words and download it.">
+<link rel="canonical" href="https://vakajank-cy.github.io/vakajank-cy-github-io/swan/">
+<meta property="og:title" content="Swan Lagoon, a free font">
+<meta property="og:description" content="An elegant serif with Lithuanian, English and Russian letters.">
+<meta property="og:image" content="https://vakajank-cy.github.io/vakajank-cy-github-io/assets/og-swan.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../store/icons/swan-lagoon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Swan Lagoon";src:url(woff2/SwanLagoon-Regular.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Swan Lagoon";src:url(woff2/SwanLagoon-Medium.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"Swan Lagoon";src:url(woff2/SwanLagoon-Bold.woff2) format("woff2");font-weight:700}
+:root{color-scheme:light dark;--deep:#15304c;--bg:light-dark(#fff,#08090c);--ink:light-dark(#10202f,#f4f6f8);--sub:light-dark(#50606e,#a3adb8);--line:light-dark(#d9e2e8,#272c33)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,Inter,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h2,p{margin:0}a{color:inherit}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid #f5a9bf;outline-offset:3px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.g{font-family:"Swan Lagoon",Georgia,serif;font-weight:var(--w,400)}
+.top{background:linear-gradient(135deg,#9fe0ee -34%,#15304c 44%,#15304c 66%,#f5a9bf 142%);color:#fff;min-height:min(92vh,860px);display:grid;grid-template-rows:auto 1fr auto}
+nav{display:flex;align-items:center;gap:18px;height:56px;font-size:15px}
+nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline}nav .l{margin-left:auto;display:flex;gap:4px}
+nav button{padding:12px 6px}nav button[aria-pressed=true]{font-weight:700;text-decoration:underline;text-underline-offset:5px}
+.play{display:grid;align-content:center;text-align:center;padding:24px 0}
+#word{width:100%;background:none;border:0;border-radius:12px;color:#fff;text-align:center;font-size:clamp(76px,min(23vw,42vh),330px);line-height:1.25;height:1.36em;padding:0;outline-offset:-4px;caret-color:#f5a9bf}
+.play label{font-size:17px;color:#d6e6ee}
+.act{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;justify-content:space-between;padding-block:22px 34px}
+.wt{display:flex;gap:8px;flex-wrap:wrap}.wt button{min-height:46px;padding:0 20px;border-radius:99px;background:#ffffff1f;font-family:"Swan Lagoon",serif;font-size:20px}.wt button[aria-pressed=true]{background:#fff;color:var(--deep)}
+.dl{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:99px;background:#fff;color:var(--deep);font-weight:650;text-decoration:none}.dl:hover{background:#f9dbe3}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(30px,6vw,90px);padding-block:clamp(48px,7vw,96px)}
+.about h2{font-size:clamp(40px,6vw,76px);line-height:1.08;font-weight:400;text-wrap:balance}.about p{font-size:19px;margin-bottom:14px}.about .s{color:var(--sub);font-size:17px}
+section h2.t{font-size:clamp(30px,3.6vw,44px);font-weight:400;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.set{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));padding:14px 0 44px}
+.set button{font-family:"Swan Lagoon",serif;font-weight:var(--w,400);font-size:44px;line-height:1;padding:19px 0 23px;border-radius:14px}.set button:hover{background:var(--deep);color:#fff}
+.read{padding-bottom:clamp(50px,7vw,90px)}.read p{font-size:clamp(25px,3.2vw,40px);line-height:1.32;padding:22px 0;border-bottom:1px solid var(--line)}
+footer{background:var(--deep);color:#fff;padding:46px 0;text-align:center}footer .dl{margin-bottom:20px}footer p{font-size:15px;color:#d6e6ee}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}.top{min-height:86vh}.set{grid-template-columns:repeat(4,1fr)}.set button{font-size:36px}.act{justify-content:center}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap" style="width:100%"><nav><a href="../">Vakaris Jankauskas</a><a href="../store/">App Store</a><span class="l" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="lt">LT</button><button data-lang="ru">RU</button></span></nav></div>
+  <div class="play wrap" style="width:100%"><input id="word" class="g" value="Swan" maxlength="24" spellcheck="false" autocomplete="off" aria-labelledby="hint"><label id="hint" for="word" data-t="hint">Type your own word</label></div>
+  <div class="wrap act" style="width:100%"><div class="wt" role="group" aria-label="Weight"><button data-w="400" aria-pressed="true">Regular</button><button data-w="500" aria-pressed="false" style="font-weight:500">Medium</button><button data-w="700" aria-pressed="false" style="font-weight:700">Bold</button></div><a class="dl" href="Swan-Lagoon-1.0.zip" data-t="dl">Download Swan Lagoon</a></div>
+</header>
+<main class="wrap">
+  <section class="about"><h2 class="g" data-t="h">A font named after the swan</h2><div><p data-t="p1"></p><p data-t="p2"></p><p class="s" data-t="p3"></p></div></section>
+  <section><h2 class="t g">English</h2><div class="set" data-set="ABCDEFGHIJKLMNOPQRSTUVWXYZ"></div></section>
+  <section><h2 class="t g">Lietuvių</h2><div class="set" data-set="ĄČĘĖĮŠŲŪŽ"></div></section>
+  <section><h2 class="t g">Русский</h2><div class="set" data-set="АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ"></div></section>
+  <section><h2 class="t g" data-t="num">Numbers and signs</h2><div class="set" data-one="0123456789&@?!€$£№%§«»„“→✓"></div></section>
+  <section class="read"><h2 class="t g" data-t="read">In a sentence</h2><p class="g" lang="en">The quick brown fox jumps over the lazy dog</p><p class="g" lang="lt">Įlinkdama fechtuotojo špaga sublykčiojusi pragręžė apvalų arbūzą</p><p class="g" lang="ru">Съешь же ещё этих мягких французских булок, да выпей чаю</p></section>
+</main>
+<footer><div class="wrap"><a class="dl" href="Swan-Lagoon-1.0.zip" data-t="dl">Download Swan Lagoon</a><p>© 2026 Vakaris Jonas Jankauskas. <a href="OFL.txt" data-t="lic">SIL Open Font License</a></p></div></footer>
+<script>
+const T={en:{hint:'Type your own word',dl:'Download Swan Lagoon',h:'A font named after the swan',p1:'It is named after the swans on the Curonian Lagoon in Lithuania. Its thin lines meet strong stems, letters like a, f and y end in round drops, and the Q has a long curved tail like a swan’s neck.',p2:'It is made for big words: titles, logos, posters and book covers. For small text, choose Medium or a simpler font.',p3:'Free for everyone, also in paid work. The download has files for Windows, Mac and websites.',num:'Numbers and signs',read:'In a sentence',lic:'SIL Open Font License'},
+lt:{hint:'Parašyk savo žodį',dl:'Atsisiųsti Swan Lagoon',h:'Šriftas, pavadintas gulbės vardu',p1:'Jis pavadintas Kuršių marių gulbių vardu. Plonos linijos susitinka su tvirtais stiebais, raidės a, f ir y baigiasi apvaliais lašais, o Q turi ilgą lenktą uodegą kaip gulbės kaklas.',p2:'Jis skirtas dideliems žodžiams: antraštėms, logotipams, plakatams ir knygų viršeliams. Mažam tekstui rinkis Medium arba paprastesnį šriftą.',p3:'Nemokamas visiems, taip pat ir mokamiems darbams. Atsisiuntime yra failai Windows, Mac ir svetainėms.',num:'Skaičiai ir ženklai',read:'Sakinyje',lic:'SIL Open Font licencija'},
+ru:{hint:'Напиши своё слово',dl:'Скачать Swan Lagoon',h:'Шрифт, названный в честь лебедя',p1:'Он назван в честь лебедей Куршского залива в Литве. Тонкие линии встречаются с крепкими штрихами, буквы a, f и y заканчиваются круглыми каплями, а у Q длинный изогнутый хвост, как шея лебедя.',p2:'Он создан для крупных слов: заголовков, логотипов, плакатов и обложек книг. Для мелкого текста возьми Medium или шрифт попроще.',p3:'Бесплатно для всех, в том числе для платных работ. В архиве файлы для Windows, Mac и сайтов.',num:'Цифры и знаки',read:'В предложении',lic:'Лицензия SIL Open Font'}};
+const $=(s)=>document.querySelectorAll(s),word=document.getElementById('word');
+let L=null;try{L=localStorage.getItem('store-lang')}catch{}
+if(!T[L])L=/^lt/i.test(navigator.language)?'lt':/^(ru|uk|be|kk)/i.test(navigator.language)?'ru':'en';
+function lang(l){L=l;document.documentElement.lang=l;$('[data-t]').forEach(e=>e.textContent=T[l][e.dataset.t]);$('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));fit()}
+$('[data-lang]').forEach(b=>b.onclick=()=>{lang(b.dataset.lang);try{localStorage.setItem('store-lang',L)}catch{}});
+$('[data-w]').forEach(b=>b.onclick=()=>{document.documentElement.style.setProperty('--w',b.dataset.w);$('[data-w]').forEach(x=>x.setAttribute('aria-pressed',x===b));document.fonts.load(b.dataset.w+' 40px "Swan Lagoon"').then(fit)});
+// long words get smaller so they always fit
+const cv=document.createElement('canvas').getContext('2d');
+function fit(){word.style.fontSize='';const max=parseFloat(getComputedStyle(word).fontSize);cv.font=getComputedStyle(word).fontWeight+' 100px "Swan Lagoon"';const w=cv.measureText(word.value||'G').width;word.style.fontSize=Math.max(24,Math.min(max,word.clientWidth*.94/w*100))+'px'}
+word.oninput=fit;addEventListener('resize',fit);document.fonts.load('400 100px "Swan Lagoon"').then(fit);
+// press a letter to see it big
+const add=(el,list)=>list.forEach(c=>{const b=document.createElement('button');b.textContent=c;b.onclick=()=>{word.value=c;fit();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};el.append(b)});
+$('[data-set]').forEach(e=>add(e,[...e.dataset.set].map(c=>c+c.toLowerCase())));$('[data-one]').forEach(e=>add(e,[...e.dataset.one]));
+lang(L);
+</script>
+</body>
+</html>

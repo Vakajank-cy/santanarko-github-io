@@ -43,7 +43,7 @@ def star(x, y, r, q=.2):
 
 
 BOTTLE = 'M46 17h8v15c0 5 7 8 7 16v29c0 4-3 6-6 6H45c-3 0-6-2-6-6V48c0-8 7-11 7-16z'
-G = json.loads((root / 'scripts' / 'gulbe-g.json').read_text())
+G = json.loads((root / 'scripts' / 'swan-s.json').read_text())
 
 # id: (bright, deep, bright, mark)
 ICONS = {
@@ -73,7 +73,7 @@ ICONS = {
     'pakas': ('#d894ff', '#3a0f60', '#ff68a8', cut('<rect x="21" y="22" width="58" height="19" rx="6" fill="#fff"/><path d="M26 46H74V72a7 7 0 0 1-7 7H33a7 7 0 0 1-7-7z" fill="#fff"/>', k('M50 20V54', 5.500, 'butt').replace('/>', ' stroke-dasharray="4.200 3.600"/>') + '<rect x="44" y="54" width="12" height="15" rx="4" fill="#000"/>') + '<rect x="48" y="60" width="4" height="5.500" rx="1.500" fill="#fff"/>'),
     'nova-setup': ('#ff7db0', '#421043', '#7f70ff', f(star(50, 27, 13)) + s('M50 44V61M39 52L50 63 61 52', 9) + s('M23 62V70a8 8 0 0 0 8 8H69a8 8 0 0 0 8-8V62', 9)),
     'intelligent-stories': ('#ff6a5c', '#3c0917', '#ffa444', s('M50 78C42 71 32 69 21 70V27C32 26 42 28 50 35 58 28 68 26 79 27V70C68 69 58 71 50 78z', 7.500) + f('M43 44c0-2 2.200-3.200 3.900-2.200l12 7.400c1.600 1 1.600 3.300 0 4.300l-12 7.400c-1.700 1-3.900-.2-3.900-2.200z')),
-    'gulbe': ('#9fe0ee', '#15304c', '#f5a9bf', f'<g transform="translate({50 - 60 * .5 * G["w"] / 700:.2f} 80) scale({60 / 700:.5f} {-60 / 700:.5f})"><path d="{G["d"]}" fill="#fff"/></g>'),
+    'swan-lagoon': ('#9fe0ee', '#15304c', '#f5a9bf', f'<g transform="translate({50 - 60 * .5 * G["w"] / 700:.2f} 80) scale({60 / 700:.5f} {-60 / 700:.5f})"><path d="{G["d"]}" fill="#fff"/></g>'),
     'store': ('#ffd36e', '#0f3157', '#37bdeb', f('M46 17V60H22C24 41 33 25 46 17zM54 27C65 34 72 46 74 60H54z', 'stroke="#fff" stroke-width="3" stroke-linejoin="round"') + f('M18 68H82C79 78 71 83 61 83H39C29 83 21 78 18 68z', 'stroke="#fff" stroke-width="2" stroke-linejoin="round"')),
 }
 
