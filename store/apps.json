@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:25:17.561Z",
+ "updated": "2026-12-23T14:36:07.585Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -176,7 +176,7 @@
      "size": 4928308
     }
    ],
-   "count": 7
+   "count": 9
   },
   {
    "id": "prism",
@@ -1720,6 +1720,20 @@
      "name": "Pedal-1.1.0-portable.exe",
      "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal-1.1.0-portable.exe",
      "size": 74621520
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Pedal-1.1.0-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal-1.1.0-mac-arm64.dmg",
+     "size": 99312933
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Pedal-1.1.0-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal-1.1.0-mac-x64.dmg",
+     "size": 103895618
     },
     {
      "os": "linux",
