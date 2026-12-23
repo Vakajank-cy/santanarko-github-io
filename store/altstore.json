@@ -48,12 +48,12 @@
    "category": "utilities",
    "versions": [
     {
-     "version": "1.2.0",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/veil/releases/download/v1.2.0/Veil-1.0.0-iOS-unsigned.ipa",
-     "size": 1574314,
+     "version": "1.2.1",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/veil/releases/download/v1.2.1/Veil-1.0.0-iOS-unsigned.ipa",
+     "size": 1646667,
      "minOSVersion": "15.0",
-     "localizedDescription": "Veil 1.2.0"
+     "localizedDescription": "Veil 1.2.1"
     }
    ],
    "appPermissions": {
@@ -273,9 +273,36 @@
      "version": "1.3.1",
      "date": "2026-12-23",
      "downloadURL": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.1/Wave.ipa",
-     "size": 1470968,
+     "size": 0,
      "minOSVersion": "15.0",
      "localizedDescription": "Wave 1.3.1"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Depeche Mode Radio",
+   "bundleIdentifier": "com.vakajank.dmradio",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Non-stop Depeche Mode radio in your browser, with every studio album.",
+   "localizedDescription": "Non-stop Depeche Mode radio in your browser, with every studio album.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/depeche-mode-radio.png",
+   "tintColor": "#636366",
+   "screenshotURLs": [
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/store/shots/depeche-mode-radio/1.webp"
+   ],
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.3.2",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.2/Depeche-Mode-Radio.ipa",
+     "size": 1647452,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Depeche Mode Radio 1.3.2"
     }
    ],
    "appPermissions": {
