@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:24:30.034Z",
+ "updated": "2026-12-23T06:29:30.435Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -643,6 +643,7 @@
     "#06402f",
     "#b9e62f"
    ],
+   "was": "Pigiau",
    "version": "1.4.0",
    "date": "2026-12-20",
    "release": "https://github.com/Vakajank-cy/pigiau/releases/tag/v1.4.0",
@@ -698,8 +699,7 @@
      "size": 97884
     }
    ],
-   "count": 15,
-   "was": "Pigiau"
+   "count": 15
   },
   {
    "id": "recall",
@@ -790,6 +790,7 @@
     "#1b0611",
     "#8f1540"
    ],
+   "was": "404 kambarys",
    "version": "1.0.3",
    "date": "2026-12-19",
    "release": "https://github.com/Vakajank-cy/room-404/releases/tag/v1.0.3",
@@ -845,8 +846,7 @@
      "size": 1205976
     }
    ],
-   "count": 12,
-   "was": "404 kambarys"
+   "count": 12
   },
   {
    "id": "europos-keliai",
@@ -869,6 +869,7 @@
     "#ffd27a",
     "#2a1a00"
    ],
+   "was": "Europos Keliai",
    "version": "9.3.0",
    "date": "2026-12-20",
    "release": "https://github.com/Vakajank-cy/europos-keliai/releases/tag/v9.3.0",
@@ -910,8 +911,7 @@
      "size": 24909848
     }
    ],
-   "count": 10,
-   "was": "Europos Keliai"
+   "count": 10
   },
   {
    "id": "drasiai",
@@ -929,6 +929,7 @@
     "#3d0f52",
     "#ff9040"
    ],
+   "was": "Drąsiai",
    "version": "1.2.2",
    "date": "2026-12-20",
    "release": "https://github.com/Vakajank-cy/drasiai/releases/tag/v1.2.2",
@@ -984,8 +985,7 @@
      "size": 52801
     }
    ],
-   "count": 15,
-   "was": "Drąsiai"
+   "count": 15
   },
   {
    "id": "10fm",
@@ -1415,6 +1415,7 @@
     "#072c56",
     "#1fd1ab"
    ],
+   "was": "Kibimas",
    "version": "1.0.0",
    "date": "2026-12-20",
    "release": "https://github.com/Vakajank-cy/kibimas/releases/tag/v1.0.0",
@@ -1484,8 +1485,7 @@
      "size": 254863
     }
    ],
-   "count": 17,
-   "was": "Kibimas"
+   "count": 17
   },
   {
    "id": "mynk",
@@ -1502,6 +1502,7 @@
     "#0b3c27",
     "#16bfb0"
    ],
+   "was": "Mynk",
    "version": "1.0.0",
    "date": "2026-12-20",
    "release": "https://github.com/Vakajank-cy/mynk/releases/tag/v1.0.0",
@@ -1578,8 +1579,7 @@
      "size": 218164
     }
    ],
-   "count": 17,
-   "was": "Mynk"
+   "count": 17
   },
   {
    "id": "pulsas",
@@ -1596,6 +1596,7 @@
     "#4b0a2a",
     "#ffa155"
    ],
+   "was": "Pulsas",
    "version": "1.0.0",
    "date": "2026-12-20",
    "release": "https://github.com/Vakajank-cy/pulsas/releases/tag/v1.0.0",
@@ -1623,8 +1624,7 @@
      "size": 51249
     }
    ],
-   "count": 7,
-   "was": "Pulsas"
+   "count": 7
   },
   {
    "id": "servisas",
@@ -1640,6 +1640,7 @@
     "#113240",
     "#ffad42"
    ],
+   "was": "Servisas",
    "version": "1.0.0",
    "date": "2026-12-20",
    "release": "https://github.com/Vakajank-cy/servisas/releases/tag/v1.0.0",
@@ -1688,8 +1689,7 @@
      "size": 2344144
     }
    ],
-   "count": 9,
-   "was": "Servisas"
+   "count": 9
   },
   {
    "id": "pakas",
@@ -1705,6 +1705,7 @@
     "#3a0f60",
     "#ff68a8"
    ],
+   "was": "Pakas",
    "version": "1.0.0",
    "date": "2026-12-20",
    "release": "https://github.com/Vakajank-cy/pakas/releases/tag/v1.0.0",
@@ -1753,8 +1754,7 @@
      "size": 2997730
     }
    ],
-   "count": 7,
-   "was": "Pakas"
+   "count": 7
   }
  ]
 }
