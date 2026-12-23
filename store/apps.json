@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:30:29.648Z",
+ "updated": "2026-12-23T12:25:17.561Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -167,6 +167,13 @@
      "name": "Nova-Studio.apk",
      "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/Nova-Studio.apk",
      "size": 9918933
+    },
+    {
+     "os": "ios",
+     "label": "IPA (sideload)",
+     "name": "Nova-Studio.ipa",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/Nova-Studio.ipa",
+     "size": 4928308
     }
    ],
    "count": 7

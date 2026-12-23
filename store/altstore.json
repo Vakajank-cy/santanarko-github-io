@@ -8,6 +8,34 @@
  "description": "Free, open-source apps by Vakaris Jonas Jankauskas. Updates appear here automatically.",
  "apps": [
   {
+   "name": "Nova Studio",
+   "bundleIdentifier": "com.vakaris.novastudio",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "Build apps for iPhone, Android, Windows, Linux, Mac and the web, by writing code or dragging blocks.",
+   "localizedDescription": "Build apps for iPhone, Android, Windows, Linux, Mac and the web, by writing code or dragging blocks.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/nova-studio.png",
+   "tintColor": "#7c5cff",
+   "screenshotURLs": [
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/store/shots/nova-studio/1.webp",
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/store/shots/nova-studio/2.webp"
+   ],
+   "category": "developer",
+   "versions": [
+    {
+     "version": "1.4.1",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/Nova-Studio.ipa",
+     "size": 4928308,
+     "minOSVersion": "15.0",
+     "localizedDescription": "Nova Studio 1.4.1"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
    "name": "Prism",
    "bundleIdentifier": "com.vakajank.prism",
    "developerName": "Vakaris Jonas Jankauskas",
