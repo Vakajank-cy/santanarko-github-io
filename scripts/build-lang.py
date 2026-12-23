@@ -147,7 +147,7 @@ for lang in ('lt', 'ru'):
     print(lang, 'done;', len(left), 'English sentences left', *left[:5], sep='\n  ')
 
 # sitemap and robots
-urls = [SITE + p for p in LANGS.values()] + [SITE + 'store/', SITE + 'swan/']
+urls = [SITE + p for p in LANGS.values()] + [SITE + 'store/', SITE + 'swan/'] + [SITE + f"store/{a['slug']}/" for a in json.loads((root / 'store/apps.json').read_text())['apps']]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>',
       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
 for u in urls:

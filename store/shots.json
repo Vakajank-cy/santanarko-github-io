@@ -1,0 +1,287 @@
+{
+ "cadenza": [
+  [
+   "shots/cadenza/1.webp",
+   1480,
+   920
+  ]
+ ],
+ "nova-studio": [
+  [
+   "shots/nova-studio/1.webp",
+   1440,
+   900
+  ],
+  [
+   "shots/nova-studio/2.webp",
+   1456,
+   762
+  ]
+ ],
+ "prism": [
+  [
+   "shots/prism/1.webp",
+   1400,
+   860
+  ]
+ ],
+ "frameline": [
+  [
+   "shots/frameline/1.webp",
+   1400,
+   860
+  ]
+ ],
+ "bridge": [
+  [
+   "shots/bridge/1.webp",
+   1100,
+   720
+  ]
+ ],
+ "veil": [
+  [
+   "shots/veil/1.webp",
+   420,
+   720
+  ]
+ ],
+ "islet": [
+  [
+   "shots/islet/1.webp",
+   892,
+   552
+  ],
+  [
+   "shots/islet/2.webp",
+   892,
+   408
+  ],
+  [
+   "shots/islet/3.webp",
+   892,
+   408
+  ],
+  [
+   "shots/islet/4.webp",
+   892,
+   408
+  ],
+  [
+   "shots/islet/5.webp",
+   932,
+   276
+  ]
+ ],
+ "amber": [
+  [
+   "shots/amber/1.webp",
+   1100,
+   680
+  ],
+  [
+   "shots/amber/2.webp",
+   720,
+   330
+  ]
+ ],
+ "keeper": [
+  [
+   "shots/keeper/1.webp",
+   1500,
+   1018
+  ]
+ ],
+ "control-center": [
+  [
+   "shots/control-center/1.webp",
+   780,
+   1560
+  ]
+ ],
+ "pigiau": [
+  [
+   "shots/pigiau/1.webp",
+   780,
+   1560
+  ],
+  [
+   "shots/pigiau/2.webp",
+   780,
+   1560
+  ]
+ ],
+ "recall": [
+  [
+   "shots/recall/1.webp",
+   420,
+   798
+  ],
+  [
+   "shots/recall/2.webp",
+   780,
+   1560
+  ]
+ ],
+ "room-404": [
+  [
+   "shots/room-404/1.webp",
+   780,
+   1560
+  ],
+  [
+   "shots/room-404/2.webp",
+   780,
+   1560
+  ]
+ ],
+ "europos-keliai": [
+  [
+   "shots/europos-keliai/1.webp",
+   1280,
+   720
+  ],
+  [
+   "shots/europos-keliai/2.webp",
+   960,
+   540
+  ]
+ ],
+ "drasiai": [
+  [
+   "shots/drasiai/1.webp",
+   780,
+   1560
+  ],
+  [
+   "shots/drasiai/2.webp",
+   298,
+   645
+  ],
+  [
+   "shots/drasiai/3.webp",
+   298,
+   645
+  ]
+ ],
+ "10fm": [
+  [
+   "shots/10fm/1.webp",
+   420,
+   700
+  ]
+ ],
+ "10-app": [
+  [
+   "shots/10-app/1.webp",
+   780,
+   1560
+  ],
+  [
+   "shots/10-app/2.webp",
+   780,
+   1560
+  ]
+ ],
+ "lithuaniatv": [
+  [
+   "shots/lithuaniatv/1.webp",
+   780,
+   1560
+  ]
+ ],
+ "wave": [
+  [
+   "shots/wave/1.webp",
+   1500,
+   1018
+  ]
+ ],
+ "depeche-mode-radio": [
+  [
+   "shots/depeche-mode-radio/1.webp",
+   780,
+   1560
+  ]
+ ],
+ "kibimas": [
+  [
+   "shots/kibimas/1.webp",
+   780,
+   1521
+  ],
+  [
+   "shots/kibimas/2.webp",
+   780,
+   1560
+  ],
+  [
+   "shots/kibimas/3.webp",
+   780,
+   1560
+  ]
+ ],
+ "mynk": [
+  [
+   "shots/mynk/1.webp",
+   780,
+   1560
+  ],
+  [
+   "shots/mynk/2.webp",
+   780,
+   1677
+  ],
+  [
+   "shots/mynk/3.webp",
+   780,
+   1677
+  ],
+  [
+   "shots/mynk/4.webp",
+   780,
+   1677
+  ]
+ ],
+ "pulsas": [
+  [
+   "shots/pulsas/1.webp",
+   780,
+   1560
+  ],
+  [
+   "shots/pulsas/2.webp",
+   780,
+   1560
+  ],
+  [
+   "shots/pulsas/3.webp",
+   780,
+   1560
+  ],
+  [
+   "shots/pulsas/4.webp",
+   780,
+   1560
+  ]
+ ],
+ "servisas": [
+  [
+   "shots/servisas/1.webp",
+   1500,
+   1018
+  ],
+  [
+   "shots/servisas/2.webp",
+   1500,
+   1018
+  ]
+ ],
+ "pakas": [
+  [
+   "shots/pakas/1.webp",
+   1500,
+   1018
+  ]
+ ]
+}
