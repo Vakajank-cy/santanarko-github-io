@@ -3,6 +3,9 @@
 # A text that is not listed here stays in English (names of apps and tools).
 
 LT = {
+    "My own font. Gulbė means swan in Lithuanian: thin lines, strong stems, round drop endings and a Q with a long curved tail. Made for titles, logos and book covers, in Lithuanian, English, Russian and most other European languages.": "Mano paties šriftas. Plonos linijos, tvirti stiebai, apvalūs lašo formos galiukai ir Q su ilga lenkta uodega kaip gulbės kaklas. Skirtas antraštėms, logotipams ir knygų viršeliams – lietuvių, anglų, rusų ir daugumai kitų Europos kalbų.",
+    "Try the font": "Išbandyti šriftą",
+    "v1.0 · Dec 23, 2026 · Regular, Medium, Bold · free (OFL license)": "v1.0 · 2026-12-23 · Regular, Medium, Bold · nemokamas (OFL licencija)",
     "Work": "Darbai",
     "All projects": "Visi projektai",
     "About": "Apie mane",
@@ -20,7 +23,7 @@ LT = {
     "Public code and real releases": "Viešas kodas ir tikri leidimai",
     "Open source on GitHub, with installers anyone can download.": "Atviras kodas GitHub'e, su diegimo programomis, kurias gali parsisiųsti kiekvienas.",
     "Featured projects": "Svarbiausi projektai",
-    "26 released projects. These four are the biggest: finished, used every day and open source, with downloads on GitHub.":
+    "27 released projects. These four are the biggest: finished, used every day and open source, with downloads on GitHub.":
         "Daugiau nei 20 išleistų projektų. Šie keturi yra didžiausi: baigti, naudojami kasdien, atviro kodo ir parsisiunčiami iš GitHub.",
     "A free, open-source music studio like Logic Pro: record, compose in the piano roll, mix with effects and export your songs. New in 1.3: 50+ tools, like chords, arpeggiator, strum, a melody generator, MIDI export, autosave and a master limiter.":
         "Nemokama atviro kodo muzikos studija kaip Logic Pro: įrašyk, kurk fortepijono juostoje, maišyk su efektais ir eksportuok dainas. Nauja 1.3 versijoje: daugiau nei 50 įrankių – akordai, arpedžiatorius, braukimas, melodijų generatorius, MIDI eksportas, automatinis išsaugojimas ir galutinis ribotuvas.",
@@ -157,6 +160,9 @@ LT = {
 }
 
 RU = {
+    "My own font. Gulbė means swan in Lithuanian: thin lines, strong stems, round drop endings and a Q with a long curved tail. Made for titles, logos and book covers, in Lithuanian, English, Russian and most other European languages.": "Мой собственный шрифт. Gulbė по-литовски — лебедь: тонкие линии, крепкие штрихи, круглые каплевидные окончания и Q с длинным изогнутым хвостом. Для заголовков, логотипов и обложек книг — на литовском, английском, русском и большинстве других языков Европы.",
+    "Try the font": "Попробовать шрифт",
+    "v1.0 · Dec 23, 2026 · Regular, Medium, Bold · free (OFL license)": "v1.0 · 23 дек. 2026 · Regular, Medium, Bold · бесплатно (лицензия OFL)",
     "Work": "Работы",
     "All projects": "Все проекты",
     "About": "Обо мне",
@@ -174,7 +180,7 @@ RU = {
     "Public code and real releases": "Открытый код и настоящие релизы",
     "Open source on GitHub, with installers anyone can download.": "Открытый код на GitHub и установщики, которые может скачать любой.",
     "Featured projects": "Главные проекты",
-    "26 released projects. These four are the biggest: finished, used every day and open source, with downloads on GitHub.":
+    "27 released projects. These four are the biggest: finished, used every day and open source, with downloads on GitHub.":
         "Более 20 выпущенных проектов. Эти четыре — самые большие: законченные, используются каждый день, с открытым кодом и загрузками на GitHub.",
     "A free, open-source music studio like Logic Pro: record, compose in the piano roll, mix with effects and export your songs. New in 1.3: 50+ tools, like chords, arpeggiator, strum, a melody generator, MIDI export, autosave and a master limiter.":
         "Бесплатная музыкальная студия с открытым кодом, как Logic Pro: записывай, сочиняй в пиано-ролле, своди с эффектами и экспортируй песни. Новое в 1.3: более 50 инструментов — аккорды, арпеджиатор, бой, генератор мелодий, экспорт MIDI, автосохранение и мастер-лимитер.",

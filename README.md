@@ -10,7 +10,11 @@ GitHub: [@Vakajank-cy](https://github.com/Vakajank-cy)
 
 **https://vakajank-cy.github.io/vakajank-cy-github-io/store/**: all my apps in one place, with a download button that picks the right file for your computer (Windows, Mac, Linux, Android or the browser).
 
-The list is built from the newest GitHub release of every app by the [Update App Store](.github/workflows/store.yml) workflow, every 4 hours. To add an app, add it to [`store/apps.config.json`](store/apps.config.json) and put a 256×256 icon in `store/icons/<id>.png`.
+The list is built from the newest GitHub release of every app by the [Update App Store](.github/workflows/store.yml) workflow, every 4 hours. To add an app, add it to [`store/apps.config.json`](store/apps.config.json) and draw its logo in [`scripts/build-icons.py`](scripts/build-icons.py), which makes `store/icons/<id>.png`.
+
+## Gulbė, my own font
+
+**https://vakajank-cy.github.io/vakajank-cy-github-io/gulbe/**: an elegant serif for titles, with Lithuanian, English and Russian letters. Free under the SIL Open Font License ([`gulbe/OFL.txt`](gulbe/OFL.txt)).
 
 ## Featured projects
 
@@ -25,7 +29,7 @@ The list is built from the newest GitHub release of every app by the [Update App
 
 | Group | Projects |
 |---|---|
-| Creative tools | [Prism](https://github.com/Vakajank-cy/prism) (photo editor), [Frameline](https://github.com/Vakajank-cy/frameline) (video editor) |
+| Creative tools | [Prism](https://github.com/Vakajank-cy/prism) (photo editor), [Frameline](https://github.com/Vakajank-cy/frameline) (video editor), [Gulbė](gulbe/) (my own font) |
 | For Windows and my home PC | [Amber](https://github.com/Vakajank-cy/amber) (Mac-style shell), [Keeper](https://github.com/Vakajank-cy/keeper) (backups), [Nova Setup](https://github.com/Vakajank-cy/nova-setup) (installer), [Control Center](https://github.com/Vakajank-cy/control-center) (home PC dashboard), [Veil](https://github.com/Vakajank-cy/veil) (VPN with ad blocker), [Servisas](https://github.com/Vakajank-cy/servisas) (optimizer and repair), [Pakas](https://github.com/Vakajank-cy/pakas) (archives) |
 | Everyday apps | [Pigiau](https://github.com/Vakajank-cy/pigiau) (grocery prices), [Recall](https://github.com/Vakajank-cy/recall) (study flashcards), [LithuaniaTV](https://github.com/Vakajank-cy/LithuaniaTV) (TV and radio), [Wave](https://github.com/Vakajank-cy/Wave) (music player), [Kibimas](https://github.com/Vakajank-cy/kibimas) (fishing), [Mynk](https://github.com/Vakajank-cy/mynk) (bike maps), [Pulsas](https://github.com/Vakajank-cy/pulsas) (phone health) |
 | Games | [Europos Keliai](https://github.com/Vakajank-cy/europos-keliai) (transport simulator), [Drąsiai](https://github.com/Vakajank-cy/drasiai) (Truth or Dare) |
@@ -37,4 +41,4 @@ One file, `index.html`, with plain HTML, CSS and a little JavaScript. It works o
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The Gulbė font is under the [SIL Open Font License](gulbe/OFL.txt).

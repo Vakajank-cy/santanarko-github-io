@@ -3,6 +3,62 @@
  "owner": "Vakajank-cy",
  "apps": [
   {
+   "id": "cadenza",
+   "repo": "cadenza",
+   "name": "Cadenza",
+   "category": "create",
+   "accent": "#ff375f",
+   "featured": true,
+   "en": "A music studio in the style of Logic Pro: tracks, instruments, effects and mixing.",
+   "lt": "Muzikos studija Logic Pro stiliumi: takeliai, instrumentai, efektai ir maišymas.",
+   "ru": "Музыкальная студия в стиле Logic Pro: дорожки, инструменты, эффекты и сведение.",
+   "screenshot": "../assets/cadenza.jpg",
+   "version": "1.4.0",
+   "date": "2026-12-20",
+   "release": "https://github.com/Vakajank-cy/cadenza/releases/tag/v1.4.0",
+   "source": "https://github.com/Vakajank-cy/cadenza",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Cadenza-Setup-1.4.0-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.4.0/Cadenza-Setup-1.4.0-Windows.exe",
+     "size": 18832638
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Cadenza-1.4.0-Windows-portable.zip",
+     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.4.0/Cadenza-1.4.0-Windows-portable.zip",
+     "size": 14052969
+    },
+    {
+     "os": "mac",
+     "label": "App",
+     "name": "Cadenza-1.4.0-macOS.dmg",
+     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.4.0/Cadenza-1.4.0-macOS.dmg",
+     "size": 32753473
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Cadenza-1.4.0-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.4.0/Cadenza-1.4.0-Linux-x86_64.AppImage",
+     "size": 16898552
+    }
+   ],
+   "count": 5,
+   "tile": [
+    "#8463ee",
+    "#24185a",
+    "#2bb3a6"
+   ],
+   "field": [
+    "#1d1440",
+    "#ffffff"
+   ]
+  },
+  {
    "id": "nova-studio",
    "repo": "nova-studio",
    "name": "Nova Studio",
@@ -90,54 +146,16 @@
      "size": 3897857
     }
    ],
-   "count": 18
-  },
-  {
-   "id": "cadenza",
-   "repo": "cadenza",
-   "name": "Cadenza",
-   "category": "create",
-   "accent": "#ff375f",
-   "featured": true,
-   "en": "A music studio in the style of Logic Pro: tracks, instruments, effects and mixing.",
-   "lt": "Muzikos studija Logic Pro stiliumi: takeliai, instrumentai, efektai ir maišymas.",
-   "ru": "Музыкальная студия в стиле Logic Pro: дорожки, инструменты, эффекты и сведение.",
-   "screenshot": "../assets/cadenza.jpg",
-   "version": "1.4.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/cadenza/releases/tag/v1.4.0",
-   "source": "https://github.com/Vakajank-cy/cadenza",
-   "downloads": [
-    {
-     "os": "windows",
-     "label": "Installer",
-     "name": "Cadenza-Setup-1.4.0-Windows.exe",
-     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.4.0/Cadenza-Setup-1.4.0-Windows.exe",
-     "size": 18832638
-    },
-    {
-     "os": "windows",
-     "label": "Portable",
-     "name": "Cadenza-1.4.0-Windows-portable.zip",
-     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.4.0/Cadenza-1.4.0-Windows-portable.zip",
-     "size": 14052969
-    },
-    {
-     "os": "mac",
-     "label": "App",
-     "name": "Cadenza-1.4.0-macOS.dmg",
-     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.4.0/Cadenza-1.4.0-macOS.dmg",
-     "size": 32753473
-    },
-    {
-     "os": "linux",
-     "label": "AppImage",
-     "name": "Cadenza-1.4.0-Linux-x86_64.AppImage",
-     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.4.0/Cadenza-1.4.0-Linux-x86_64.AppImage",
-     "size": 16898552
-    }
+   "count": 18,
+   "tile": [
+    "#8ea6ff",
+    "#0f1138",
+    "#2f6bff"
    ],
-   "count": 5
+   "field": [
+    "#b9def0",
+    "#0a1c2b"
+   ]
   },
   {
    "id": "prism",
@@ -204,7 +222,12 @@
      "size": 813213
     }
    ],
-   "count": 12
+   "count": 12,
+   "tile": [
+    "#4cc3ff",
+    "#1b1454",
+    "#cf5cff"
+   ]
   },
   {
    "id": "frameline",
@@ -265,7 +288,12 @@
      "size": 10960769
     }
    ],
-   "count": 12
+   "count": 12,
+   "tile": [
+    "#ff9142",
+    "#3b0d23",
+    "#ff3f74"
+   ]
   },
   {
    "id": "bridge",
@@ -332,7 +360,12 @@
      "size": 77936504
     }
    ],
-   "count": 10
+   "count": 10,
+   "tile": [
+    "#62abff",
+    "#141a5e",
+    "#8f5cff"
+   ]
   },
   {
    "id": "veil",
@@ -400,7 +433,12 @@
      "size": 1574314
     }
    ],
-   "count": 4
+   "count": 4,
+   "tile": [
+    "#36dcc6",
+    "#0b2352",
+    "#3f7dff"
+   ]
   },
   {
    "id": "islet",
@@ -425,7 +463,12 @@
      "size": 9940992
     }
    ],
-   "count": 1
+   "count": 1,
+   "tile": [
+    "#ffbd3f",
+    "#2c1206",
+    "#ff6b12"
+   ]
   },
   {
    "id": "amber",
@@ -449,7 +492,12 @@
      "size": 3468845
     }
    ],
-   "count": 1
+   "count": 1,
+   "tile": [
+    "#ffcf52",
+    "#5c1c06",
+    "#ff8420"
+   ]
   },
   {
    "id": "keeper",
@@ -508,7 +556,12 @@
      "size": 2262960
     }
    ],
-   "count": 8
+   "count": 8,
+   "tile": [
+    "#2fe0ae",
+    "#062d42",
+    "#2384ee"
+   ]
   },
   {
    "id": "control-center",
@@ -567,7 +620,12 @@
      "size": 2297854
     }
    ],
-   "count": 8
+   "count": 8,
+   "tile": [
+    "#8b97ff",
+    "#17153f",
+    "#24c8ff"
+   ]
   },
   {
    "id": "pigiau",
@@ -635,7 +693,12 @@
      "size": 97884
     }
    ],
-   "count": 15
+   "count": 15,
+   "tile": [
+    "#5dea94",
+    "#06402f",
+    "#b9e62f"
+   ]
   },
   {
    "id": "recall",
@@ -703,7 +766,12 @@
      "size": 75224
     }
    ],
-   "count": 20
+   "count": 20,
+   "tile": [
+    "#ac85ff",
+    "#26125c",
+    "#ff72b4"
+   ]
   },
   {
    "id": "room-404",
@@ -771,7 +839,12 @@
      "size": 1205976
     }
    ],
-   "count": 12
+   "count": 12,
+   "tile": [
+    "#ff5a78",
+    "#1b0611",
+    "#8f1540"
+   ]
   },
   {
    "id": "europos-keliai",
@@ -826,7 +899,16 @@
      "size": 24909848
     }
    ],
-   "count": 10
+   "count": 10,
+   "tile": [
+    "#3fcbff",
+    "#0b2449",
+    "#40e088"
+   ],
+   "field": [
+    "#ffd27a",
+    "#2a1a00"
+   ]
   },
   {
    "id": "drasiai",
@@ -894,7 +976,12 @@
      "size": 52801
     }
    ],
-   "count": 15
+   "count": 15,
+   "tile": [
+    "#ff74bd",
+    "#3d0f52",
+    "#ff9040"
+   ]
   },
   {
    "id": "10fm",
@@ -962,7 +1049,12 @@
      "size": 865154
     }
    ],
-   "count": 3
+   "count": 3,
+   "tile": [
+    "#ff7857",
+    "#4b0c20",
+    "#ffb53d"
+   ]
   },
   {
    "id": "10-app",
@@ -1037,7 +1129,12 @@
      "size": 534646
     }
    ],
-   "count": 10
+   "count": 10,
+   "tile": [
+    "#bd74ff",
+    "#1d1454",
+    "#3f90ff"
+   ]
   },
   {
    "id": "lithuaniatv",
@@ -1119,7 +1216,12 @@
      "size": 26143
     }
    ],
-   "count": 13
+   "count": 13,
+   "tile": [
+    "#ffcc3d",
+    "#0a3d2b",
+    "#dd3a45"
+   ]
   },
   {
    "id": "wave",
@@ -1201,7 +1303,12 @@
      "size": 17185
     }
    ],
-   "count": 12
+   "count": 12,
+   "tile": [
+    "#3fd8ff",
+    "#0f1c58",
+    "#8460ff"
+   ]
   },
   {
    "id": "depeche-mode-radio",
@@ -1282,7 +1389,12 @@
      "size": 217623
     }
    ],
-   "count": 12
+   "count": 12,
+   "tile": [
+    "#a9afba",
+    "#0c0c11",
+    "#a32434"
+   ]
   },
   {
    "id": "kibimas",
@@ -1363,7 +1475,12 @@
      "size": 254863
     }
    ],
-   "count": 17
+   "count": 17,
+   "tile": [
+    "#55d9ff",
+    "#072c56",
+    "#1fd1ab"
+   ]
   },
   {
    "id": "mynk",
@@ -1451,7 +1568,12 @@
      "size": 218164
     }
    ],
-   "count": 17
+   "count": 17,
+   "tile": [
+    "#8bee5b",
+    "#0b3c27",
+    "#16bfb0"
+   ]
   },
   {
    "id": "pulsas",
@@ -1490,7 +1612,12 @@
      "size": 51249
     }
    ],
-   "count": 6
+   "count": 6,
+   "tile": [
+    "#ff7693",
+    "#4b0a2a",
+    "#ffa155"
+   ]
   },
   {
    "id": "servisas",
@@ -1549,7 +1676,12 @@
      "size": 2344144
     }
    ],
-   "count": 9
+   "count": 9,
+   "tile": [
+    "#6be8d6",
+    "#113240",
+    "#ffad42"
+   ]
   },
   {
    "id": "pakas",
@@ -1608,7 +1740,12 @@
      "size": 2997730
     }
    ],
-   "count": 7
+   "count": 7,
+   "tile": [
+    "#d894ff",
+    "#3a0f60",
+    "#ff68a8"
+   ]
   }
  ]
 }

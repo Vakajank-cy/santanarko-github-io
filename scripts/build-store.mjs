@@ -75,7 +75,7 @@ await writeFile(new URL('apps.json', root), JSON.stringify({ updated: new Date()
 // AltStore / SideStore source: on an iPhone, add this address once and every app (and its updates) shows up there.
 const SITE = `https://${OWNER.toLowerCase()}.github.io/vakajank-cy-github-io/store/`;
 const alt = {
-  name: "Vakaris' App Store", identifier: 'lt.vakaris.store', subtitle: 'All my iPhone apps', website: SITE, iconURL: SITE + 'icons/nova-studio.png', tintColor: '#0071e3',
+  name: "Vakaris' App Store", identifier: 'lt.vakaris.store', subtitle: 'All my iPhone apps', website: SITE, iconURL: SITE + 'icons/store.png', tintColor: '#0071e3',
   description: 'Free, open-source apps by Vakaris Jonas Jankauskas. Updates appear here automatically.',
   apps: result.filter((a) => a.bundle && a.downloads.some((d) => d.os === 'ios')).map((a) => {
     const d = a.downloads.find((x) => x.os === 'ios');

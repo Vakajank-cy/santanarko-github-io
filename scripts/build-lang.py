@@ -80,7 +80,8 @@ def build(lang):
     else:
         html = html.replace("'■ Stop'", "'■ Стоп'").replace("'Offline right now'", "'Сейчас не в эфире'").replace("'▶ Listen here'", "'▶ Слушать здесь'")
     # paths one folder up
-    html = re.sub(r'(src|href)="(assets/|store/)', r'\1="../\2', html)
+    html = re.sub(r'(src|href)="(assets/|store/|gulbe/)', r'\1="../\2', html)
+    html = html.replace('url("gulbe/', 'url("../gulbe/')
     html = html.replace('<html lang="en">', f'<html lang="{lang}">', 1)
     return html
 
@@ -146,12 +147,12 @@ for lang in ('lt', 'ru'):
     print(lang, 'done;', len(left), 'English sentences left', *left[:5], sep='\n  ')
 
 # sitemap and robots
-urls = [SITE + p for p in LANGS.values()] + [SITE + 'store/']
+urls = [SITE + p for p in LANGS.values()] + [SITE + 'store/', SITE + 'gulbe/']
 sm = ['<?xml version="1.0" encoding="UTF-8"?>',
       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
 for u in urls:
     sm.append(f'  <url><loc>{u}</loc><changefreq>weekly</changefreq>')
-    if 'store' not in u:
+    if 'store' not in u and 'gulbe' not in u:
         for l, p in LANGS.items():
             sm.append(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{SITE + p}"/>')
     sm.append('  </url>')
