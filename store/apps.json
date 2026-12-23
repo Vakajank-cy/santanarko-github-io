@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:54:35.177Z",
+ "updated": "2026-12-23T16:45:15.621Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -979,7 +979,7 @@
      "label": "IPA (sideload)",
      "name": "Room-404.ipa",
      "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.1.0/Room-404.ipa",
-     "size": 1854812
+     "size": 1854810
     },
     {
      "os": "web",
@@ -989,7 +989,7 @@
      "size": 1205960
     }
    ],
-   "count": 4
+   "count": 0
   },
   {
    "id": "europos-keliai",
@@ -1285,18 +1285,39 @@
      "size": 123519092
     },
     {
+     "os": "windows",
+     "label": "Portable",
+     "name": "10-1.3.1-portable.exe",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.1/10-1.3.1-portable.exe",
+     "size": 74463823
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "10-1.3.1-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.1/10-1.3.1-mac-arm64.dmg",
+     "size": 98880989
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "10-1.3.1-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.1/10-1.3.1-mac-x64.dmg",
+     "size": 103469842
+    },
+    {
      "os": "linux",
      "label": "AppImage",
      "name": "10-1.3.1-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.1/10-1.3.1-linux-x64.AppImage",
-     "size": 108335097
+     "size": 108335100
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "10-1.3.1-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.1/10-1.3.1-linux-amd64.deb",
-     "size": 75041090
+     "size": 75029172
     },
     {
      "os": "android",
