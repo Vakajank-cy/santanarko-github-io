@@ -285,6 +285,34 @@
    }
   },
   {
+   "name": "10",
+   "bundleIdentifier": "lt.vakaris.ten",
+   "developerName": "Vakaris Jonas Jankauskas",
+   "subtitle": "10 FM radio, 10 TV and Control Center in one phone app that saves your mobile data.",
+   "localizedDescription": "10 FM radio, 10 TV and Control Center in one phone app that saves your mobile data.",
+   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/10-app.png",
+   "tintColor": "#ff375f",
+   "screenshotURLs": [
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/store/shots/10-app/1.webp",
+    "https://vakajank-cy.github.io/vakajank-cy-github-io/store/shots/10-app/2.webp"
+   ],
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.3.1",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.1/10.ipa",
+     "size": 657567,
+     "minOSVersion": "15.0",
+     "localizedDescription": "10 1.3.1"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
    "name": "LithuaniaTV",
    "bundleIdentifier": "com.vakajank.lithuaniatv",
    "developerName": "Vakaris Jonas Jankauskas",
