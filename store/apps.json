@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:29:30.435Z",
+ "updated": "2026-12-23T07:42:23.864Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -79,83 +79,62 @@
     "#b9def0",
     "#0a1c2b"
    ],
-   "version": "1.4.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/nova-studio/releases/tag/v1.4.0",
+   "version": "1.4.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/nova-studio/releases/tag/v1.4.1",
    "source": "https://github.com/Vakajank-cy/nova-studio",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Nova.Studio.Setup.1.4.0.exe",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/Nova.Studio.Setup.1.4.0.exe",
-     "size": 143077501
-    },
-    {
-     "os": "mac",
-     "label": "Apple silicon",
-     "name": "Nova-Studio-1.4.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/Nova-Studio-1.4.0-mac-arm64.dmg",
-     "size": 133363789
-    },
-    {
-     "os": "mac",
-     "label": "Intel",
-     "name": "Nova-Studio-1.4.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/Nova-Studio-1.4.0-mac-x64.dmg",
-     "size": 141350583
+     "name": "Nova.Studio.Setup.1.4.1.exe",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/Nova.Studio.Setup.1.4.1.exe",
+     "size": 144257885
     },
     {
      "os": "mac",
      "label": "Older Intel Mac",
-     "name": "Nova-Studio-1.4.0-mac-legacy-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/Nova-Studio-1.4.0-mac-legacy-x64.dmg",
-     "size": 130047513
+     "name": "Nova-Studio-1.4.1-mac-legacy-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/Nova-Studio-1.4.1-mac-legacy-x64.dmg",
+     "size": 131090137
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Nova-Studio-1.4.0-arm64.AppImage",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/Nova-Studio-1.4.0-arm64.AppImage",
-     "size": 116869640
+     "name": "Nova-Studio-1.4.1-arm64.AppImage",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/Nova-Studio-1.4.1-arm64.AppImage",
+     "size": 117156360
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Nova-Studio-1.4.0-x86_64.AppImage",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/Nova-Studio-1.4.0-x86_64.AppImage",
-     "size": 117230072
+     "name": "Nova-Studio-1.4.1-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/Nova-Studio-1.4.1-x86_64.AppImage",
+     "size": 117520888
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "nova-studio_1.4.0_amd64.deb",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/nova-studio_1.4.0_amd64.deb",
-     "size": 96405236
+     "name": "nova-studio_1.4.1_amd64.deb",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/nova-studio_1.4.1_amd64.deb",
+     "size": 96709796
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "nova-studio_1.4.0_arm64.deb",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/nova-studio_1.4.0_arm64.deb",
-     "size": 99682576
+     "name": "nova-studio_1.4.1_arm64.deb",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/nova-studio_1.4.1_arm64.deb",
+     "size": 99989544
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Nova-Studio.apk",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/Nova-Studio.apk",
-     "size": 8414497
-    },
-    {
-     "os": "ios",
-     "label": "IPA (sideload)",
-     "name": "Nova-Studio.ipa",
-     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/Nova-Studio.ipa",
-     "size": 3897857
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.1/Nova-Studio.apk",
+     "size": 9918933
     }
    ],
-   "count": 18
+   "count": 6
   },
   {
    "id": "prism",
@@ -172,62 +151,62 @@
     "#1b1454",
     "#cf5cff"
    ],
-   "version": "1.2.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/prism/releases/tag/v1.2.0",
+   "version": "1.2.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/prism/releases/tag/v1.2.1",
    "source": "https://github.com/Vakajank-cy/prism",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Prism-Setup-1.1.5-Windows.exe",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.0/Prism-Setup-1.1.5-Windows.exe",
-     "size": 123482393
+     "name": "Prism-Setup-1.2.1-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.1/Prism-Setup-1.2.1-Windows.exe",
+     "size": 123925607
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Prism-1.2.0-Windows-portable.exe",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.0/Prism-1.2.0-Windows-portable.exe",
-     "size": 74587588
+     "name": "Prism-1.2.1-Windows-portable.exe",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.1/Prism-1.2.1-Windows-portable.exe",
+     "size": 74858757
     },
     {
      "os": "mac",
      "label": "App",
-     "name": "Prism-1.2.0-macOS.dmg",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.0/Prism-1.2.0-macOS.dmg",
-     "size": 180033093
+     "name": "Prism-1.2.1-macOS.dmg",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.1/Prism-1.2.1-macOS.dmg",
+     "size": 180615540
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Prism-1.2.0-Linux-x86_64.AppImage",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.0/Prism-1.2.0-Linux-x86_64.AppImage",
-     "size": 108302339
+     "name": "Prism-1.2.1-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.1/Prism-1.2.1-Linux-x86_64.AppImage",
+     "size": 108646773
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Prism.apk",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.0/Prism.apk",
-     "size": 5430129
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.1/Prism.apk",
+     "size": 7796037
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Prism.ipa",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.0/Prism.ipa",
-     "size": 1408415
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.1/Prism.ipa",
+     "size": 2901163
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Prism.html",
-     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.0/Prism.html",
-     "size": 813213
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.1/Prism.html",
+     "size": 1360605
     }
    ],
-   "count": 12
+   "count": 6
   },
   {
    "id": "frameline",
@@ -245,55 +224,48 @@
     "#3b0d23",
     "#ff3f74"
    ],
-   "version": "1.2.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/frameline/releases/tag/v1.2.0",
+   "version": "1.2.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/frameline/releases/tag/v1.2.1",
    "source": "https://github.com/Vakajank-cy/frameline",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Frameline-Setup-1.1.5-Windows.exe",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.0/Frameline-Setup-1.1.5-Windows.exe",
-     "size": 153920435
+     "name": "Frameline-Setup-1.2.1-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.1/Frameline-Setup-1.2.1-Windows.exe",
+     "size": 154517463
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Frameline-1.2.0-Windows-portable.exe",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.0/Frameline-1.2.0-Windows-portable.exe",
-     "size": 94952305
+     "name": "Frameline-1.2.1-Windows-portable.exe",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.1/Frameline-1.2.1-Windows-portable.exe",
+     "size": 95302264
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Frameline-1.2.0-macOS-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.0/Frameline-1.2.0-macOS-arm64.dmg",
-     "size": 117760016
+     "name": "Frameline-1.2.1-macOS-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.1/Frameline-1.2.1-macOS-arm64.dmg",
+     "size": 118634583
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Frameline-1.2.0-Linux-x86_64.AppImage",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.0/Frameline-1.2.0-Linux-x86_64.AppImage",
-     "size": 137992699
+     "name": "Frameline-1.2.1-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.1/Frameline-1.2.1-Linux-x86_64.AppImage",
+     "size": 138443603
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Frameline.apk",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.0/Frameline.apk",
-     "size": 16108557
-    },
-    {
-     "os": "ios",
-     "label": "IPA (sideload)",
-     "name": "Frameline.ipa",
-     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.0/Frameline.ipa",
-     "size": 10960769
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.1/Frameline.apk",
+     "size": 18207057
     }
    ],
-   "count": 12
+   "count": 6
   },
   {
    "id": "bridge",
@@ -310,62 +282,41 @@
     "#141a5e",
     "#8f5cff"
    ],
-   "version": "1.2.6",
-   "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/bridge/releases/tag/v1.2.6",
+   "version": "1.2.7",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/bridge/releases/tag/v1.2.7",
    "source": "https://github.com/Vakajank-cy/bridge",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Bridge-Setup-1.2.5.exe",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-Setup-1.2.5.exe",
-     "size": 129473349
+     "name": "Bridge-Setup-1.2.7.exe",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.7/Bridge-Setup-1.2.7.exe",
+     "size": 129577719
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Bridge-1.2.6-portable.exe",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-portable.exe",
-     "size": 77709965
-    },
-    {
-     "os": "mac",
-     "label": "Apple silicon",
-     "name": "Bridge-1.2.6-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-mac-arm64.dmg",
-     "size": 104003657
-    },
-    {
-     "os": "mac",
-     "label": "Intel",
-     "name": "Bridge-1.2.6-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-mac-x64.dmg",
-     "size": 108611949
-    },
-    {
-     "os": "mac",
-     "label": "Older Intel Mac",
-     "name": "Bridge-1.2.6-mac-legacy-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-mac-legacy-x64.dmg",
-     "size": 98748812
+     "name": "Bridge-1.2.7-portable.exe",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.7/Bridge-1.2.7-portable.exe",
+     "size": 77798284
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Bridge-1.2.6-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-linux-x64.AppImage",
-     "size": 113672996
+     "name": "Bridge-1.2.7-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.7/Bridge-1.2.7-linux-x64.AppImage",
+     "size": 113738590
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Bridge-1.2.6-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.6/Bridge-1.2.6-linux-amd64.deb",
-     "size": 77936504
+     "name": "Bridge-1.2.7-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.7/Bridge-1.2.7-linux-amd64.deb",
+     "size": 78013304
     }
    ],
-   "count": 10
+   "count": 0
   },
   {
    "id": "veil",
@@ -455,17 +406,17 @@
     "#2c1206",
     "#ff6b12"
    ],
-   "version": "1.3.2",
-   "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/Islet-WinIsland/releases/tag/v1.3.2",
+   "version": "1.3.3",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/Islet-WinIsland/releases/tag/v1.3.3",
    "source": "https://github.com/Vakajank-cy/Islet-WinIsland",
    "downloads": [
     {
      "os": "windows",
      "label": "App",
      "name": "Islet.exe",
-     "url": "https://github.com/Vakajank-cy/Islet-WinIsland/releases/download/v1.3.2/Islet.exe",
-     "size": 9940992
+     "url": "https://github.com/Vakajank-cy/Islet-WinIsland/releases/download/v1.3.3/Islet.exe",
+     "size": 9960448
     }
    ],
    "count": 1
@@ -484,17 +435,17 @@
     "#5c1c06",
     "#ff8420"
    ],
-   "version": "1.3.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/amber/releases/tag/v1.3.0",
+   "version": "1.3.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/amber/releases/tag/v1.3.1",
    "source": "https://github.com/Vakajank-cy/amber",
    "downloads": [
     {
      "os": "windows",
      "label": "ZIP",
      "name": "Amber-Windows.zip",
-     "url": "https://github.com/Vakajank-cy/amber/releases/download/v1.3.0/Amber-Windows.zip",
-     "size": 3468845
+     "url": "https://github.com/Vakajank-cy/amber/releases/download/v1.3.1/Amber-Windows.zip",
+     "size": 3491982
     }
    ],
    "count": 1
@@ -513,55 +464,55 @@
     "#062d42",
     "#2384ee"
    ],
-   "version": "1.2.0",
-   "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/keeper/releases/tag/v1.2.0",
+   "version": "1.2.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/keeper/releases/tag/v1.2.1",
    "source": "https://github.com/Vakajank-cy/keeper",
    "downloads": [
     {
      "os": "windows",
      "label": "App",
      "name": "Keeper.exe",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper.exe",
-     "size": 7597568
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.1/Keeper.exe",
+     "size": 7658496
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Keeper-1.2.0-mac-arm64.zip",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-mac-arm64.zip",
-     "size": 2956241
+     "name": "Keeper-1.2.1-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.1/Keeper-1.2.1-mac-arm64.zip",
+     "size": 3301625
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Keeper-1.2.0-mac-x64.zip",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-mac-x64.zip",
-     "size": 3154942
+     "name": "Keeper-1.2.1-mac-x64.zip",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.1/Keeper-1.2.1-mac-x64.zip",
+     "size": 3498049
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Keeper-1.2.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-linux-x64.AppImage",
-     "size": 3660280
+     "name": "Keeper-1.2.1-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.1/Keeper-1.2.1-linux-x64.AppImage",
+     "size": 3738104
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Keeper-1.2.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-linux-amd64.deb",
-     "size": 2517960
+     "name": "Keeper-1.2.1-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.1/Keeper-1.2.1-linux-amd64.deb",
+     "size": 2599636
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Keeper-1.2.0-linux-arm64.deb",
-     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.0/Keeper-1.2.0-linux-arm64.deb",
-     "size": 2262960
+     "name": "Keeper-1.2.1-linux-arm64.deb",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.2.1/Keeper-1.2.1-linux-arm64.deb",
+     "size": 2344926
     }
    ],
-   "count": 8
+   "count": 6
   },
   {
    "id": "control-center",
@@ -577,55 +528,55 @@
     "#17153f",
     "#24c8ff"
    ],
-   "version": "1.2.0",
-   "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/control-center/releases/tag/v1.2.0",
+   "version": "1.2.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/control-center/releases/tag/v1.2.1",
    "source": "https://github.com/Vakajank-cy/control-center",
    "downloads": [
     {
      "os": "windows",
      "label": "App",
      "name": "ControlCenter.exe",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/ControlCenter.exe",
-     "size": 7371776
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.1/ControlCenter.exe",
+     "size": 7468544
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Control-Center-1.2.0-mac-arm64.zip",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-mac-arm64.zip",
-     "size": 2999870
+     "name": "Control-Center-1.2.1-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.1/Control-Center-1.2.1-mac-arm64.zip",
+     "size": 3372699
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Control-Center-1.2.0-mac-x64.zip",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-mac-x64.zip",
-     "size": 3201119
+     "name": "Control-Center-1.2.1-mac-x64.zip",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.1/Control-Center-1.2.1-mac-x64.zip",
+     "size": 3572930
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Control-Center-1.2.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-linux-x64.AppImage",
-     "size": 3693048
+     "name": "Control-Center-1.2.1-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.1/Control-Center-1.2.1-linux-x64.AppImage",
+     "size": 3807736
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Control-Center-1.2.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-linux-amd64.deb",
-     "size": 2554682
+     "name": "Control-Center-1.2.1-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.1/Control-Center-1.2.1-linux-amd64.deb",
+     "size": 2664380
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Control-Center-1.2.0-linux-arm64.deb",
-     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.0/Control-Center-1.2.0-linux-arm64.deb",
-     "size": 2297854
+     "name": "Control-Center-1.2.1-linux-arm64.deb",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.2.1/Control-Center-1.2.1-linux-arm64.deb",
+     "size": 2406834
     }
    ],
-   "count": 8
+   "count": 6
   },
   {
    "id": "pigiau",
@@ -644,62 +595,62 @@
     "#b9e62f"
    ],
    "was": "Pigiau",
-   "version": "1.4.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/pigiau/releases/tag/v1.4.0",
+   "version": "1.5.0",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/pigiau/releases/tag/v1.5.0",
    "source": "https://github.com/Vakajank-cy/pigiau",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Pigiau-Setup-1.4.0.exe",
-     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau-Setup-1.4.0.exe",
-     "size": 123237299
+     "name": "Cheaper-Setup-1.5.0.exe",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.5.0/Cheaper-Setup-1.5.0.exe",
+     "size": 123553656
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Pigiau-1.4.0-portable.exe",
-     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau-1.4.0-portable.exe",
-     "size": 74395175
+     "name": "Cheaper-1.5.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.5.0/Cheaper-1.5.0-portable.exe",
+     "size": 74418841
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Pigiau-1.4.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau-1.4.0-mac-arm64.dmg",
-     "size": 98321967
+     "name": "Cheaper-1.5.0-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.5.0/Cheaper-1.5.0-mac-arm64.dmg",
+     "size": 98946711
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Pigiau-1.4.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau-1.4.0-mac-x64.dmg",
-     "size": 102917413
+     "name": "Cheaper-1.5.0-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.5.0/Cheaper-1.5.0-mac-x64.dmg",
+     "size": 103549695
     },
     {
      "os": "android",
      "label": "APK",
-     "name": "Pigiau.apk",
-     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau.apk",
-     "size": 4554314
+     "name": "Cheaper.apk",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.5.0/Cheaper.apk",
+     "size": 5905464
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
-     "name": "Pigiau.ipa",
-     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau.ipa",
-     "size": 634051
+     "name": "Cheaper.ipa",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.5.0/Cheaper.ipa",
+     "size": 1355533
     },
     {
      "os": "web",
      "label": "Open in browser",
-     "name": "Pigiau.html",
-     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau.html",
-     "size": 97884
+     "name": "Cheaper.html",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.5.0/Cheaper.html",
+     "size": 99060
     }
    ],
-   "count": 15
+   "count": 6
   },
   {
    "id": "recall",
@@ -717,62 +668,62 @@
     "#26125c",
     "#ff72b4"
    ],
-   "version": "1.1.0",
-   "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/recall/releases/tag/v1.1.0",
+   "version": "1.1.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/recall/releases/tag/v1.1.1",
    "source": "https://github.com/Vakajank-cy/recall",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Recall-Setup-1.1.0.exe",
-     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.0/Recall-Setup-1.1.0.exe",
-     "size": 123226574
+     "name": "Recall-Setup-1.1.1.exe",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.1/Recall-Setup-1.1.1.exe",
+     "size": 123611844
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Recall-1.1.0-portable.exe",
-     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.0/Recall-1.1.0-portable.exe",
-     "size": 74383468
+     "name": "Recall-1.1.1-portable.exe",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.1/Recall-1.1.1-portable.exe",
+     "size": 74537566
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Recall-1.1.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.0/Recall-1.1.0-mac-arm64.dmg",
-     "size": 98351514
+     "name": "Recall-1.1.1-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.1/Recall-1.1.1-mac-arm64.dmg",
+     "size": 99083063
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Recall-1.1.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.0/Recall-1.1.0-mac-x64.dmg",
-     "size": 102958821
+     "name": "Recall-1.1.1-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.1/Recall-1.1.1-mac-x64.dmg",
+     "size": 103691749
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Recall.apk",
-     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.0/Recall.apk",
-     "size": 4400014
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.1/Recall.apk",
+     "size": 6262112
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "Recall.ipa",
-     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.0/Recall.ipa",
-     "size": 604546
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.1/Recall.ipa",
+     "size": 1507824
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Recall.html",
-     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.0/Recall.html",
-     "size": 75224
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.1/Recall.html",
+     "size": 77444
     }
    ],
-   "count": 20
+   "count": 7
   },
   {
    "id": "room-404",
@@ -791,65 +742,52 @@
     "#8f1540"
    ],
    "was": "404 kambarys",
-   "version": "1.0.3",
-   "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/room-404/releases/tag/v1.0.3",
+   "version": "1.1.0",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/room-404/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/room-404",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "404-kambarys-Setup-1.0.3.exe",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-Setup-1.0.3.exe",
-     "size": 123584045
+     "name": "Room-404-Setup-1.1.0.exe",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.1.0/Room-404-Setup-1.1.0.exe",
+     "size": 123951842
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "404-kambarys-1.0.3-portable.exe",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-1.0.3-portable.exe",
-     "size": 74564647
-    },
-    {
-     "os": "mac",
-     "label": "Apple silicon",
-     "name": "404-kambarys-1.0.3-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-1.0.3-mac-arm64.dmg",
-     "size": 98723918
-    },
-    {
-     "os": "mac",
-     "label": "Intel",
-     "name": "404-kambarys-1.0.3-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-1.0.3-mac-x64.dmg",
-     "size": 103325034
+     "name": "Room-404-1.1.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.1.0/Room-404-1.1.0-portable.exe",
+     "size": 74823825
     },
     {
      "os": "android",
      "label": "APK",
-     "name": "404-kambarys-app.apk",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.apk",
-     "size": 4951514
+     "name": "Room-404.apk",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.1.0/Room-404.apk",
+     "size": 6522293
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
-     "name": "404-kambarys-app.ipa",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.ipa",
-     "size": 1050921
+     "name": "Room-404.ipa",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.1.0/Room-404.ipa",
+     "size": 1854812
     },
     {
      "os": "web",
      "label": "Open in browser",
-     "name": "404-kambarys.html",
-     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys.html",
-     "size": 1205976
+     "name": "Room-404.html",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.1.0/Room-404.html",
+     "size": 1205960
     }
    ],
-   "count": 12
+   "count": 4
   },
   {
    "id": "europos-keliai",
+   "skip": "^EuroposKeliai-",
    "repo": "europos-keliai",
    "name": "Roads of Europe",
    "category": "games",
@@ -870,48 +808,41 @@
     "#2a1a00"
    ],
    "was": "Europos Keliai",
-   "version": "9.3.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/europos-keliai/releases/tag/v9.3.0",
+   "version": "9.4.0",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/europos-keliai/releases/tag/v9.4.0",
    "source": "https://github.com/Vakajank-cy/europos-keliai",
    "downloads": [
     {
      "os": "windows",
      "label": "ZIP",
-     "name": "EuroposKeliai-Windows.zip",
-     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.3.0/EuroposKeliai-Windows.zip",
-     "size": 34215487
+     "name": "RoadsOfEurope-Windows.zip",
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.4.0/RoadsOfEurope-Windows.zip",
+     "size": 34382795
     },
     {
      "os": "mac",
      "label": "App",
-     "name": "EuroposKeliai-Mac.zip",
-     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.3.0/EuroposKeliai-Mac.zip",
-     "size": 59282825
+     "name": "RoadsOfEurope-Mac.zip",
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.4.0/RoadsOfEurope-Mac.zip",
+     "size": 59847475
     },
     {
      "os": "linux",
      "label": "Archive",
-     "name": "EuroposKeliai-Linux.zip",
-     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.3.0/EuroposKeliai-Linux.zip",
-     "size": 26811331
+     "name": "RoadsOfEurope-Linux.zip",
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.4.0/RoadsOfEurope-Linux.zip",
+     "size": 26978325
     },
     {
      "os": "android",
      "label": "APK",
-     "name": "EuroposKeliai-Android.apk",
-     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.3.0/EuroposKeliai-Android.apk",
-     "size": 28054346
-    },
-    {
-     "os": "ios",
-     "label": "IPA (sideload)",
-     "name": "EuroposKeliai-iPhone.ipa",
-     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.3.0/EuroposKeliai-iPhone.ipa",
-     "size": 24909848
+     "name": "RoadsOfEurope-Android.apk",
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.4.0/RoadsOfEurope-Android.apk",
+     "size": 28504906
     }
    ],
-   "count": 10
+   "count": 6
   },
   {
    "id": "drasiai",
@@ -930,62 +861,55 @@
     "#ff9040"
    ],
    "was": "Drąsiai",
-   "version": "1.2.2",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/drasiai/releases/tag/v1.2.2",
+   "version": "1.3.0",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/drasiai/releases/tag/v1.3.0",
    "source": "https://github.com/Vakajank-cy/drasiai",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Drasiai-Setup-1.2.2.exe",
-     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.2.2/Drasiai-Setup-1.2.2.exe",
-     "size": 123251763
+     "name": "Dare-You-Setup-1.3.0.exe",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.3.0/Dare-You-Setup-1.3.0.exe",
+     "size": 123705191
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Drasiai-1.2.2-portable.exe",
-     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.2.2/Drasiai-1.2.2-portable.exe",
-     "size": 74286047
+     "name": "Dare-You-1.3.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.3.0/Dare-You-1.3.0-portable.exe",
+     "size": 74472458
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Drasiai-1.2.2-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.2.2/Drasiai-1.2.2-mac-arm64.dmg",
-     "size": 98396356
+     "name": "Dare-You-1.3.0-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.3.0/Dare-You-1.3.0-mac-arm64.dmg",
+     "size": 99218706
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Drasiai-1.2.2-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.2.2/Drasiai-1.2.2-mac-x64.dmg",
-     "size": 102998894
+     "name": "Dare-You-1.3.0-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.3.0/Dare-You-1.3.0-mac-x64.dmg",
+     "size": 103827167
     },
     {
      "os": "android",
      "label": "APK",
-     "name": "Drasiai.apk",
-     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.2.2/Drasiai.apk",
-     "size": 4463351
-    },
-    {
-     "os": "ios",
-     "label": "IPA (sideload)",
-     "name": "Drasiai.ipa",
-     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.2.2/Drasiai.ipa",
-     "size": 616429
+     "name": "Dare-You.apk",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.3.0/Dare-You.apk",
+     "size": 6374436
     },
     {
      "os": "web",
      "label": "Open in browser",
-     "name": "Drasiai.html",
-     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.2.2/Drasiai.html",
-     "size": 52801
+     "name": "Dare-You.html",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.3.0/Dare-You.html",
+     "size": 54080
     }
    ],
-   "count": 15
+   "count": 1
   },
   {
    "id": "10fm",
@@ -1034,31 +958,31 @@
      "label": "AppImage",
      "name": "10FM-1.0.1-linux-x64.AppImage",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-linux-x64.AppImage",
-     "size": 108294138
+     "size": 108363841
     },
     {
      "os": "linux",
      "label": ".deb",
      "name": "10FM-1.0.1-linux-amd64.deb",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM-1.0.1-linux-amd64.deb",
-     "size": 75017604
+     "size": 75084896
     },
     {
      "os": "android",
      "label": "APK",
      "name": "10FM.apk",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.apk",
-     "size": 4716548
+     "size": 6305278
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "10FM.ipa",
      "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.ipa",
-     "size": 865154
+     "size": 1612995
     }
    ],
-   "count": 3
+   "count": 0
   },
   {
    "id": "10-app",
@@ -1076,69 +1000,20 @@
     "#1d1454",
     "#3f90ff"
    ],
-   "version": "1.3.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/10-app/releases/tag/v1.3.0",
+   "version": "1.3.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/10-app/releases/tag/v1.3.1",
    "source": "https://github.com/Vakajank-cy/10-app",
    "downloads": [
-    {
-     "os": "windows",
-     "label": "Installer",
-     "name": "10-Setup-1.3.0.exe",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.0/10-Setup-1.3.0.exe",
-     "size": 123645826
-    },
-    {
-     "os": "windows",
-     "label": "Portable",
-     "name": "10-1.3.0-portable.exe",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.0/10-1.3.0-portable.exe",
-     "size": 74498370
-    },
-    {
-     "os": "mac",
-     "label": "Apple silicon",
-     "name": "10-1.3.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.0/10-1.3.0-mac-arm64.dmg",
-     "size": 98897994
-    },
-    {
-     "os": "mac",
-     "label": "Intel",
-     "name": "10-1.3.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.0/10-1.3.0-mac-x64.dmg",
-     "size": 103518105
-    },
-    {
-     "os": "linux",
-     "label": "AppImage",
-     "name": "10-1.3.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.0/10-1.3.0-linux-x64.AppImage",
-     "size": 108421280
-    },
-    {
-     "os": "linux",
-     "label": ".deb",
-     "name": "10-1.3.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.0/10-1.3.0-linux-amd64.deb",
-     "size": 75121246
-    },
     {
      "os": "android",
      "label": "APK",
      "name": "10.apk",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.0/10.apk",
-     "size": 9894642
-    },
-    {
-     "os": "ios",
-     "label": "IPA (sideload)",
-     "name": "10.ipa",
-     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.0/10.ipa",
-     "size": 534646
+     "url": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.1/10.apk",
+     "size": 9997210
     }
    ],
-   "count": 10
+   "count": 1
   },
   {
    "id": "lithuaniatv",
@@ -1156,76 +1031,62 @@
     "#0a3d2b",
     "#dd3a45"
    ],
-   "version": "1.3.0",
-   "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/LithuaniaTV/releases/tag/v1.3.0",
+   "version": "1.3.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/LithuaniaTV/releases/tag/v1.3.1",
    "source": "https://github.com/Vakajank-cy/LithuaniaTV",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "LithuaniaTV-Setup-1.3.0.exe",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV-Setup-1.3.0.exe",
-     "size": 123407699
+     "name": "LithuaniaTV-Setup-1.3.1.exe",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.1/LithuaniaTV-Setup-1.3.1.exe",
+     "size": 123594223
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "LithuaniaTV-1.3.0-portable.exe",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV-1.3.0-portable.exe",
-     "size": 74462988
-    },
-    {
-     "os": "mac",
-     "label": "Apple silicon",
-     "name": "LithuaniaTV-1.3.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV-1.3.0-mac-arm64.dmg",
-     "size": 98686004
-    },
-    {
-     "os": "mac",
-     "label": "Intel",
-     "name": "LithuaniaTV-1.3.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV-1.3.0-mac-x64.dmg",
-     "size": 103308541
+     "name": "LithuaniaTV-1.3.1-portable.exe",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.1/LithuaniaTV-1.3.1-portable.exe",
+     "size": 74517105
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "LithuaniaTV-1.3.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV-1.3.0-linux-x64.AppImage",
-     "size": 108216165
+     "name": "LithuaniaTV-1.3.1-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.1/LithuaniaTV-1.3.1-linux-x64.AppImage",
+     "size": 108326944
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "LithuaniaTV-1.3.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV-1.3.0-linux-amd64.deb",
-     "size": 74969278
+     "name": "LithuaniaTV-1.3.1-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.1/LithuaniaTV-1.3.1-linux-amd64.deb",
+     "size": 75093140
     },
     {
      "os": "android",
      "label": "APK",
      "name": "LithuaniaTV.apk",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV.apk",
-     "size": 4631552
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.1/LithuaniaTV.apk",
+     "size": 6192553
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
      "name": "LithuaniaTV.ipa",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV.ipa",
-     "size": 743863
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.1/LithuaniaTV.ipa",
+     "size": 1435168
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "LithuaniaTV.html",
-     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV.html",
-     "size": 26143
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.1/LithuaniaTV.html",
+     "size": 27005
     }
    ],
-   "count": 14
+   "count": 4
   },
   {
    "id": "wave",
@@ -1243,76 +1104,55 @@
     "#0f1c58",
     "#8460ff"
    ],
-   "version": "1.3.0",
-   "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/Wave/releases/tag/v1.3.0",
+   "version": "1.3.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/Wave/releases/tag/v1.3.1",
    "source": "https://github.com/Vakajank-cy/Wave",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Wave-Setup-1.3.0.exe",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave-Setup-1.3.0.exe",
-     "size": 123412525
+     "name": "Wave-Setup-1.3.1.exe",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.1/Wave-Setup-1.3.1.exe",
+     "size": 123622828
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Wave-1.3.0-portable.exe",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave-1.3.0-portable.exe",
-     "size": 74248954
-    },
-    {
-     "os": "mac",
-     "label": "Apple silicon",
-     "name": "Wave-1.3.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave-1.3.0-mac-arm64.dmg",
-     "size": 98712582
-    },
-    {
-     "os": "mac",
-     "label": "Intel",
-     "name": "Wave-1.3.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave-1.3.0-mac-x64.dmg",
-     "size": 103314314
+     "name": "Wave-1.3.1-portable.exe",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.1/Wave-1.3.1-portable.exe",
+     "size": 74325641
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Wave-1.3.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave-1.3.0-linux-x64.AppImage",
-     "size": 108216148
+     "name": "Wave-1.3.1-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.1/Wave-1.3.1-linux-x64.AppImage",
+     "size": 108339126
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Wave-1.3.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave-1.3.0-linux-amd64.deb",
-     "size": 74963250
+     "name": "Wave-1.3.1-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.1/Wave-1.3.1-linux-amd64.deb",
+     "size": 75063818
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Wave.apk",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave.apk",
-     "size": 4581729
-    },
-    {
-     "os": "ios",
-     "label": "IPA (sideload)",
-     "name": "Wave.ipa",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave.ipa",
-     "size": 791463
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.1/Wave.apk",
+     "size": 6238756
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Wave.html",
-     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave.html",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.1/Wave.html",
      "size": 17185
     }
    ],
-   "count": 12
+   "count": 4
   },
   {
    "id": "depeche-mode-radio",
@@ -1329,76 +1169,69 @@
     "#0c0c11",
     "#a32434"
    ],
-   "version": "1.3.0",
-   "date": "2026-12-19",
-   "release": "https://github.com/Vakajank-cy/Depechemoderadio/releases/tag/v1.3.0",
+   "version": "1.3.1",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/Depechemoderadio/releases/tag/v1.3.1",
    "source": "https://github.com/Vakajank-cy/Depechemoderadio",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Depeche-Mode-Radio-Setup-1.3.0.exe",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio-Setup-1.3.0.exe",
-     "size": 123419045
+     "name": "Depeche-Mode-Radio-Setup-1.3.1.exe",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.1/Depeche-Mode-Radio-Setup-1.3.1.exe",
+     "size": 123685562
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Depeche-Mode-Radio-1.3.0-portable.exe",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio-1.3.0-portable.exe",
-     "size": 74391005
+     "name": "Depeche-Mode-Radio-1.3.1-portable.exe",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.1/Depeche-Mode-Radio-1.3.1-portable.exe",
+     "size": 74504744
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Depeche-Mode-Radio-1.3.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio-1.3.0-mac-arm64.dmg",
-     "size": 98684691
+     "name": "Depeche-Mode-Radio-1.3.1-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.1/Depeche-Mode-Radio-1.3.1-mac-arm64.dmg",
+     "size": 99354870
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Depeche-Mode-Radio-1.3.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio-1.3.0-mac-x64.dmg",
-     "size": 103289093
+     "name": "Depeche-Mode-Radio-1.3.1-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.1/Depeche-Mode-Radio-1.3.1-mac-x64.dmg",
+     "size": 103958245
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Depeche-Mode-Radio-1.3.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio-1.3.0-linux-x64.AppImage",
-     "size": 108228485
+     "name": "Depeche-Mode-Radio-1.3.1-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.1/Depeche-Mode-Radio-1.3.1-linux-x64.AppImage",
+     "size": 108425255
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Depeche-Mode-Radio-1.3.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio-1.3.0-linux-amd64.deb",
-     "size": 74960992
+     "name": "Depeche-Mode-Radio-1.3.1-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.1/Depeche-Mode-Radio-1.3.1-linux-amd64.deb",
+     "size": 75167532
     },
     {
      "os": "android",
      "label": "APK",
      "name": "Depeche-Mode-Radio.apk",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio.apk",
-     "size": 4571241
-    },
-    {
-     "os": "ios",
-     "label": "IPA (sideload)",
-     "name": "Depeche-Mode-Radio.ipa",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio.ipa",
-     "size": 785732
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.1/Depeche-Mode-Radio.apk",
+     "size": 6163875
     },
     {
      "os": "web",
      "label": "Open in browser",
      "name": "Depeche-Mode-Radio.html",
-     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio.html",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.1/Depeche-Mode-Radio.html",
      "size": 217623
     }
    ],
-   "count": 13
+   "count": 4
   },
   {
    "id": "kibimas",
@@ -1416,79 +1249,59 @@
     "#1fd1ab"
    ],
    "was": "Kibimas",
-   "version": "1.0.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/kibimas/releases/tag/v1.0.0",
+   "version": "1.1.0",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/kibimas/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/kibimas",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Kibimas-Setup-1.0.0.exe",
-     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas-Setup-1.0.0.exe",
-     "size": 123238725
+     "name": "FishBite-Setup-1.1.0.exe",
+     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.1.0/FishBite-Setup-1.1.0.exe",
+     "size": 123745192
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Kibimas-1.0.0-portable.exe",
-     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas-1.0.0-portable.exe",
-     "size": 74374642
-    },
-    {
-     "os": "mac",
-     "label": "Apple silicon",
-     "name": "Kibimas-1.0.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas-1.0.0-mac-arm64.dmg",
-     "size": 98361153
-    },
-    {
-     "os": "mac",
-     "label": "Intel",
-     "name": "Kibimas-1.0.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas-1.0.0-mac-x64.dmg",
-     "size": 102975050
+     "name": "FishBite-1.1.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.1.0/FishBite-1.1.0-portable.exe",
+     "size": 74564199
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Kibimas-1.0.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas-1.0.0-linux-x64.AppImage",
-     "size": 108097316
+     "name": "FishBite-1.1.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.1.0/FishBite-1.1.0-linux-x64.AppImage",
+     "size": 108453997
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Kibimas-1.0.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas-1.0.0-linux-amd64.deb",
-     "size": 74817670
+     "name": "FishBite-1.1.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.1.0/FishBite-1.1.0-linux-amd64.deb",
+     "size": 75065954
     },
     {
      "os": "android",
      "label": "APK",
-     "name": "Kibimas.apk",
-     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas.apk",
-     "size": 4558112
-    },
-    {
-     "os": "ios",
-     "label": "IPA (sideload)",
-     "name": "Kibimas.ipa",
-     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas.ipa",
-     "size": 637543
+     "name": "FishBite.apk",
+     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.1.0/FishBite.apk",
+     "size": 6320255
     },
     {
      "os": "web",
      "label": "Open in browser",
-     "name": "Kibimas.html",
-     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas.html",
-     "size": 254863
+     "name": "FishBite.html",
+     "url": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.1.0/FishBite.html",
+     "size": 255908
     }
    ],
-   "count": 17
+   "count": 6
   },
   {
    "id": "mynk",
+   "skip": "server",
    "repo": "mynk",
    "name": "Pedal",
    "category": "life",
@@ -1503,83 +1316,62 @@
     "#16bfb0"
    ],
    "was": "Mynk",
-   "version": "1.0.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/mynk/releases/tag/v1.0.0",
+   "version": "1.1.0",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/mynk/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/mynk",
    "downloads": [
     {
      "os": "windows",
      "label": "Installer",
-     "name": "Mynk-Setup-1.0.0.exe",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk-Setup-1.0.0.exe",
-     "size": 123404829
-    },
-    {
-     "os": "windows",
-     "label": "App",
-     "name": "MynkServer-windows-amd64.exe",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/MynkServer-windows-amd64.exe",
-     "size": 5422592
+     "name": "Pedal-Setup-1.1.0.exe",
+     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal-Setup-1.1.0.exe",
+     "size": 123752946
     },
     {
      "os": "windows",
      "label": "Portable",
-     "name": "Mynk-1.0.0-portable.exe",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk-1.0.0-portable.exe",
-     "size": 74484624
-    },
-    {
-     "os": "mac",
-     "label": "Apple silicon",
-     "name": "Mynk-1.0.0-mac-arm64.dmg",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk-1.0.0-mac-arm64.dmg",
-     "size": 98736488
-    },
-    {
-     "os": "mac",
-     "label": "Intel",
-     "name": "Mynk-1.0.0-mac-x64.dmg",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk-1.0.0-mac-x64.dmg",
-     "size": 103340187
+     "name": "Pedal-1.1.0-portable.exe",
+     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal-1.1.0-portable.exe",
+     "size": 74621520
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Mynk-1.0.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk-1.0.0-linux-x64.AppImage",
-     "size": 108195705
+     "name": "Pedal-1.1.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal-1.1.0-linux-x64.AppImage",
+     "size": 108458098
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Mynk-1.0.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk-1.0.0-linux-amd64.deb",
-     "size": 74923282
+     "name": "Pedal-1.1.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal-1.1.0-linux-amd64.deb",
+     "size": 75210880
     },
     {
      "os": "android",
      "label": "APK",
-     "name": "Mynk.apk",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk.apk",
-     "size": 4963374
+     "name": "Pedal.apk",
+     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal.apk",
+     "size": 6247219
     },
     {
      "os": "ios",
      "label": "IPA (sideload)",
-     "name": "Mynk.ipa",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk.ipa",
-     "size": 862365
+     "name": "Pedal.ipa",
+     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal.ipa",
+     "size": 1662763
     },
     {
      "os": "web",
      "label": "Open in browser",
-     "name": "Mynk.html",
-     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk.html",
-     "size": 218164
+     "name": "Pedal.html",
+     "url": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal.html",
+     "size": 218176
     }
    ],
-   "count": 17
+   "count": 9
   },
   {
    "id": "pulsas",
@@ -1624,10 +1416,11 @@
      "size": 51249
     }
    ],
-   "count": 7
+   "count": 11
   },
   {
    "id": "servisas",
+   "skip": "^Servisas\\.exe$",
    "repo": "servisas",
    "name": "FixKit",
    "category": "tools",
@@ -1641,58 +1434,59 @@
     "#ffad42"
    ],
    "was": "Servisas",
-   "version": "1.0.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/servisas/releases/tag/v1.0.0",
+   "version": "1.1.0",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/servisas/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/servisas",
    "downloads": [
     {
      "os": "windows",
      "label": "App",
-     "name": "Servisas.exe",
-     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.0.0/Servisas.exe",
-     "size": 7749120
+     "name": "FixKit.exe",
+     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.1.0/FixKit.exe",
+     "size": 7782912
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Servisas-1.0.0-mac-arm64.zip",
-     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.0.0/Servisas-1.0.0-mac-arm64.zip",
-     "size": 3004521
+     "name": "FixKit-1.1.0-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.1.0/FixKit-1.1.0-mac-arm64.zip",
+     "size": 3368280
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Servisas-1.0.0-mac-x64.zip",
-     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.0.0/Servisas-1.0.0-mac-x64.zip",
-     "size": 3205028
+     "name": "FixKit-1.1.0-mac-x64.zip",
+     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.1.0/FixKit-1.1.0-mac-x64.zip",
+     "size": 3569912
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Servisas-1.0.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.0.0/Servisas-1.0.0-linux-x64.AppImage",
-     "size": 3742200
+     "name": "FixKit-1.1.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.1.0/FixKit-1.1.0-linux-x64.AppImage",
+     "size": 3787256
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Servisas-1.0.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.0.0/Servisas-1.0.0-linux-amd64.deb",
-     "size": 2602618
+     "name": "FixKit-1.1.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.1.0/FixKit-1.1.0-linux-amd64.deb",
+     "size": 2651354
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Servisas-1.0.0-linux-arm64.deb",
-     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.0.0/Servisas-1.0.0-linux-arm64.deb",
-     "size": 2344144
+     "name": "FixKit-1.1.0-linux-arm64.deb",
+     "url": "https://github.com/Vakajank-cy/servisas/releases/download/v1.1.0/FixKit-1.1.0-linux-arm64.deb",
+     "size": 2392822
     }
    ],
-   "count": 9
+   "count": 1
   },
   {
    "id": "pakas",
+   "skip": "^Pakas\\.exe$",
    "repo": "pakas",
    "name": "Zipbox",
    "category": "tools",
@@ -1706,55 +1500,55 @@
     "#ff68a8"
    ],
    "was": "Pakas",
-   "version": "1.0.0",
-   "date": "2026-12-20",
-   "release": "https://github.com/Vakajank-cy/pakas/releases/tag/v1.0.0",
+   "version": "1.1.0",
+   "date": "2026-12-23",
+   "release": "https://github.com/Vakajank-cy/pakas/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/pakas",
    "downloads": [
     {
      "os": "windows",
      "label": "App",
-     "name": "Pakas.exe",
-     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.0.0/Pakas.exe",
-     "size": 9907712
+     "name": "Zipbox.exe",
+     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.1.0/Zipbox.exe",
+     "size": 9977344
     },
     {
      "os": "mac",
      "label": "Apple silicon",
-     "name": "Pakas-1.0.0-mac-arm64.zip",
-     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.0.0/Pakas-1.0.0-mac-arm64.zip",
-     "size": 3751323
+     "name": "Zipbox-1.1.0-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.1.0/Zipbox-1.1.0-mac-arm64.zip",
+     "size": 4237022
     },
     {
      "os": "mac",
      "label": "Intel",
-     "name": "Pakas-1.0.0-mac-x64.zip",
-     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.0.0/Pakas-1.0.0-mac-x64.zip",
-     "size": 4045244
+     "name": "Zipbox-1.1.0-mac-x64.zip",
+     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.1.0/Zipbox-1.1.0-mac-x64.zip",
+     "size": 4528974
     },
     {
      "os": "linux",
      "label": "AppImage",
-     "name": "Pakas-1.0.0-linux-x64.AppImage",
-     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.0.0/Pakas-1.0.0-linux-x64.AppImage",
-     "size": 4577784
+     "name": "Zipbox-1.1.0-linux-x64.AppImage",
+     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.1.0/Zipbox-1.1.0-linux-x64.AppImage",
+     "size": 4676088
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Pakas-1.0.0-linux-amd64.deb",
-     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.0.0/Pakas-1.0.0-linux-amd64.deb",
-     "size": 3352906
+     "name": "Zipbox-1.1.0-linux-amd64.deb",
+     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.1.0/Zipbox-1.1.0-linux-amd64.deb",
+     "size": 3449508
     },
     {
      "os": "linux",
      "label": ".deb",
-     "name": "Pakas-1.0.0-linux-arm64.deb",
-     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.0.0/Pakas-1.0.0-linux-arm64.deb",
-     "size": 2997730
+     "name": "Zipbox-1.1.0-linux-arm64.deb",
+     "url": "https://github.com/Vakajank-cy/pakas/releases/download/v1.1.0/Zipbox-1.1.0-linux-arm64.deb",
+     "size": 3093092
     }
    ],
-   "count": 7
+   "count": 6
   }
  ]
 }

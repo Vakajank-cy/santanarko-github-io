@@ -8,33 +8,6 @@
  "description": "Free, open-source apps by Vakaris Jonas Jankauskas. Updates appear here automatically.",
  "apps": [
   {
-   "name": "Nova Studio",
-   "bundleIdentifier": "com.vakaris.novastudio",
-   "developerName": "Vakaris Jonas Jankauskas",
-   "subtitle": "Build apps for iPhone, Android, Windows, Linux, Mac and the web, by writing code or dragging blocks.",
-   "localizedDescription": "Build apps for iPhone, Android, Windows, Linux, Mac and the web, by writing code or dragging blocks.",
-   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/nova-studio.png",
-   "tintColor": "#7c5cff",
-   "screenshotURLs": [
-    "https://vakajank-cy.github.io/vakajank-cy-github-io/assets/nova-studio.jpg"
-   ],
-   "category": "developer",
-   "versions": [
-    {
-     "version": "1.4.0",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.4.0/Nova-Studio.ipa",
-     "size": 3897857,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Nova Studio 1.4.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
    "name": "Prism",
    "bundleIdentifier": "com.vakajank.prism",
    "developerName": "Vakaris Jonas Jankauskas",
@@ -46,39 +19,12 @@
    "category": "photo-video",
    "versions": [
     {
-     "version": "1.2.0",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.0/Prism.ipa",
-     "size": 1408415,
+     "version": "1.2.1",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/prism/releases/download/v1.2.1/Prism.ipa",
+     "size": 2901163,
      "minOSVersion": "15.0",
-     "localizedDescription": "Prism 1.2.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "Frameline",
-   "bundleIdentifier": "com.vakajank.frameline",
-   "developerName": "Vakaris Jonas Jankauskas",
-   "subtitle": "A video editor: timeline, cuts, titles, music and MP4 export. No watermark.",
-   "localizedDescription": "A video editor: timeline, cuts, titles, music and MP4 export. No watermark.",
-   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/frameline.png",
-   "tintColor": "#ff9f0a",
-   "screenshotURLs": [
-    "https://raw.githubusercontent.com/Vakajank-cy/frameline/main/docs/screenshot.png"
-   ],
-   "category": "photo-video",
-   "versions": [
-    {
-     "version": "1.2.0",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/frameline/releases/download/v1.2.0/Frameline.ipa",
-     "size": 10960769,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Frameline 1.2.0"
+     "localizedDescription": "Prism 1.2.1"
     }
    ],
    "appPermissions": {
@@ -125,12 +71,12 @@
    "category": "lifestyle",
    "versions": [
     {
-     "version": "1.4.0",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.4.0/Pigiau.ipa",
-     "size": 634051,
+     "version": "1.5.0",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.5.0/Cheaper.ipa",
+     "size": 1355533,
      "minOSVersion": "15.0",
-     "localizedDescription": "Cheaper 1.4.0"
+     "localizedDescription": "Cheaper 1.5.0"
     }
    ],
    "appPermissions": {
@@ -152,12 +98,12 @@
    "category": "lifestyle",
    "versions": [
     {
-     "version": "1.1.0",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.0/Recall.ipa",
-     "size": 604546,
+     "version": "1.1.1",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/recall/releases/download/v1.1.1/Recall.ipa",
+     "size": 1507824,
      "minOSVersion": "15.0",
-     "localizedDescription": "Recall 1.1.0"
+     "localizedDescription": "Recall 1.1.1"
     }
    ],
    "appPermissions": {
@@ -179,64 +125,12 @@
    "category": "lifestyle",
    "versions": [
     {
-     "version": "1.0.3",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.3/404-kambarys-app.ipa",
-     "size": 1050921,
+     "version": "1.1.0",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/room-404/releases/download/v1.1.0/Room-404.ipa",
+     "size": 1854812,
      "minOSVersion": "15.0",
-     "localizedDescription": "Room 404 1.0.3"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "Roads of Europe",
-   "bundleIdentifier": "com.vakajank.europoskeliai",
-   "developerName": "Vakaris Jonas Jankauskas",
-   "subtitle": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
-   "localizedDescription": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
-   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/europos-keliai.png",
-   "tintColor": "#0a84ff",
-   "screenshotURLs": [
-    "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png"
-   ],
-   "category": "games",
-   "versions": [
-    {
-     "version": "9.3.0",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.3.0/EuroposKeliai-iPhone.ipa",
-     "size": 24909848,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Roads of Europe 9.3.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "Dare You",
-   "bundleIdentifier": "com.vakajank.drasiai",
-   "developerName": "Vakaris Jonas Jankauskas",
-   "subtitle": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
-   "localizedDescription": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
-   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/drasiai.png",
-   "tintColor": "#ff4f8b",
-   "screenshotURLs": [],
-   "category": "games",
-   "versions": [
-    {
-     "version": "1.2.2",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.2.2/Drasiai.ipa",
-     "size": 616429,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Dare You 1.2.2"
+     "localizedDescription": "Room 404 1.1.0"
     }
    ],
    "appPermissions": {
@@ -261,34 +155,9 @@
      "version": "1.0.1",
      "date": "2026-12-13",
      "downloadURL": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.ipa",
-     "size": 865154,
+     "size": 1612995,
      "minOSVersion": "15.0",
      "localizedDescription": "10 FM 1.0.1"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "10",
-   "bundleIdentifier": "lt.vakaris.ten",
-   "developerName": "Vakaris Jonas Jankauskas",
-   "subtitle": "10 FM radio, 10 TV and Control Center in one phone app that saves your mobile data.",
-   "localizedDescription": "10 FM radio, 10 TV and Control Center in one phone app that saves your mobile data.",
-   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/10-app.png",
-   "tintColor": "#ff375f",
-   "screenshotURLs": [],
-   "category": "entertainment",
-   "versions": [
-    {
-     "version": "1.3.0",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/10-app/releases/download/v1.3.0/10.ipa",
-     "size": 534646,
-     "minOSVersion": "15.0",
-     "localizedDescription": "10 1.3.0"
     }
    ],
    "appPermissions": {
@@ -310,89 +179,12 @@
    "category": "entertainment",
    "versions": [
     {
-     "version": "1.3.0",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.0/LithuaniaTV.ipa",
-     "size": 743863,
+     "version": "1.3.1",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.3.1/LithuaniaTV.ipa",
+     "size": 1435168,
      "minOSVersion": "15.0",
-     "localizedDescription": "LithuaniaTV 1.3.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "Wave",
-   "bundleIdentifier": "com.vakajank.wave",
-   "developerName": "Vakaris Jonas Jankauskas",
-   "subtitle": "A simple music player in your browser. Your songs stay on your device.",
-   "localizedDescription": "A simple music player in your browser. Your songs stay on your device.",
-   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/wave.png",
-   "tintColor": "#5e5ce6",
-   "screenshotURLs": [
-    "https://vakajank-cy.github.io/vakajank-cy-github-io/assets/wave.jpg"
-   ],
-   "category": "entertainment",
-   "versions": [
-    {
-     "version": "1.3.0",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/Wave/releases/download/v1.3.0/Wave.ipa",
-     "size": 791463,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Wave 1.3.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "Depeche Mode Radio",
-   "bundleIdentifier": "com.vakajank.dmradio",
-   "developerName": "Vakaris Jonas Jankauskas",
-   "subtitle": "Non-stop Depeche Mode radio in your browser, with every studio album.",
-   "localizedDescription": "Non-stop Depeche Mode radio in your browser, with every studio album.",
-   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/depeche-mode-radio.png",
-   "tintColor": "#636366",
-   "screenshotURLs": [],
-   "category": "entertainment",
-   "versions": [
-    {
-     "version": "1.3.0",
-     "date": "2026-12-19",
-     "downloadURL": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.3.0/Depeche-Mode-Radio.ipa",
-     "size": 785732,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Depeche Mode Radio 1.3.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "FishBite",
-   "bundleIdentifier": "lt.vakaris.kibimas",
-   "developerName": "Vakaris Jonas Jankauskas",
-   "subtitle": "Fishing app: bite forecast, weather, fishing spots on a map and your catch diary.",
-   "localizedDescription": "Fishing app: bite forecast, weather, fishing spots on a map and your catch diary.",
-   "iconURL": "https://vakajank-cy.github.io/vakajank-cy-github-io/store/icons/kibimas.png",
-   "tintColor": "#0a84ff",
-   "screenshotURLs": [],
-   "category": "lifestyle",
-   "versions": [
-    {
-     "version": "1.0.0",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/kibimas/releases/download/v1.0.0/Kibimas.ipa",
-     "size": 637543,
-     "minOSVersion": "15.0",
-     "localizedDescription": "FishBite 1.0.0"
+     "localizedDescription": "LithuaniaTV 1.3.1"
     }
    ],
    "appPermissions": {
@@ -412,12 +204,12 @@
    "category": "lifestyle",
    "versions": [
     {
-     "version": "1.0.0",
-     "date": "2026-12-20",
-     "downloadURL": "https://github.com/Vakajank-cy/mynk/releases/download/v1.0.0/Mynk.ipa",
-     "size": 862365,
+     "version": "1.1.0",
+     "date": "2026-12-23",
+     "downloadURL": "https://github.com/Vakajank-cy/mynk/releases/download/v1.1.0/Pedal.ipa",
+     "size": 1662763,
      "minOSVersion": "15.0",
-     "localizedDescription": "Pedal 1.0.0"
+     "localizedDescription": "Pedal 1.1.0"
     }
    ],
    "appPermissions": {
