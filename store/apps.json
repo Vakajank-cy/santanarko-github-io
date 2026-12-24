@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:00:27.287Z",
+ "updated": "2026-12-24T18:45:53.835Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -176,7 +176,7 @@
      "size": 4928308
     }
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "prism",
@@ -330,7 +330,7 @@
      "size": 12069265
     }
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "bridge",
@@ -815,7 +815,7 @@
      "size": 99060
     }
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "recall",
@@ -901,7 +901,7 @@
      "size": 77444
     }
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "room-404",
@@ -1068,7 +1068,7 @@
      "size": 25227305
     }
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "drasiai",
@@ -1429,7 +1429,7 @@
      "size": 27005
     }
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "wave",
@@ -1524,7 +1524,7 @@
      "size": 17185
     }
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "depeche-mode-radio",
@@ -1902,7 +1902,7 @@
      "size": 51802
     }
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "servisas",
