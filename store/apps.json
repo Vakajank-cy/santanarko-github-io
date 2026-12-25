@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:14:35.673Z",
+ "updated": "2026-12-25T14:19:04.029Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -2056,6 +2056,156 @@
     }
    ],
    "count": 6
+  },
+  {
+   "id": "party-quiz",
+   "repo": "party-quiz",
+   "name": "Party Quiz",
+   "category": "games",
+   "accent": "#ff4f6d",
+   "en": "A quiz on your TV: everyone in the room answers on their own phone.",
+   "lt": "Viktorina per televizorių: visi kambaryje atsakinėja savo telefonais.",
+   "ru": "Викторина на телевизоре: все в комнате отвечают со своих телефонов.",
+   "tile": [
+    "#ff7d92",
+    "#560a2e",
+    "#ffb52e"
+   ],
+   "slug": "party-quiz",
+   "shots": [
+    [
+     "shots/party-quiz/1.webp",
+     1440,
+     810
+    ],
+    [
+     "shots/party-quiz/2.webp",
+     1440,
+     810
+    ]
+   ],
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/party-quiz/releases",
+   "source": "https://github.com/Vakajank-cy/party-quiz",
+   "downloads": []
+  },
+  {
+   "id": "code-quest",
+   "repo": "code-quest",
+   "name": "Code Quest",
+   "category": "games",
+   "accent": "#e8623c",
+   "en": "Learn programming: guide a rover across a red planet with real JavaScript.",
+   "lt": "Mokykis programuoti: valdyk roverį raudonoje planetoje tikru JavaScript kodu.",
+   "ru": "Учись программировать: веди ровер по красной планете настоящим кодом на JavaScript.",
+   "tile": [
+    "#ff9a5c",
+    "#4a1433",
+    "#46d9b4"
+   ],
+   "slug": "code-quest",
+   "shots": [
+    [
+     "shots/code-quest/1.webp",
+     1440,
+     900
+    ]
+   ],
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/code-quest/releases",
+   "source": "https://github.com/Vakajank-cy/code-quest",
+   "downloads": []
+  },
+  {
+   "id": "tiny-tycoon",
+   "repo": "tiny-tycoon",
+   "name": "Tiny Tycoon",
+   "category": "games",
+   "accent": "#1fa39a",
+   "en": "A business simulator: grow a street kiosk into a company.",
+   "lt": "Verslo simuliatorius: nuo gatvės kiosko iki įmonės.",
+   "ru": "Бизнес-симулятор: от уличного киоска до компании.",
+   "tile": [
+    "#7fe6df",
+    "#0d3a48",
+    "#ffd24a"
+   ],
+   "slug": "tiny-tycoon",
+   "shots": [
+    [
+     "shots/tiny-tycoon/1.webp",
+     1440,
+     900
+    ]
+   ],
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/tiny-tycoon/releases",
+   "source": "https://github.com/Vakajank-cy/tiny-tycoon",
+   "downloads": []
+  },
+  {
+   "id": "beat-maker",
+   "repo": "beat-maker",
+   "name": "Beat Maker",
+   "category": "create",
+   "accent": "#4d6bff",
+   "en": "Make beats in the browser with drums, bass and a synth, and save them as WAV.",
+   "lt": "Kurk ritmus naršyklėje: būgnai, bosas ir sintezatorius, įrašymas į WAV.",
+   "ru": "Создавай биты в браузере: ударные, бас и синтезатор, сохранение в WAV.",
+   "tile": [
+    "#7f9bff",
+    "#141a66",
+    "#ff5a3f"
+   ],
+   "slug": "beat-maker",
+   "shots": [
+    [
+     "shots/beat-maker/1.webp",
+     1440,
+     900
+    ]
+   ],
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/beat-maker/releases",
+   "source": "https://github.com/Vakajank-cy/beat-maker",
+   "downloads": []
+  },
+  {
+   "id": "hello-russian",
+   "repo": "hello-russian",
+   "name": "Hello Russian",
+   "category": "life",
+   "accent": "#c4173f",
+   "en": "Learn to read Cyrillic and speak your first Russian words and sentences.",
+   "lt": "Išmok skaityti kirilicą ir ištarti pirmuosius rusiškus žodžius bei sakinius.",
+   "ru": "Научись читать кириллицу и говорить первые русские слова и фразы.",
+   "tile": [
+    "#ffcf4a",
+    "#7a0f2c",
+    "#19a79d"
+   ],
+   "slug": "hello-russian",
+   "shots": [
+    [
+     "shots/hello-russian/1.webp",
+     1440,
+     900
+    ],
+    [
+     "shots/hello-russian/2.webp",
+     1440,
+     900
+    ]
+   ],
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/hello-russian/releases",
+   "source": "https://github.com/Vakajank-cy/hello-russian",
+   "downloads": []
   }
  ]
 }
