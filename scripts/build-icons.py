@@ -79,6 +79,7 @@ ICONS = {
     'tiny-tycoon': ('#7fe6df', '#0d3a48', '#ffd24a', f('M22 26H78L84 46a8.500 8.500 0 0 1-17 0 8.500 8.500 0 0 1-17 0 8.500 8.500 0 0 1-17 0 8.500 8.500 0 0 1-17 0z') + s('M26 60V77H74V60M43 77V65H57V77', 7)),
     'beat-maker': ('#7f9bff', '#141a66', '#ff5a3f', ''.join(f'<rect x="{21 + i * 21}" y="{21 + j * 21}" width="16" height="16" rx="5" fill="#fff" opacity="{1 if (i, j) in ((0, 0), (2, 0), (1, 1), (0, 2), (2, 2)) else .38}"/>' for i in range(3) for j in range(3))),
     'hello-russian': ('#ffcf4a', '#7a0f2c', '#19a79d', s('M50 17c13 0 19 9 19 19 0 6-2 9-2 12 0 5 9 11 9 21 0 11-11 15-26 15s-26-4-26-15c0-10 9-16 9-21 0-3-2-6-2-12 0-10 6-19 19-19z', 7) + c(50, 36, 8.500) + s('M40 73L50 54 60 73M44 67H56', 5.500)),
+    'startup-lab': ('#ffa05c', '#271a4a', '#ff5b2e', s('M39 16H61M44 18V40L22 76Q19 84 28 84H72Q81 84 78 76L56 40V18', 7) + f('M37 60H63L73 77H27z')),
     'store': ('#ffd36e', '#0f3157', '#37bdeb', f('M46 17V60H22C24 41 33 25 46 17zM54 27C65 34 72 46 74 60H54z', 'stroke="#fff" stroke-width="3" stroke-linejoin="round"') + f('M18 68H82C79 78 71 83 61 83H39C29 83 21 78 18 68z', 'stroke="#fff" stroke-width="2" stroke-linejoin="round"')),
 }
 

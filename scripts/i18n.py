@@ -3,6 +3,8 @@
 # A text that is not listed here stays in English (names of apps and tools).
 
 LT = {
+    "A calculator for business ideas. Enter the price and the costs and see how many sales it takes to stop losing money, when the investment comes back and what a different price would do.":
+        "Verslo idėjų skaičiuoklė. Įrašai kainą ir išlaidas, o ji parodo, kiek reikia parduoti, kad nedirbtum į minusą, kada grįš investicija ir kas būtų pakeitus kainą.",
     "Open": "Atidaryti",
     "A quiz for friends and family. Questions appear on the TV, everyone scans a QR code and answers on their own phone, each in their own language: Lithuanian, Russian or English. It has 56 questions, little monsters for every player and a podium at the end.":
         "Viktorina draugams ir šeimai. Klausimai rodomi per televizorių, visi nuskenuoja QR kodą ir atsakinėja savo telefonais, kiekvienas savo kalba: lietuvių, rusų arba anglų. Yra 56 klausimai, kiekvienas žaidėjas turi savo pabaisiuką, o pabaigoje laukia prizininkų pakyla.",
@@ -171,6 +173,8 @@ LT = {
 }
 
 RU = {
+    "A calculator for business ideas. Enter the price and the costs and see how many sales it takes to stop losing money, when the investment comes back and what a different price would do.":
+        "Калькулятор бизнес-идей. Вводишь цену и расходы, а он показывает, сколько нужно продать, чтобы не работать в минус, когда вернутся вложения и что даст другая цена.",
     "Open": "Открыть",
     "A quiz for friends and family. Questions appear on the TV, everyone scans a QR code and answers on their own phone, each in their own language: Lithuanian, Russian or English. It has 56 questions, little monsters for every player and a podium at the end.":
         "Викторина для друзей и семьи. Вопросы появляются на телевизоре, все сканируют QR-код и отвечают со своих телефонов, каждый на своём языке: литовском, русском или английском. В ней 56 вопросов, у каждого игрока свой монстрик, а в конце ждёт пьедестал.",
