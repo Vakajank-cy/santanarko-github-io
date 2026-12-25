@@ -80,7 +80,7 @@ def build(lang):
     else:
         html = html.replace("'■ Stop'", "'■ Стоп'").replace("'Offline right now'", "'Сейчас не в эфире'").replace("'▶ Listen here'", "'▶ Слушать здесь'")
     # paths one folder up
-    html = re.sub(r'(src|href)="(assets/|store/|swan/)', r'\1="../\2', html)
+    html = re.sub(r'(src|href)="(assets/|store/|swan/|play/)', r'\1="../\2', html)
     html = html.replace('url("swan/', 'url("../swan/')
     html = html.replace('<html lang="en">', f'<html lang="{lang}">', 1)
     return html
