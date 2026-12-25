@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:45:53.835Z",
+ "updated": "2026-12-25T00:16:33.337Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -176,7 +176,7 @@
      "size": 4928308
     }
    ],
-   "count": 10
+   "count": 12
   },
   {
    "id": "prism",
@@ -330,7 +330,7 @@
      "size": 12069265
     }
    ],
-   "count": 10
+   "count": 12
   },
   {
    "id": "bridge",
@@ -815,7 +815,7 @@
      "size": 99060
     }
    ],
-   "count": 11
+   "count": 13
   },
   {
    "id": "recall",
@@ -901,7 +901,7 @@
      "size": 77444
     }
    ],
-   "count": 11
+   "count": 13
   },
   {
    "id": "room-404",
@@ -989,7 +989,7 @@
      "size": 1205960
     }
    ],
-   "count": 0
+   "count": 2
   },
   {
    "id": "europos-keliai",
@@ -1068,7 +1068,7 @@
      "size": 25227305
     }
    ],
-   "count": 10
+   "count": 12
   },
   {
    "id": "drasiai",
@@ -1160,7 +1160,7 @@
      "size": 54080
     }
    ],
-   "count": 5
+   "count": 7
   },
   {
    "id": "10fm",
@@ -1429,7 +1429,7 @@
      "size": 27005
     }
    ],
-   "count": 7
+   "count": 9
   },
   {
    "id": "wave",
@@ -1524,7 +1524,7 @@
      "size": 17185
     }
    ],
-   "count": 7
+   "count": 9
   },
   {
    "id": "depeche-mode-radio",
@@ -1723,7 +1723,7 @@
      "size": 255908
     }
    ],
-   "count": 9
+   "count": 11
   },
   {
    "id": "mynk",
@@ -1902,7 +1902,7 @@
      "size": 51802
     }
    ],
-   "count": 3
+   "count": 5
   },
   {
    "id": "servisas",
