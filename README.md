@@ -37,7 +37,7 @@ The list is built from the newest GitHub release of every app by the [Update App
 
 ## Play in the browser
 
-[Code Quest](https://vakajank-cy.github.io/vakajank-cy-github-io/play/code-quest/), [Tiny Tycoon](https://vakajank-cy.github.io/vakajank-cy-github-io/play/tiny-tycoon/), [Beat Maker](https://vakajank-cy.github.io/vakajank-cy-github-io/play/beat-maker/) and [Hello Russian](https://vakajank-cy.github.io/vakajank-cy-github-io/play/hello-russian/) run from the `play` folder. Their source is in their own repositories; after a new version, copy its `index.html` here.
+[Code Quest](https://vakajank-cy.github.io/vakajank-cy-github-io/play/code-quest/), [Tiny Tycoon](https://vakajank-cy.github.io/vakajank-cy-github-io/play/tiny-tycoon/), [Beat Maker](https://vakajank-cy.github.io/vakajank-cy-github-io/play/beat-maker/), [Hello Russian](https://vakajank-cy.github.io/vakajank-cy-github-io/play/hello-russian/) and [Startup Lab](https://vakajank-cy.github.io/vakajank-cy-github-io/play/startup-lab/) run from the `play` folder. Their source is in their own repositories; after a new version, copy its `index.html` here.
 
 ## How it is built
 
