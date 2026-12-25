@@ -57,6 +57,11 @@ A = {
  'mynk': {'1.1.0': new('Pedal', 'Mynk'), '1.0.0': [("First version: bike routes, voice turns, hazard reports and ride history.", "Pirmoji versija: dviračių maršrutai, balsu sakomi posūkiai, pranešimai apie pavojus ir važiavimų istorija.", "Первая версия: веломаршруты, голосовые подсказки, сообщения об опасностях и история поездок.")]},
  'pulsas': {'1.1.0': new('Pulse', 'Pulsas'), '1.0.0': [("First version: battery, storage, heat, screen time and hardware tests.", "Pirmoji versija: baterija, atmintis, įkaitimas, ekrano laikas ir aparatūros testai.", "Первая версия: батарея, память, нагрев, экранное время и тесты железа.")]},
  'servisas': {'1.1.0': new('FixKit', 'Servisas'), '1.0.0': [("First version: clean-up, startup apps, large files, repair tools.", "Pirmoji versija: valymas, paleidimo programos, dideli failai, taisymo įrankiai.", "Первая версия: очистка, автозапуск, большие файлы, инструменты ремонта.")]},
+ 'party-quiz': {'1.0.0': ['first']},
+ 'code-quest': {'1.0.0': ['first']},
+ 'tiny-tycoon': {'1.0.0': ['first']},
+ 'beat-maker': {'1.0.0': ['first']},
+ 'hello-russian': {'1.0.0': ['first']},
  'pakas': {'1.1.0': new('Zipbox', 'Pakas'), '1.0.0': [("First version: opens ZIP, 7Z, RAR and TAR, makes ZIP and TAR.", "Pirmoji versija: atidaro ZIP, 7Z, RAR ir TAR, kuria ZIP ir TAR.", "Первая версия: открывает ZIP, 7Z, RAR и TAR, создаёт ZIP и TAR.")]},
 }
 out = {a: {v: [list(C[x] if isinstance(x, str) else x) for x in l] for v, l in d.items()} for a, d in A.items()}
