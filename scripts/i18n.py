@@ -3,6 +3,14 @@
 # A text that is not listed here stays in English (names of apps and tools).
 
 LT = {
+    "New Year's Eve on the TV. A big countdown runs to midnight, guests swipe rockets up on their phones and pick the shape and colour, and their wishes rise into the sky as lanterns.":
+        "Naujųjų vakaras per televizorių. Didelis laikmatis skaičiuoja iki vidurnakčio, svečiai telefonuose brauka raketas aukštyn, renkasi jų formą ir spalvą, o linkėjimai kyla į dangų kaip žibintai.",
+    "A racing game for the whole sofa. Everyone sees one track on the TV and steers with their own phone. Three tracks, turbo, oil and lightning, up to 10 players and computer drivers.":
+        "Lenktynės visai sofai. Visi mato vieną trasą televizoriuje ir vairuoja savo telefonais. Trys trasos, turbo, alyva ir žaibas, iki 10 žaidėjų ir kompiuterio varžovai.",
+    "One player draws on a phone, the drawing appears on the TV, and the others type what they think it is. A guess in Lithuanian, Russian or English counts, so grandparents and friends can play together.":
+        "Vienas žaidėjas piešia telefone, piešinys atsiranda televizoriuje, o kiti rašo, kas tai galėtų būti. Tinka spėjimas lietuviškai, rusiškai ar angliškai, todėl kartu gali žaisti ir seneliai, ir draugai.",
+    "A private chat for the family that runs on our own computer, not in somebody's cloud. Messages, photos, voice, groups and reactions, in the browser of any phone on the home Wi-Fi.":
+        "Privatūs šeimos pokalbiai, kurie veikia mūsų pačių kompiuteryje, o ne kažkieno debesyje. Žinutės, nuotraukos, balsas, grupės ir reakcijos bet kurio telefono naršyklėje per namų Wi-Fi.",
     "A calculator for business ideas. Enter the price and the costs and see how many sales it takes to stop losing money, when the investment comes back and what a different price would do.":
         "Verslo idėjų skaičiuoklė. Įrašai kainą ir išlaidas, o ji parodo, kiek reikia parduoti, kad nedirbtum į minusą, kada grįš investicija ir kas būtų pakeitus kainą.",
     "Open": "Atidaryti",
@@ -173,6 +181,14 @@ LT = {
 }
 
 RU = {
+    "New Year's Eve on the TV. A big countdown runs to midnight, guests swipe rockets up on their phones and pick the shape and colour, and their wishes rise into the sky as lanterns.":
+        "Новогодний вечер на телевизоре. Большой отсчёт идёт до полуночи, гости запускают ракеты со своих телефонов, выбирают форму и цвет, а пожелания поднимаются в небо фонариками.",
+    "A racing game for the whole sofa. Everyone sees one track on the TV and steers with their own phone. Three tracks, turbo, oil and lightning, up to 10 players and computer drivers.":
+        "Гонки для всего дивана. Все видят одну трассу на телевизоре и рулят своими телефонами. Три трассы, турбо, масло и молния, до 10 игроков и соперники-компьютеры.",
+    "One player draws on a phone, the drawing appears on the TV, and the others type what they think it is. A guess in Lithuanian, Russian or English counts, so grandparents and friends can play together.":
+        "Один игрок рисует на телефоне, рисунок появляется на телевизоре, а остальные пишут, что это. Подходит ответ на литовском, русском или английском, поэтому вместе играют и бабушки с дедушками, и друзья.",
+    "A private chat for the family that runs on our own computer, not in somebody's cloud. Messages, photos, voice, groups and reactions, in the browser of any phone on the home Wi-Fi.":
+        "Личный семейный чат, который работает на нашем компьютере, а не в чужом облаке. Сообщения, фото, голос, группы и реакции в браузере любого телефона в домашнем Wi-Fi.",
     "A calculator for business ideas. Enter the price and the costs and see how many sales it takes to stop losing money, when the investment comes back and what a different price would do.":
         "Калькулятор бизнес-идей. Вводишь цену и расходы, а он показывает, сколько нужно продать, чтобы не работать в минус, когда вернутся вложения и что даст другая цена.",
     "Open": "Открыть",

@@ -328,5 +328,50 @@
    1440,
    900
   ]
+ ],
+ "new-year-show": [
+  [
+   "shots/new-year-show/1.webp",
+   1440,
+   810
+  ],
+  [
+   "shots/new-year-show/2.webp",
+   1440,
+   810
+  ]
+ ],
+ "couch-kart": [
+  [
+   "shots/couch-kart/1.webp",
+   1440,
+   810
+  ],
+  [
+   "shots/couch-kart/2.webp",
+   1440,
+   810
+  ]
+ ],
+ "draw-and-guess": [
+  [
+   "shots/draw-and-guess/1.webp",
+   1440,
+   810
+  ]
+ ],
+ "family-chat": [
+  [
+   "shots/family-chat/1.webp",
+   1440,
+   810
+  ]
+ ],
+ "startup-lab": [
+  [
+   "shots/startup-lab/1.webp",
+   1440,
+   900
+  ]
  ]
 }
