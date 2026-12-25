@@ -3,6 +3,17 @@
 # A text that is not listed here stays in English (names of apps and tools).
 
 LT = {
+    "Open": "Atidaryti",
+    "A quiz for friends and family. Questions appear on the TV, everyone scans a QR code and answers on their own phone, each in their own language: Lithuanian, Russian or English. It has 56 questions, little monsters for every player and a podium at the end.":
+        "Viktorina draugams ir šeimai. Klausimai rodomi per televizorių, visi nuskenuoja QR kodą ir atsakinėja savo telefonais, kiekvienas savo kalba: lietuvių, rusų arba anglų. Yra 56 klausimai, kiekvienas žaidėjas turi savo pabaisiuką, o pabaigoje laukia prizininkų pakyla.",
+    "A game that teaches programming. You write real JavaScript to drive a rover, collect crystals and reach the flag. 12 levels go from the first command to loops, functions and arrays.":
+        "Žaidimas, kuris moko programuoti. Rašai tikrą JavaScript kodą, kad roveris surinktų kristalus ir pasiektų vėliavą. 12 lygių veda nuo pirmos komandos iki ciklų, funkcijų ir masyvų.",
+    "A business simulator. Set prices, order stock, hire staff and pay for ads, then watch customers walk in. Every day ends with a report that explains where the money went.":
+        "Verslo simuliatorius. Nustatai kainas, užsakai prekes, samdai darbuotojus, perki reklamą ir stebi ateinančius pirkėjus. Kiekviena diena baigiasi ataskaita, kuri paaiškina, kur dingo pinigai.",
+    "A groovebox in the browser: 8 drums, a bass and a synth on glowing pads. Four patterns make a song, and the song saves as a WAV file. Every sound is made by code.":
+        "Ritmų mašina naršyklėje: 8 būgnai, bosas ir sintezatorius ant šviečiančių mygtukų. Iš keturių fragmentų sudedama daina, kurią galima išsaugoti kaip WAV failą. Visus garsus kuria kodas.",
+    "A Russian course from zero: 33 letters, 80 words and short sentences in 21 lessons. You choose, listen, type and build sentences, and words come back just before you would forget them.":
+        "Rusų kalbos kursas nuo nulio: 33 raidės, 80 žodžių ir trumpi sakiniai per 21 pamoką. Renkiesi, klausaisi, rašai ir dėlioji sakinius, o žodžiai grįžta prieš pat juos pamirštant.",
     "My own font, named after the swans on the Curonian Lagoon: thin lines, strong stems, round drop endings and a Q with a long curved tail. Made for titles, logos and book covers, in Lithuanian, English, Russian and most other European languages.": "Mano paties šriftas, pavadintas Kuršių marių gulbių vardu. Plonos linijos, tvirti stiebai, apvalūs lašo formos galiukai ir Q su ilga lenkta uodega kaip gulbės kaklas. Skirtas antraštėms, logotipams ir knygų viršeliams – lietuvių, anglų, rusų ir daugumai kitų Europos kalbų.",
     "Try the font": "Išbandyti šriftą",
     "v1.0 · Dec 23, 2026 · Regular, Medium, Bold · free (OFL license)": "v1.0 · 2026-12-23 · Regular, Medium, Bold · nemokamas (OFL licencija)",
@@ -160,6 +171,17 @@ LT = {
 }
 
 RU = {
+    "Open": "Открыть",
+    "A quiz for friends and family. Questions appear on the TV, everyone scans a QR code and answers on their own phone, each in their own language: Lithuanian, Russian or English. It has 56 questions, little monsters for every player and a podium at the end.":
+        "Викторина для друзей и семьи. Вопросы появляются на телевизоре, все сканируют QR-код и отвечают со своих телефонов, каждый на своём языке: литовском, русском или английском. В ней 56 вопросов, у каждого игрока свой монстрик, а в конце ждёт пьедестал.",
+    "A game that teaches programming. You write real JavaScript to drive a rover, collect crystals and reach the flag. 12 levels go from the first command to loops, functions and arrays.":
+        "Игра, которая учит программировать. Ты пишешь настоящий код на JavaScript, чтобы ровер собрал кристаллы и дошёл до флага. 12 уровней ведут от первой команды до циклов, функций и массивов.",
+    "A business simulator. Set prices, order stock, hire staff and pay for ads, then watch customers walk in. Every day ends with a report that explains where the money went.":
+        "Бизнес-симулятор. Ставишь цены, заказываешь товар, нанимаешь работников, платишь за рекламу и смотришь, как приходят покупатели. Каждый день заканчивается отчётом, который объясняет, куда ушли деньги.",
+    "A groovebox in the browser: 8 drums, a bass and a synth on glowing pads. Four patterns make a song, and the song saves as a WAV file. Every sound is made by code.":
+        "Грувбокс в браузере: 8 ударных, бас и синтезатор на светящихся пэдах. Из четырёх фрагментов складывается песня, которую можно сохранить в WAV. Все звуки создаёт код.",
+    "A Russian course from zero: 33 letters, 80 words and short sentences in 21 lessons. You choose, listen, type and build sentences, and words come back just before you would forget them.":
+        "Курс русского с нуля: 33 буквы, 80 слов и короткие фразы за 21 урок. Ты выбираешь, слушаешь, пишешь и собираешь предложения, а слова возвращаются прямо перед тем, как их забудешь.",
     "My own font, named after the swans on the Curonian Lagoon: thin lines, strong stems, round drop endings and a Q with a long curved tail. Made for titles, logos and book covers, in Lithuanian, English, Russian and most other European languages.": "Мой собственный шрифт, названный в честь лебедей Куршского залива: тонкие линии, крепкие штрихи, круглые каплевидные окончания и Q с длинным изогнутым хвостом. Для заголовков, логотипов и обложек книг — на литовском, английском, русском и большинстве других языков Европы.",
     "Try the font": "Попробовать шрифт",
     "v1.0 · Dec 23, 2026 · Regular, Medium, Bold · free (OFL license)": "v1.0 · 23 дек. 2026 · Regular, Medium, Bold · бесплатно (лицензия OFL)",

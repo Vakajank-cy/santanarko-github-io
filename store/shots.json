@@ -283,5 +283,50 @@
    1500,
    1018
   ]
+ ],
+ "party-quiz": [
+  [
+   "shots/party-quiz/1.webp",
+   1440,
+   810
+  ],
+  [
+   "shots/party-quiz/2.webp",
+   1440,
+   810
+  ]
+ ],
+ "code-quest": [
+  [
+   "shots/code-quest/1.webp",
+   1440,
+   900
+  ]
+ ],
+ "tiny-tycoon": [
+  [
+   "shots/tiny-tycoon/1.webp",
+   1440,
+   900
+  ]
+ ],
+ "beat-maker": [
+  [
+   "shots/beat-maker/1.webp",
+   1440,
+   900
+  ]
+ ],
+ "hello-russian": [
+  [
+   "shots/hello-russian/1.webp",
+   1440,
+   900
+  ],
+  [
+   "shots/hello-russian/2.webp",
+   1440,
+   900
+  ]
  ]
 }
