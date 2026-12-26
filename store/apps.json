@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:55:16.650Z",
+ "updated": "2026-12-26T16:57:50.290Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -1160,7 +1160,7 @@
      "size": 54080
     }
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "10fm",
@@ -2084,11 +2084,41 @@
      810
     ]
    ],
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/party-quiz/releases",
+   "version": "1.0.0",
+   "date": "2026-12-25",
+   "release": "https://github.com/Vakajank-cy/party-quiz/releases/tag/v1.0.0",
    "source": "https://github.com/Vakajank-cy/party-quiz",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "App",
+     "name": "Party-Quiz-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/party-quiz/releases/download/v1.0.0/Party-Quiz-Windows.exe",
+     "size": 5533184
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Party-Quiz-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/party-quiz/releases/download/v1.0.0/Party-Quiz-mac-arm64.zip",
+     "size": 2419424
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Party-Quiz-mac-intel.zip",
+     "url": "https://github.com/Vakajank-cy/party-quiz/releases/download/v1.0.0/Party-Quiz-mac-intel.zip",
+     "size": 2535047
+    },
+    {
+     "os": "linux",
+     "label": "Archive",
+     "name": "Party-Quiz-linux.zip",
+     "url": "https://github.com/Vakajank-cy/party-quiz/releases/download/v1.0.0/Party-Quiz-linux.zip",
+     "size": 2460233
+    }
+   ],
+   "count": 0
   },
   {
    "id": "code-quest",
@@ -2112,11 +2142,20 @@
      900
     ]
    ],
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/code-quest/releases",
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "release": "https://github.com/Vakajank-cy/code-quest/releases/tag/v1.0.0",
    "source": "https://github.com/Vakajank-cy/code-quest",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "code-quest.html",
+     "url": "https://github.com/Vakajank-cy/code-quest/releases/download/v1.0.0/code-quest.html",
+     "size": 34558
+    }
+   ],
+   "count": 0
   },
   {
    "id": "tiny-tycoon",
@@ -2140,11 +2179,20 @@
      900
     ]
    ],
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/tiny-tycoon/releases",
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "release": "https://github.com/Vakajank-cy/tiny-tycoon/releases/tag/v1.0.0",
    "source": "https://github.com/Vakajank-cy/tiny-tycoon",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "tiny-tycoon.html",
+     "url": "https://github.com/Vakajank-cy/tiny-tycoon/releases/download/v1.0.0/tiny-tycoon.html",
+     "size": 35454
+    }
+   ],
+   "count": 0
   },
   {
    "id": "beat-maker",
@@ -2168,11 +2216,20 @@
      900
     ]
    ],
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/beat-maker/releases",
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "release": "https://github.com/Vakajank-cy/beat-maker/releases/tag/v1.0.0",
    "source": "https://github.com/Vakajank-cy/beat-maker",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "beat-maker.html",
+     "url": "https://github.com/Vakajank-cy/beat-maker/releases/download/v1.0.0/beat-maker.html",
+     "size": 27625
+    }
+   ],
+   "count": 0
   },
   {
    "id": "hello-russian",
@@ -2201,11 +2258,299 @@
      900
     ]
    ],
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/hello-russian/releases",
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "release": "https://github.com/Vakajank-cy/hello-russian/releases/tag/v1.0.0",
    "source": "https://github.com/Vakajank-cy/hello-russian",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "hello-russian.html",
+     "url": "https://github.com/Vakajank-cy/hello-russian/releases/download/v1.0.0/hello-russian.html",
+     "size": 39044
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "new-year-show",
+   "repo": "new-year-show",
+   "name": "New Year Show",
+   "category": "games",
+   "accent": "#ffcf4d",
+   "en": "New Year's Eve on your TV: a countdown, fireworks and wishes sent from phones.",
+   "lt": "Naujųjų vakaras per televizorių: laikmatis, fejerverkai ir linkėjimai iš telefonų.",
+   "ru": "Новогодний вечер на телевизоре: отсчёт, фейерверки и пожелания с телефонов.",
+   "tile": [
+    "#ffd86b",
+    "#141a55",
+    "#ff6f7d"
+   ],
+   "slug": "new-year-show",
+   "shots": [
+    [
+     "shots/new-year-show/1.webp",
+     1440,
+     810
+    ],
+    [
+     "shots/new-year-show/2.webp",
+     1440,
+     810
+    ]
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "release": "https://github.com/Vakajank-cy/new-year-show/releases/tag/v1.0.0",
+   "source": "https://github.com/Vakajank-cy/new-year-show",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "App",
+     "name": "New-Year-Show-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/new-year-show/releases/download/v1.0.0/New-Year-Show-Windows.exe",
+     "size": 5707776
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "New-Year-Show-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/new-year-show/releases/download/v1.0.0/New-Year-Show-mac-arm64.zip",
+     "size": 2492641
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "New-Year-Show-mac-intel.zip",
+     "url": "https://github.com/Vakajank-cy/new-year-show/releases/download/v1.0.0/New-Year-Show-mac-intel.zip",
+     "size": 2612879
+    },
+    {
+     "os": "linux",
+     "label": "Archive",
+     "name": "New-Year-Show-linux.zip",
+     "url": "https://github.com/Vakajank-cy/new-year-show/releases/download/v1.0.0/New-Year-Show-linux.zip",
+     "size": 2534317
+    }
+   ],
+   "count": 0
+  },
+  {
+   "id": "couch-kart",
+   "repo": "couch-kart",
+   "name": "Couch Kart",
+   "category": "games",
+   "accent": "#e6392f",
+   "en": "A racing game for one TV: every phone is a steering wheel.",
+   "lt": "Lenktynės per vieną televizorių: kiekvienas telefonas yra vairas.",
+   "ru": "Гонки на одном телевизоре: каждый телефон превращается в руль.",
+   "tile": [
+    "#ff6d5f",
+    "#4a0b1c",
+    "#ffc61a"
+   ],
+   "slug": "couch-kart",
+   "shots": [
+    [
+     "shots/couch-kart/1.webp",
+     1440,
+     810
+    ],
+    [
+     "shots/couch-kart/2.webp",
+     1440,
+     810
+    ]
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "release": "https://github.com/Vakajank-cy/couch-kart/releases/tag/v1.0.0",
+   "source": "https://github.com/Vakajank-cy/couch-kart",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "App",
+     "name": "Couch-Kart-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/couch-kart/releases/download/v1.0.0/Couch-Kart-Windows.exe",
+     "size": 5714432
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Couch-Kart-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/couch-kart/releases/download/v1.0.0/Couch-Kart-mac-arm64.zip",
+     "size": 2497902
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Couch-Kart-mac-intel.zip",
+     "url": "https://github.com/Vakajank-cy/couch-kart/releases/download/v1.0.0/Couch-Kart-mac-intel.zip",
+     "size": 2617144
+    },
+    {
+     "os": "linux",
+     "label": "Archive",
+     "name": "Couch-Kart-linux.zip",
+     "url": "https://github.com/Vakajank-cy/couch-kart/releases/download/v1.0.0/Couch-Kart-linux.zip",
+     "size": 2537730
+    }
+   ],
+   "count": 0
+  },
+  {
+   "id": "draw-and-guess",
+   "repo": "draw-and-guess",
+   "name": "Draw & Guess",
+   "category": "games",
+   "accent": "#2fc3a0",
+   "en": "Draw on your phone while everyone guesses on the TV, in three languages at once.",
+   "lt": "Pieši telefone, o visi spėlioja žiūrėdami į televizorių, trimis kalbomis vienu metu.",
+   "ru": "Рисуешь на телефоне, а все угадывают, глядя на телевизор, сразу на трёх языках.",
+   "tile": [
+    "#62e6c5",
+    "#0d3b46",
+    "#ffd34d"
+   ],
+   "slug": "draw-guess",
+   "shots": [
+    [
+     "shots/draw-and-guess/1.webp",
+     1440,
+     810
+    ]
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "release": "https://github.com/Vakajank-cy/draw-and-guess/releases/tag/v1.0.0",
+   "source": "https://github.com/Vakajank-cy/draw-and-guess",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "App",
+     "name": "Draw-and-Guess-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/draw-and-guess/releases/download/v1.0.0/Draw-and-Guess-Windows.exe",
+     "size": 5713920
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Draw-and-Guess-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/draw-and-guess/releases/download/v1.0.0/Draw-and-Guess-mac-arm64.zip",
+     "size": 2497102
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Draw-and-Guess-mac-intel.zip",
+     "url": "https://github.com/Vakajank-cy/draw-and-guess/releases/download/v1.0.0/Draw-and-Guess-mac-intel.zip",
+     "size": 2617031
+    },
+    {
+     "os": "linux",
+     "label": "Archive",
+     "name": "Draw-and-Guess-linux.zip",
+     "url": "https://github.com/Vakajank-cy/draw-and-guess/releases/download/v1.0.0/Draw-and-Guess-linux.zip",
+     "size": 2537758
+    }
+   ],
+   "count": 0
+  },
+  {
+   "id": "family-chat",
+   "repo": "family-chat",
+   "name": "Family Chat",
+   "category": "life",
+   "accent": "#ff6f52",
+   "en": "A private chat for your family that runs on your own computer.",
+   "lt": "Privatūs šeimos pokalbiai, veikiantys tavo paties kompiuteryje.",
+   "ru": "Личный семейный чат, который работает на твоём компьютере.",
+   "tile": [
+    "#ff9a7d",
+    "#0c3d43",
+    "#48d5b0"
+   ],
+   "slug": "family-chat",
+   "shots": [
+    [
+     "shots/family-chat/1.webp",
+     1440,
+     810
+    ]
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "release": "https://github.com/Vakajank-cy/family-chat/releases/tag/v1.0.0",
+   "source": "https://github.com/Vakajank-cy/family-chat",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "App",
+     "name": "Family-Chat-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/family-chat/releases/download/v1.0.0/Family-Chat-Windows.exe",
+     "size": 6032384
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Family-Chat-mac-arm64.zip",
+     "url": "https://github.com/Vakajank-cy/family-chat/releases/download/v1.0.0/Family-Chat-mac-arm64.zip",
+     "size": 2639475
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Family-Chat-mac-intel.zip",
+     "url": "https://github.com/Vakajank-cy/family-chat/releases/download/v1.0.0/Family-Chat-mac-intel.zip",
+     "size": 2765797
+    },
+    {
+     "os": "linux",
+     "label": "Archive",
+     "name": "Family-Chat-linux.zip",
+     "url": "https://github.com/Vakajank-cy/family-chat/releases/download/v1.0.0/Family-Chat-linux.zip",
+     "size": 2682994
+    }
+   ],
+   "count": 0
+  },
+  {
+   "id": "startup-lab",
+   "repo": "startup-lab",
+   "name": "Startup Lab",
+   "category": "life",
+   "accent": "#ff6a1f",
+   "en": "Test a business idea with numbers: break-even, profit and a 12-month forecast.",
+   "lt": "Patikrink verslo idėją skaičiais: lūžio taškas, pelnas ir 12 mėnesių prognozė.",
+   "ru": "Проверь бизнес-идею цифрами: точка безубыточности, прибыль и прогноз на 12 месяцев.",
+   "tile": [
+    "#ffa05c",
+    "#271a4a",
+    "#ff5b2e"
+   ],
+   "slug": "startup-lab",
+   "shots": [
+    [
+     "shots/startup-lab/1.webp",
+     1440,
+     900
+    ]
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "release": "https://github.com/Vakajank-cy/startup-lab/releases/tag/v1.0.0",
+   "source": "https://github.com/Vakajank-cy/startup-lab",
+   "downloads": [
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "startup-lab.html",
+     "url": "https://github.com/Vakajank-cy/startup-lab/releases/download/v1.0.0/startup-lab.html",
+     "size": 26903
+    }
+   ],
+   "count": 1
   }
  ]
 }
