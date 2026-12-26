@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:57:50.290Z",
+ "updated": "2026-12-26T20:09:06.073Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -2118,7 +2118,7 @@
      "size": 2460233
     }
    ],
-   "count": 0
+   "count": 8
   },
   {
    "id": "code-quest",
@@ -2155,7 +2155,7 @@
      "size": 34558
     }
    ],
-   "count": 0
+   "count": 3
   },
   {
    "id": "tiny-tycoon",
@@ -2192,7 +2192,7 @@
      "size": 35454
     }
    ],
-   "count": 0
+   "count": 3
   },
   {
    "id": "beat-maker",
@@ -2229,7 +2229,7 @@
      "size": 27625
     }
    ],
-   "count": 0
+   "count": 3
   },
   {
    "id": "hello-russian",
@@ -2271,7 +2271,7 @@
      "size": 39044
     }
    ],
-   "count": 1
+   "count": 3
   },
   {
    "id": "new-year-show",
@@ -2334,7 +2334,7 @@
      "size": 2534317
     }
    ],
-   "count": 0
+   "count": 12
   },
   {
    "id": "couch-kart",
@@ -2397,7 +2397,7 @@
      "size": 2537730
     }
    ],
-   "count": 0
+   "count": 12
   },
   {
    "id": "draw-and-guess",
@@ -2455,7 +2455,7 @@
      "size": 2537758
     }
    ],
-   "count": 0
+   "count": 12
   },
   {
    "id": "family-chat",
@@ -2513,7 +2513,7 @@
      "size": 2682994
     }
    ],
-   "count": 0
+   "count": 12
   },
   {
    "id": "startup-lab",
@@ -2550,7 +2550,7 @@
      "size": 26903
     }
    ],
-   "count": 1
+   "count": 3
   }
  ]
 }
