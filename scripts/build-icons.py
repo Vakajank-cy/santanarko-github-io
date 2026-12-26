@@ -80,6 +80,10 @@ ICONS = {
     'beat-maker': ('#7f9bff', '#141a66', '#ff5a3f', ''.join(f'<rect x="{21 + i * 21}" y="{21 + j * 21}" width="16" height="16" rx="5" fill="#fff" opacity="{1 if (i, j) in ((0, 0), (2, 0), (1, 1), (0, 2), (2, 2)) else .38}"/>' for i in range(3) for j in range(3))),
     'hello-russian': ('#ffcf4a', '#7a0f2c', '#19a79d', s('M50 17c13 0 19 9 19 19 0 6-2 9-2 12 0 5 9 11 9 21 0 11-11 15-26 15s-26-4-26-15c0-10 9-16 9-21 0-3-2-6-2-12 0-10 6-19 19-19z', 7) + c(50, 36, 8.500) + s('M40 73L50 54 60 73M44 67H56', 5.500)),
     'startup-lab': ('#ffa05c', '#271a4a', '#ff5b2e', s('M39 16H61M44 18V40L22 76Q19 84 28 84H72Q81 84 78 76L56 40V18', 7) + f('M37 60H63L73 77H27z')),
+    'new-year-show': ('#ffd86b', '#141a55', '#ff6f7d', f('M50 12Q63 24 63 44V62H37V44Q37 24 50 12z') + s('M37 50L26 66H37M63 50L74 66H63', 6) + s('M50 71V86M42 71V78M58 71V78', 6) + s('M18 22V32M13 27H23M82 26V36M77 31H87', 5)),
+    'couch-kart': ('#ff6d5f', '#4a0b1c', '#ffc61a', ring(50, 50, 29, 9) + c(50, 50, 9) + s('M50 50L24 43M50 50L76 43M50 50V76', 8)),
+    'draw-and-guess': ('#62e6c5', '#0d3b46', '#ffd34d', f('M66 16L84 34 42 76 18 82 24 58z') + '<path d="M57 25L75 43M24 58L42 76" stroke="#0d3b46" stroke-width="5"/>' + s('M56 82H82', 7)),
+    'family-chat': ('#ff9a7d', '#0c3d43', '#48d5b0', f('M22 22H78a9 9 0 0 1 9 9V60a9 9 0 0 1-9 9H49L31 84V69H22a9 9 0 0 1-9-9V31a9 9 0 0 1 9-9z') + '<path d="M50 60C32 48 36 34 44 34q5 0 6 5 1-5 6-5c8 0 12 14-6 26z" fill="#0c3d43"/>'),
     'store': ('#ffd36e', '#0f3157', '#37bdeb', f('M46 17V60H22C24 41 33 25 46 17zM54 27C65 34 72 46 74 60H54z', 'stroke="#fff" stroke-width="3" stroke-linejoin="round"') + f('M18 68H82C79 78 71 83 61 83H39C29 83 21 78 18 68z', 'stroke="#fff" stroke-width="2" stroke-linejoin="round"')),
 }
 

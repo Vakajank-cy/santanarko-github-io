@@ -62,6 +62,11 @@ A = {
  'tiny-tycoon': {'1.0.0': ['first']},
  'beat-maker': {'1.0.0': ['first']},
  'hello-russian': {'1.0.0': ['first']},
+ 'new-year-show': {'1.0.0': ['first']},
+ 'couch-kart': {'1.0.0': ['first']},
+ 'draw-and-guess': {'1.0.0': ['first']},
+ 'family-chat': {'1.0.0': ['first']},
+ 'startup-lab': {'1.0.0': ['first']},
  'pakas': {'1.1.0': new('Zipbox', 'Pakas'), '1.0.0': [("First version: opens ZIP, 7Z, RAR and TAR, makes ZIP and TAR.", "Pirmoji versija: atidaro ZIP, 7Z, RAR ir TAR, kuria ZIP ir TAR.", "Первая версия: открывает ZIP, 7Z, RAR и TAR, создаёт ZIP и TAR.")]},
 }
 out = {a: {v: [list(C[x] if isinstance(x, str) else x) for x in l] for v, l in d.items()} for a, d in A.items()}
